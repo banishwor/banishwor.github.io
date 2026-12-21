@@ -2,10 +2,11 @@
   'use strict';
 
   const THEME_KEY = 'theme';
-  const LIGHT_BG = '#f7f6f2';
-  const DARK_BG = '#111211';
+  const LIGHT_BG = '#f6f7f9';
+  const DARK_BG = '#09090b';
 
   const root = document.documentElement;
+  const header = document.querySelector('.site-header');
   const themeColorMeta = document.getElementById('theme-color-meta');
   const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
 
@@ -57,6 +58,15 @@
     });
   }
 
+  // Subtle header elevation when scrolled
+  if (header) {
+    const syncHeaderScroll = () => {
+      header.classList.toggle('is-scrolled', window.scrollY > 12);
+    };
+    syncHeaderScroll();
+    window.addEventListener('scroll', syncHeaderScroll, { passive: true });
+  }
+
   // Accessible desktop Apps dropdown
   const dropdownBtn = document.getElementById('apps-dropdown-btn');
   const dropdownPanel = document.getElementById('apps-dropdown-menu');
@@ -71,6 +81,12 @@
     dropdownBtn.addEventListener('click', (e) => {
       e.stopPropagation();
       setDropdown(dropdownBtn.getAttribute('aria-expanded') !== 'true');
+    });
+
+    dropdownBtn.addEventListener('focusout', (e) => {
+      if (!dropdownPanel.contains(e.relatedTarget) && e.relatedTarget !== dropdownBtn) {
+        setDropdown(false);
+      }
     });
 
     dropdownPanel.querySelectorAll('a').forEach((link) => {
@@ -120,7 +136,7 @@
       container.querySelectorAll(
         'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])'
       )
-    ).filter((el) => !el.hidden && el.offsetParent !== null);
+    ).filter((el) => !el.hidden && el.getClientRects().length > 0);
   }
 
   function openModal(modal, trigger) {
@@ -164,8 +180,17 @@
   document.querySelectorAll('[data-lightbox-src]').forEach((trigger) => {
     trigger.addEventListener('click', () => {
       if (!lightbox || !lightboxImg || !lightboxCaption) return;
+      const thumb = trigger.querySelector('img');
       lightboxImg.src = trigger.getAttribute('data-lightbox-src');
       lightboxImg.alt = trigger.getAttribute('data-lightbox-alt') || '';
+      if (thumb) {
+        const w = thumb.getAttribute('width');
+        const h = thumb.getAttribute('height');
+        if (w && h) {
+          lightboxImg.setAttribute('width', w);
+          lightboxImg.setAttribute('height', h);
+        }
+      }
       lightboxCaption.textContent = trigger.getAttribute('data-lightbox-alt') || '';
       openModal(lightbox, trigger);
     });
