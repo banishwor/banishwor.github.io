@@ -1,80 +1,43 @@
-# Banishwor Athokpam — Mobile Applications & Developer Hub (llms.txt)
+# Banishwor Athokpam — Apps & Open-Source Software
 
-> Official developer portfolio, application registry, and personal operating system context for **Banishwor Athokpam** (also known as **Bani** or **Bani Athokpam**). Software engineer specializing in native Android (Kotlin, Jetpack Compose, Room DB), offline-first architectures, cultural informatics, and published author from Thoubal, Manipur, India (ꯀꯪꯂꯩꯄꯥꯛ).
+> Primary software catalog for **Banishwor Athokpam** (Thoubal, Manipur, India): offline-first Android apps, progressive web apps, and active open-source software. Full biography, academic credentials, work history, and published books live separately at `https://banishwor.github.io/aboutme/`.
 
-- **Primary Apps Hub**: https://banishwor.github.io/
-- **BANI // OS Spatial Interactive Portfolio**: https://banishwor.github.io/aboutme/
-- **Comprehensive LLM Technical Specification**: https://banishwor.github.io/llms-full.txt
-- **GitHub**: https://github.com/banishwor
-- **LinkedIn**: https://www.linkedin.com/in/banishwor/
-- **Facebook (Personal)**: https://www.facebook.com/banishwor.athokpam
-- **Facebook (Official Page)**: https://www.facebook.com/banishwor
-- **Instagram**: https://www.instagram.com/banishwor_ath/
-- **X (Twitter)**: https://x.com/banishwor
-- **Contact Email**: banishwor@outlook.com
+## Canonical Sites
 
----
+- [Apps & Open-Source Hub](https://banishwor.github.io/): Released apps, beta builds, active OSS projects, and archived R&D.
+- [Full Profile & Books (BANI // OS)](https://banishwor.github.io/aboutme/): Biography, résumé PDF, credentials, teaching history, and published books.
+- [Full Technical Specification](https://banishwor.github.io/llms-full.txt): Detailed app architecture and regional conversion standards.
+- [GitHub Profile](https://github.com/banishwor): Source code and releases across all public repositories.
+- [Contact Email](mailto:banishwor@outlook.com): General inquiries, bug reports, data corrections, and beta access.
 
-## Active Production Applications
+## Live Applications
 
-### 1. Manipur Calculator
-A specialized dual-purpose financial and regional conversion utility engineered for Manipur.
-- **Features**: Combines standard arithmetic and financial calculators (Loan EMI, Simple & Compound Interest) with traditional Manipuri land unit converters (Pari, Lourak, Sangam) and Indian gold weight converters (Tola, San, Chaning).
-- **Stack**: Kotlin, Jetpack Compose, BigDecimal (zero floating-point errors), and 100% offline Room database.
-- **Link**: https://banishwor.github.io/#manipur-calculator
+- [Manipur Calculator (Google Play)](https://play.google.com/store/apps/details?id=com.manipurcalculator.app): Offline-first Android utility (Kotlin, Jetpack Compose, `BigDecimal`, Room) converting Manipuri land units (*Pari, Lourak, Sangam*), Indian gold weights (*Tola, San, Chaning*), and computing Loan EMIs and interest.
+- [Manipuri Calendar (Google Play)](https://play.google.com/store/apps/details?id=com.manipurcalendar): Free and ad-free dual Meitei lunar and Gregorian calendar with 200+ festivals, instant search, and 2×2 / 4×1 / 4×2 Android widgets.
+- [Manipuri Calendar PWA](https://banishwor.github.io/manipuri-calendar-pwa/): Installable cross-device web companion ([Source on GitHub](https://github.com/banishwor/manipuri-calendar-pwa)).
+- [Yek Salai (Google Play)](https://play.google.com/store/apps/details?id=com.yeksalaiapp): Meitei clan lineage explorer with 860+ surnames mapped across the 7 sacred clans and traditional marriage compatibility checks (*Yek Tinnaba*, *Shairuk Tinnaba*), synced via Firebase Remote Config.
+- [Yek Salai Web Checker](https://banishwor.github.io/yek-salai-website/): Web companion with shareable compatibility report cards ([Source on GitHub](https://github.com/banishwor/yek-salai-website)).
 
-### 2. Manipuri Calendar (Android & Progressive Web App)
-Comprehensive dual-calendar system bridging traditional Meitei chronology with the modern Gregorian calendar.
-- **Features**: 200+ Manipuri festivals, Meitei Mayek numeral display, Tatnaba and Thasi Maikei astrological indicators, moon phases, daily horoscopes, and customizable Android home screen widgets. 100% free and ad-free.
-- **Stack**: Kotlin, Jetpack Compose, React 19, TypeScript, WorkManager.
-- **Android App**: https://play.google.com/store/apps/details?id=com.manipurcalendar
-- **PWA Live**: https://banishwor.github.io/manipuri-calendar-pwa/
+## In Beta
 
-### 3. Yek Salai
-Cultural preservation mobile app for the Meitei community in Manipur.
-- **Features**: Complete database of 860+ Meitei surnames categorized across the 7 sacred clans (Salais). Provides instantaneous marriage compatibility verification adhering to sacred customary laws (Yek Tinnaba, Shairuk Tinnaba).
-- **Stack**: React Native, Firebase Remote Config.
-- **Link**: https://banishwor.github.io/#yek-salai
+- [Khutsuman (ꯈꯨꯠꯁꯨꯃꯟ)](https://banishwor.github.io/#khutsuman): Offline-first Android wage, attendance, and Hisab ledger for construction site supervisors and contractors (*Mohoriks*). Built with Kotlin, Jetpack Compose, Material Design 3, and encrypted Room DB with vector PDF WhatsApp receipts.
 
-### 4. Khutsuman (ꯈꯨꯠꯁꯨꯃꯟ)
-Digital wage, attendance, and Hisab ledger manager for construction site supervisors, petty contractors (*Mohoriks*), master carpenters, and tradesmen.
-- **Features**: 100% offline attendance tracking (Present, Half-Day, Overtime, Absent), dispute-free itemized settlement calculation, multi-site job grouping, and instant WhatsApp-ready vector PDF report exports.
-- **Status**: Beta — Built with Kotlin, Jetpack Compose, Material Design 3, Encrypted Room Database.
-- **Link**: https://banishwor.github.io/#khutsuman
+## Active Open-Source Projects
 
----
+- [claristatus](https://github.com/banishwor/claristatus): Rust + Kotlin/Compose (`AGPL-3.0`) Android WhatsApp Status HD optimizer supporting 1080p uploads via on-phone `whatsapp-rust` or PC companion fallback, plus 720p direct mode.
+- [dukandar-by-bani](https://github.com/banishwor/dukandar-by-bani): TypeScript / React 19 / Vite 6 / Dexie (`MIT`) offline-first POS, inventory, double-entry ledger, and khata accounting PWA ([Live PWA](https://banishwor.github.io/dukandar-by-bani/)).
+- [meitei-calendar-engine](https://github.com/banishwor/meitei-calendar-engine): Python (`LGPL-3.0`) Meitei lunisolar calendar engine computed from NASA DE421 astronomical ephemeris data (precomputed 1950–2099).
+- [esei](https://github.com/banishwor/esei): Kotlin (`GPL-3.0`) actively maintained Android YouTube Music client fork of `BitChord` with word-synced lyrics and encrypted offline downloads ([v1.10.1](https://github.com/banishwor/esei/releases/tag/v1.10.1)).
 
-## R&D, Experimental & Archived Projects
+## Archived R&D & Sunset Experiments
 
-### 1. LeikaiFix
-Civic grievance redressal and community issue reporting progressive web app.
-- **Features**: Geotagged reporting for local road damage, water supply, and streetlights with club/leikai administrative escalation workflows.
-- **Stack**: React, TypeScript, Geolocation API, Cloudflare Workers.
+- [LeikaiFix](https://banishwor.github.io/#leikaifix): Paused geotagged civic issue reporting prototype mapped to MLA constituencies with a neglected-constituencies leaderboard. Paused due to regulatory, administrative, and legal risks.
+- [On-Device AI Keyboard](https://banishwor.github.io/#ai-keyboard): Archived FlorisBoard fork running a compact offline LLM for on-device paraphrasing, grammar fixes, and tone rewriting. Archived due to inference latency and RAM pressure on budget Android devices.
+- [Viral Prompts](https://banishwor.github.io/#viral-prompts): Sunset curated prompt library for Midjourney, DALL·E, Gemini, Stable Diffusion, and writing hooks. Discontinued due to daily manual curation overhead.
 
-### 2. On-Device AI Keyboard (FlorisBoard Meitei Mayek IME)
-Native Android IME keyboard layout supporting all 35 characters of the authentic Meitei Mayek script, Cheikhei punctuation, and phonetic sub-character modifiers.
+## Optional & Verification Links
 
-### 3. Viral Prompts Generator
-Open-source curated library containing 50+ optimized prompt templates for LLMs, Claude, and Midjourney with instant variable injection.
-
----
-
-## Published Literature & Books
-- **The Echoes of Silence: Book I — The Silence Between Heartbeats** (Amazon Kindle eBook): Literary fiction exploring emotional resilience and silent narratives. Available at: https://www.amazon.in/Echoes-Silence-Book-Between-Heartbeats-ebook/dp/B0GT48RW96
-- **Pushback: How Breakups Can Lead to Personal Growth and Development**: Psychology and self-development book focusing on cognitive reframing and emotional recovery.
-
----
-
-## Verified Academic Credentials
-- **Master of Computer Applications (MCA)**: Manipur University (Central University), 2023. **7th Position in State** across all affiliated colleges (80.30% Distinction).
-- **Bachelor of Computer Applications (BCA)**: NIELIT Imphal, Akampat (Manipur University), 2020 (68.38% First Division).
-
----
-
-## Community & Verification Links
-- **Core Mathematical & Cultural Specifications**: See Section 10 in https://banishwor.github.io/llms-full.txt for verified Manipuri land conversion formulas (Pari, Lourak, Sangam), precious metal units (Tola, San), and Yek-Salai kinship verification rules.
-- **Authorized Digital Sellers (`app-ads.txt`)**: https://banishwor.github.io/app-ads.txt
-- **Wall of Gratitude (Community Supporters)**: https://banishwor.github.io/Wall-of-Gratitude/
-- **Cultural Heritage Blog**: https://baniat.blogspot.com/
-- **Humans & Technology Credits**: https://banishwor.github.io/humans.txt
-- **Security Vulnerability Disclosure**: https://banishwor.github.io/.well-known/security.txt
+- [Wall of Gratitude](https://banishwor.github.io/Wall-of-Gratitude/): Community supporters and cultural data contributors.
+- [app-ads.txt](https://banishwor.github.io/app-ads.txt): Authorized digital sellers declaration for ad-supported apps.
+- [humans.txt](https://banishwor.github.io/humans.txt): Site stack and credits.
+- [security.txt](https://banishwor.github.io/.well-known/security.txt): Vulnerability disclosure contact.
