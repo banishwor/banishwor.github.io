@@ -1866,6 +1866,183 @@ h1, h2, h3 {
   }
 }
 
+/* Mobile-native bottom navigation rail (desktop hidden) */
+.mobile-bottom-nav {
+  display: none;
+}
+
+@media (max-width: 959px) {
+  /* App Store-style mobile card: compact tinted phone banner first */
+  .app-showcase .app-media {
+    order: -1;
+    border-top: 0;
+    border-bottom: 1px solid var(--border);
+    padding: 22px 16px 18px;
+    gap: 10px;
+  }
+
+  .app-showcase .device-frame {
+    width: min(100%, 172px);
+    padding: 5px;
+  }
+
+  .app-showcase .device-frame--raw {
+    width: min(100%, 192px);
+    padding: 0;
+  }
+
+  .app-showcase .app-content {
+    padding: 22px 20px 24px;
+  }
+}
+
+@media (max-width: 767px) {
+  html {
+    scroll-padding-bottom: calc(84px + env(safe-area-inset-bottom));
+  }
+
+  body {
+    padding-bottom: calc(74px + env(safe-area-inset-bottom));
+  }
+
+  .mobile-bottom-nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 48;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+    padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    box-shadow: 0 -4px 16px -8px rgba(15, 23, 42, 0.12);
+    transition: opacity 0.16s var(--ease);
+  }
+
+  body.modal-open .mobile-bottom-nav {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .bottom-nav-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    min-height: 50px;
+    padding: 6px 4px;
+    border-radius: var(--radius-md);
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-subtle);
+    text-decoration: none;
+    transition: color 0.15s var(--ease), background-color 0.15s var(--ease);
+  }
+
+  .bottom-nav-link svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .bottom-nav-link[aria-current="true"] {
+    background: var(--accent-soft);
+    color: var(--accent-ink);
+  }
+}
+
+@media (max-width: 639px) {
+  .container {
+    padding-inline: 16px;
+  }
+
+  .hero {
+    padding: 36px 0 36px;
+  }
+
+  /* Single-line swipeable spec chips on narrow phones */
+  .spec-row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    margin-inline: -4px;
+    padding-inline: 4px;
+    padding-bottom: 2px;
+  }
+
+  .spec-row::-webkit-scrollbar {
+    display: none;
+  }
+
+  .spec-chip {
+    flex-shrink: 0;
+  }
+
+  /* Swipeable horizontal card carousels for Open Source & Archive */
+  .oss-grid,
+  .archive-grid {
+    grid-auto-flow: column;
+    grid-auto-columns: 84%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 14px;
+    margin-inline: -16px;
+    padding: 4px 16px 12px;
+  }
+
+  .oss-grid::-webkit-scrollbar,
+  .archive-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .oss-card,
+  .archive-card {
+    scroll-snap-align: start;
+  }
+
+  .archive-thumb {
+    height: 184px;
+    padding: 12px;
+  }
+
+  /* Native bottom-sheet modal on mobile for iOS install guide */
+  #ios-modal.modal-backdrop {
+    align-items: end;
+    padding: 0;
+  }
+
+  #ios-modal .modal-card {
+    max-width: 100%;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    border-bottom: 0;
+    padding: 20px 20px calc(24px + env(safe-area-inset-bottom));
+    max-height: 90dvh;
+    overflow-y: auto;
+  }
+
+  #ios-modal .modal-card::before {
+    content: "";
+    display: block;
+    width: 36px;
+    height: 4px;
+    margin: 0 auto 14px;
+    border-radius: var(--radius-pill);
+    background: var(--border-strong);
+  }
+
+  #ios-modal .modal-close {
+    top: 16px;
+    right: 16px;
+    width: 44px;
+    height: 44px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
