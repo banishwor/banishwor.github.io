@@ -1,1243 +1,1037 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Banishwor Athokpam | Mobile Apps & Systems Developer</title>
-    <meta name="description" content="Official mobile app developer portfolio of Banishwor Athokpam. Featuring Manipur Calculator, Yek Salai, Manipuri Calendar (Android & PWA), and Khutsuman.">
-    <meta name="keywords" content="Banishwor Athokpam, Manipur Apps, Manipur Calculator, Yek Salai, Manipuri Calendar PWA, Khutsuman, Android Developer, Jetpack Compose, Meitei, Offline Apps">
-    <meta name="author" content="Banishwor Athokpam">
-    <link rel="canonical" href="https://banishwor.github.io/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Banishwor Athokpam — Apps &amp; Open-Source Software</title>
+  <meta name="description" content="Offline-first Android apps, progressive web apps, and open-source software by Banishwor Athokpam: Manipur Calculator, Manipuri Calendar, Yek Salai, Khutsuman, ClariStatus, Dukandar, Meitei Calendar Engine, and Esei.">
+  <meta name="keywords" content="Banishwor Athokpam, Manipur Apps, Manipur Calculator, Manipuri Calendar PWA, Yek Salai, Khutsuman, ClariStatus, Dukandar, Meitei Calendar Engine, Esei, Android Developer, Open Source, Manipur">
+  <meta name="author" content="Banishwor Athokpam">
+  <link rel="canonical" href="https://banishwor.github.io/">
 
-    <!-- Search Engine Crawlers & Indexing Directives -->
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta name="google-site-verification" content="google6335e2f65ad3aa58">
+  <!-- Search Engine Directives -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
-    <!-- Regional & Geographic Anchoring -->
-    <meta name="geo.region" content="IN-MN">
-    <meta name="geo.placename" content="Thoubal, Manipur, India">
-    <meta name="geo.position" content="24.6366;93.9937">
-    <meta name="ICBM" content="24.6366, 93.9937">
+  <!-- Regional Metadata -->
+  <meta name="geo.region" content="IN-MN">
+  <meta name="geo.placename" content="Thoubal, Manipur, India">
+  <meta name="geo.position" content="24.6366;93.9937">
+  <meta name="ICBM" content="24.6366, 93.9937">
 
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://banishwor.github.io/">
-    <meta property="og:title" content="Banishwor Athokpam | Mobile Apps Developer & Author">
-    <meta property="og:description" content="Official developer portfolio of Banishwor Athokpam. High-reliability native Android engineering (Manipur Calculator, Manipuri Calendar, Yek Salai, Khutsuman) and published literature.">
-    <meta property="og:image" content="https://banishwor.github.io/assets/og_preview.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Banishwor Athokpam - Mobile Apps & Systems Developer Portfolio">
-    <meta property="og:site_name" content="Banishwor Athokpam Apps">
-    <meta property="og:locale" content="en_US">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://banishwor.github.io/">
+  <meta property="og:title" content="Banishwor Athokpam — Apps &amp; Open-Source Software">
+  <meta property="og:description" content="Offline-first Android apps and open-source software built in Manipur: Manipur Calculator, Manipuri Calendar, Yek Salai, Khutsuman, ClariStatus, Dukandar, Meitei Calendar Engine, and Esei.">
+  <meta property="og:image" content="https://banishwor.github.io/assets/og_preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Banishwor Athokpam — Apps and Open-Source Software Showcase">
+  <meta property="og:site_name" content="Banishwor Athokpam Apps">
+  <meta property="og:locale" content="en_US">
 
-    <!-- Twitter / X Cards -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@banishwor">
-    <meta name="twitter:creator" content="@banishwor">
-    <meta name="twitter:url" content="https://banishwor.github.io/">
-    <meta name="twitter:title" content="Banishwor Athokpam | Mobile Apps Developer & Author">
-    <meta name="twitter:description" content="Official developer portfolio of Banishwor Athokpam. High-reliability native Android engineering (Manipur Calculator, Manipuri Calendar, Yek Salai, Khutsuman) and published literature.">
-    <meta name="twitter:image" content="https://banishwor.github.io/assets/og_preview.png">
-    <meta name="twitter:image:alt" content="Banishwor Athokpam - Mobile Apps & Systems Developer Portfolio">
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@banishwor">
+  <meta name="twitter:creator" content="@banishwor">
+  <meta name="twitter:url" content="https://banishwor.github.io/">
+  <meta name="twitter:title" content="Banishwor Athokpam — Apps &amp; Open-Source Software">
+  <meta name="twitter:description" content="Offline-first Android apps and open-source tools built in Manipur: Manipur Calculator, Manipuri Calendar, Yek Salai, Khutsuman, ClariStatus, Dukandar, and more.">
+  <meta name="twitter:image" content="https://banishwor.github.io/assets/og_preview.png">
+  <meta name="twitter:image:alt" content="Banishwor Athokpam — Apps and Open-Source Software Showcase">
 
-    <!-- Favicon & PWA Icons -->
-    <link rel="icon" type="image/png" href="assets/manipur_calendar_icon.png">
-    <link rel="apple-touch-icon" href="assets/manipur_calendar_icon.png">
-    <link rel="manifest" href="site.webmanifest">
-    <link rel="alternate manifest" href="manifest.webmanifest">
-    <link rel="author" href="humans.txt">
-    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+  <!-- Icons & Discovery -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="author" href="humans.txt">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
 
-    <!-- Theme Colors for System Bars -->
-    <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" id="meta-theme-color-light">
-    <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)" id="meta-theme-color-dark">
+  <!-- Theme color (updated dynamically by assets/app.js) -->
+  <meta name="theme-color" content="#f6f7f9" id="theme-color-meta">
 
-    <!-- Schema.org JSON-LD Structured Data for Google Rich Snippets & Knowledge Graph -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Person",
-          "@id": "https://banishwor.github.io/#person",
-          "name": "Banishwor Athokpam",
-          "alternateName": [
-            "Banishwor",
-            "Bani",
-            "Bani Athokpam"
-          ],
-          "url": "https://banishwor.github.io/",
-          "jobTitle": "Mobile Software Engineer & Published Author",
-          "description": "Software engineer specializing in offline-first native Android engineering, cultural informatics, and published author from Thoubal, Manipur.",
-          "homeLocation": {
-            "@type": "Place",
-            "name": "Thoubal, Manipur, India"
-          },
-          "alumniOf": [
-            {
-              "@type": "EducationalOrganization",
-              "name": "Manipur University",
-              "award": "Master of Computer Applications (MCA) — 7th State Rank, 80.30% Distinction (2023)"
-            },
-            {
-              "@type": "EducationalOrganization",
-              "name": "National Institute of Electronics & Information Technology (NIELIT), Imphal, Akampat",
-              "award": "Bachelor of Computer Applications (BCA) — First Division, 68.38% (2020)"
-            }
-          ],
-          "sameAs": [
-            "https://github.com/banishwor",
-            "https://www.linkedin.com/in/banishwor/",
-            "https://x.com/banishwor",
-            "https://www.facebook.com/banishwor",
-            "https://www.facebook.com/banishwor.athokpam",
-            "https://www.instagram.com/banishwor_ath/",
-            "https://baniat.blogspot.com/",
-            "https://www.amazon.in/Echoes-Silence-Book-Between-Heartbeats-ebook/dp/B0GT48RW96",
-            "https://www.amazon.in/Pushback-Breakups-Personal-Growth-Development-ebook/dp/B0BTB1JVVB"
-          ]
+  <!-- Early theme init to avoid flash of wrong theme -->
+  <script>
+    (function () {
+      var theme = 'light';
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'dark' || saved === 'light') {
+          theme = saved;
+        } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      } catch (e) {
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+      var meta = document.getElementById('theme-color-meta');
+      if (meta) meta.setAttribute('content', theme === 'dark' ? '#09090b' : '#f6f7f9');
+    })();
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Meetei+Mayek:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/styles.css">
+
+  <!-- Structured Data (Apps & Open Source Hub; full bio & books live at /aboutme/) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://banishwor.github.io/#person",
+        "name": "Banishwor Athokpam",
+        "alternateName": ["Banishwor", "Bani", "Bani Athokpam"],
+        "url": "https://banishwor.github.io/aboutme/",
+        "email": "mailto:banishwor@outlook.com",
+        "jobTitle": "Android & Systems Software Developer",
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Thoubal, Manipur, India"
         },
-        {
-          "@type": "WebSite",
-          "@id": "https://banishwor.github.io/#website",
-          "url": "https://banishwor.github.io/",
-          "name": "Banishwor Athokpam | Mobile Apps & Systems Developer",
-          "description": "Official mobile app developer hub and published author portfolio for Banishwor Athokpam. Featuring Manipur Calculator, Yek Salai, Manipuri Calendar, and Khutsuman.",
-          "inLanguage": ["en", "mni"],
-          "publisher": {
-            "@id": "https://banishwor.github.io/#person"
-          },
-          "author": {
-            "@id": "https://banishwor.github.io/#person"
-          }
+        "sameAs": [
+          "https://github.com/banishwor",
+          "https://www.linkedin.com/in/banishwor/",
+          "https://x.com/banishwor",
+          "https://www.facebook.com/banishwor",
+          "https://www.instagram.com/banishwor_ath/",
+          "https://baniat.blogspot.com/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://banishwor.github.io/#website",
+        "url": "https://banishwor.github.io/",
+        "name": "Banishwor Athokpam — Apps & Open-Source Software",
+        "description": "Primary catalog of Android apps, progressive web apps, and open-source software by Banishwor Athokpam.",
+        "author": { "@id": "https://banishwor.github.io/#person" },
+        "publisher": { "@id": "https://banishwor.github.io/#person" },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://banishwor.github.io/#manipur-calculator",
+        "name": "Manipur Calculator",
+        "softwareVersion": "1.16.0",
+        "operatingSystem": "Android",
+        "applicationCategory": "FinanceApplication",
+        "description": "Offline-first calculator combining traditional Manipuri land units (Pari, Lourak, Sangam), Indian gold weights (Tola, San, Chaning), and Loan EMI/interest tools using BigDecimal.",
+        "url": "https://banishwor.github.io/#manipur-calculator",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.manipurcalculator.app",
+        "image": "https://banishwor.github.io/assets/manipur_cal_icon.webp",
+        "screenshot": "https://banishwor.github.io/assets/manipur_cal_screenshot.webp",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+        "author": { "@id": "https://banishwor.github.io/#person" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://banishwor.github.io/#manipuri-calendar",
+        "name": "Manipuri Calendar 2027",
+        "softwareVersion": "4.4.0",
+        "operatingSystem": "Android, Web (PWA)",
+        "applicationCategory": "UtilitiesApplication",
+        "description": "Free and ad-free dual Meitei lunar and Gregorian calendar featuring 200+ festivals, interactive search, Android home screen widgets, and an installable PWA.",
+        "url": "https://banishwor.github.io/#manipuri-calendar",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.manipurcalendar",
+        "installUrl": "https://banishwor.github.io/manipuri-calendar-pwa/",
+        "image": "https://banishwor.github.io/assets/manipur_calendar_icon.webp",
+        "screenshot": "https://banishwor.github.io/assets/manipur_calendar_screenshot.webp",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+        "author": { "@id": "https://banishwor.github.io/#person" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://banishwor.github.io/#yek-salai",
+        "name": "Yek Salai",
+        "softwareVersion": "1.13.0",
+        "operatingSystem": "Android, Web",
+        "applicationCategory": "ReferenceApplication",
+        "description": "Meitei clan lineage explorer with 1,221+ surnames mapped across the 7 sacred clans and traditional marriage compatibility checks (Yek Tinnaba and Shairuk Tinnaba).",
+        "url": "https://banishwor.github.io/#yek-salai",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.yeksalaiapp",
+        "installUrl": "https://banishwor.github.io/yek-salai-website/",
+        "image": "https://banishwor.github.io/assets/yeksalai_icon.webp",
+        "screenshot": "https://banishwor.github.io/assets/yeksalai_screenshot.webp",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+        "author": { "@id": "https://banishwor.github.io/#person" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://banishwor.github.io/#khutsuman",
+        "name": "Khutsuman (ꯈꯨꯠꯁꯨꯃꯟ)",
+        "operatingSystem": "Android",
+        "applicationCategory": "BusinessApplication",
+        "description": "Offline-first digital Hisab ledger, daily attendance tracker, and PDF wage settlement manager for construction site supervisors and contractors.",
+        "url": "https://banishwor.github.io/#khutsuman",
+        "image": "https://banishwor.github.io/assets/khutsuman_icon.webp",
+        "screenshot": "https://banishwor.github.io/assets/khutsuman_screenshot.webp",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR",
+          "availability": "https://schema.org/PreOrder"
         },
-        {
-          "@type": "SoftwareApplication",
-          "@id": "https://banishwor.github.io/#manipur-calculator",
-          "name": "Manipur Calculator",
-          "applicationCategory": "FinanceApplication",
-          "operatingSystem": "Android",
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "INR"
-          },
-          "author": {
-            "@id": "https://banishwor.github.io/#person"
-          },
-          "description": "Specialized land unit converter (Pari, Lourak, Sangam), Indian gold weight converter, and loan EMI calculator for Manipur built with BigDecimal and offline Room DB."
-        },
-        {
-          "@type": "SoftwareApplication",
-          "@id": "https://banishwor.github.io/#manipuri-calendar",
-          "name": "Manipuri Calendar (Android & PWA)",
-          "applicationCategory": "UtilityApplication",
-          "operatingSystem": "Android, Web",
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "INR"
-          },
-          "author": {
-            "@id": "https://banishwor.github.io/#person"
-          },
-          "downloadUrl": "https://play.google.com/store/apps/details?id=com.manipurcalendar",
-          "installUrl": "https://banishwor.github.io/manipuri-calendar-pwa/",
-          "description": "Comprehensive dual lunar calendar with 200+ Manipuri festivals, Meitei Mayek numerals, Tatnaba and Thasi Maikei astrological indicators."
-        },
-        {
-          "@type": "SoftwareApplication",
-          "@id": "https://banishwor.github.io/#yek-salai",
-          "name": "Yek Salai",
-          "applicationCategory": "ReferenceApplication",
-          "operatingSystem": "Android, iOS",
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "INR"
-          },
-          "author": {
-            "@id": "https://banishwor.github.io/#person"
-          },
-          "description": "Meitei clan lineage explorer and marriage compatibility checker covering 860+ surnames across the 7 sacred clans based on customary laws."
-        },
-        {
-          "@type": "SoftwareApplication",
-          "@id": "https://banishwor.github.io/#khutsuman",
-          "name": "Khutsuman (ꯈꯨꯠꯁꯨꯃꯟ)",
-          "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Android",
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "INR"
-          },
-          "author": {
-            "@id": "https://banishwor.github.io/#person"
-          },
-          "description": "100% offline daily attendance and Hisab ledger manager for construction site supervisors, petty contractors (Mohoriks), master carpenters, and tradesmen."
-        },
-        {
-          "@type": "Book",
-          "@id": "https://banishwor.github.io/#book-echoes-of-silence",
-          "name": "The Echoes of Silence: Book I — The Silence Between Heartbeats",
-          "author": {
-            "@id": "https://banishwor.github.io/#person"
-          },
-          "isbn": "B0GT48RW96",
-          "bookFormat": "https://schema.org/EBook",
-          "url": "https://www.amazon.in/Echoes-Silence-Book-Between-Heartbeats-ebook/dp/B0GT48RW96",
-          "genre": "Literary Fiction, Coming-of-Age",
-          "datePublished": "2023",
-          "inLanguage": "en",
-          "description": "A novel exploring silent narratives, emotional architecture, and unspoken bonds through the perspective of Bren Atherton."
-        },
-        {
-          "@type": "Book",
-          "@id": "https://banishwor.github.io/#book-pushback",
-          "name": "Pushback: How Breakups Can Lead to Personal Growth and Development",
-          "author": {
-            "@id": "https://banishwor.github.io/#person"
-          },
-          "isbn": "B0BTB1JVVB",
-          "bookFormat": "https://schema.org/EBook",
-          "url": "https://www.amazon.in/Pushback-Breakups-Personal-Growth-Development-ebook/dp/B0BTB1JVVB",
-          "genre": "Self-Help, Personal Transformation, Psychology",
-          "datePublished": "2023",
-          "inLanguage": "en",
-          "description": "A practical guide on emotional sovereignty, cognitive reframing, and turning heartbreak into academic focus and athletic discipline."
-        }
-      ]
-    }
-    </script>
-    <!-- Dark Mode Initializer to prevent flicker -->
-    <script>
-        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-            document.documentElement.classList.add('dark');
-        } else {
-            document.documentElement.classList.remove('dark');
-        }
-    </script>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-        }
-    </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #f8fafc;
-            color: #1e293b;
-            transition: background-color 0.25s ease, color 0.25s ease;
-        }
-
-        .dark body {
-            background-color: #0b1120;
-            color: #f1f5f9;
-        }
-
-        .gradient-text {
-            background: linear-gradient(135deg, #2563eb, #7c3aed, #06b6d4);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .dark .gradient-text {
-            background: linear-gradient(135deg, #60a5fa, #a78bfa, #38bdf8);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .card {
-            background-color: #ffffff;
-            border: 1px solid #e2e8f0;
-            border-radius: 1rem;
-            transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
-        }
-
-        .card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 20px -3px rgba(37, 99, 235, 0.08), 0 4px 6px -2px rgba(37, 99, 235, 0.04);
-        }
-
-        .dark .card {
-            background-color: #151f32;
-            border-color: #243049;
-            box-shadow: 0 4px 16px -2px rgba(0, 0, 0, 0.3);
-        }
-
-        .dark .card:hover {
-            border-color: #384b70;
-            box-shadow: 0 12px 24px -4px rgba(0, 0, 0, 0.5);
-        }
-
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            padding: 0.75rem 1.5rem;
-            border-radius: 0.625rem;
-            font-weight: 600;
-            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-            text-decoration: none;
-        }
-
-        .btn:active {
-            transform: scale(0.97);
-        }
-
-        .btn-primary {
-            background-color: #2563eb;
-            color: #ffffff;
-            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
-        }
-
-        .btn-primary:hover {
-            background-color: #1d4ed8;
-            box-shadow: 0 6px 16px rgba(37, 99, 235, 0.3);
-        }
-
-        .dark .btn-primary {
-            background-color: #3b82f6;
-            box-shadow: 0 4px 14px rgba(59, 130, 246, 0.25);
-        }
-
-        .dark .btn-primary:hover {
-            background-color: #2563eb;
-            box-shadow: 0 6px 20px rgba(59, 130, 246, 0.35);
-        }
-
-        .btn-secondary {
-            background-color: transparent;
-            border: 1px solid #2563eb;
-            color: #2563eb;
-        }
-
-        .btn-secondary:hover {
-            background-color: #2563eb;
-            color: #ffffff;
-        }
-
-        .dark .btn-secondary {
-            border-color: #60a5fa;
-            color: #60a5fa;
-        }
-
-        .dark .btn-secondary:hover {
-            background-color: #2563eb;
-            color: #ffffff;
-        }
-
-        /* Focus rings for keyboard accessibility */
-        a:focus-visible, button:focus-visible {
-            outline: 2px solid #3b82f6 !important;
-            outline-offset: 3px !important;
-        }
-
-        /* Animation for scroll */
-        .reveal {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-        }
-
-        .reveal.is-visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Reduced motion support */
-        @media (prefers-reduced-motion: reduce) {
-            .reveal, .card, .btn, * {
-                animation-duration: 0.001ms !important;
-                animation-iteration-count: 1 !important;
-                transition-duration: 0.001ms !important;
-                scroll-behavior: auto !important;
-                transform: none !important;
-            }
-        }
-    </style>
+        "author": { "@id": "https://banishwor.github.io/#person" }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "claristatus",
+        "codeRepository": "https://github.com/banishwor/claristatus",
+        "programmingLanguage": ["Rust", "Kotlin"],
+        "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+        "description": "Free, private Android WhatsApp Status HD optimizer supporting 1080p uploads via on-phone whatsapp-rust or PC companion fallback.",
+        "author": { "@id": "https://banishwor.github.io/#person" }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "dukandar-by-bani",
+        "codeRepository": "https://github.com/banishwor/dukandar-by-bani",
+        "url": "https://banishwor.github.io/dukandar-by-bani/",
+        "programmingLanguage": "TypeScript",
+        "license": "https://opensource.org/licenses/MIT",
+        "description": "Offline-first POS, inventory, double-entry ledger, and khata accounting PWA for retailers and wholesalers.",
+        "author": { "@id": "https://banishwor.github.io/#person" }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "meitei-calendar-engine",
+        "codeRepository": "https://github.com/banishwor/meitei-calendar-engine",
+        "programmingLanguage": "Python",
+        "license": "https://www.gnu.org/licenses/lgpl-3.0.html",
+        "description": "Astronomical Meitei lunisolar calendar engine computed from NASA DE421 ephemeris data (1950–2099).",
+        "author": { "@id": "https://banishwor.github.io/#person" }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "esei",
+        "codeRepository": "https://github.com/banishwor/esei",
+        "programmingLanguage": "Kotlin",
+        "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+        "description": "Active Android YouTube Music client fork with word-synced lyrics and encrypted offline downloads.",
+        "author": { "@id": "https://banishwor.github.io/#person" }
+      }
+    ]
+  }
+  </script>
 </head>
 
-<body class="bg-slate-50 text-slate-800 dark:bg-[#0b1120] dark:text-slate-100 transition-colors duration-200">
+<body id="top">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Header -->
-    <header class="bg-white/85 dark:bg-[#0b1120]/85 backdrop-blur-md sticky top-0 z-50 border-b border-slate-200/80 dark:border-slate-800 transition-colors duration-200">
-        <nav class="container mx-auto px-6 py-3.5 flex justify-between items-center">
-            <!-- Brand -->
-            <a href="#" class="flex items-center gap-2.5 text-xl font-bold gradient-text group">
-                <span class="w-2.5 h-2.5 rounded-full bg-blue-600 dark:bg-blue-400 group-hover:scale-125 transition-transform duration-200"></span>
-                <span>Banishwor Athokpam</span>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Banishwor Athokpam, back to top">
+        <span class="brand-mark" aria-hidden="true">BA</span>
+        <span>Banishwor Athokpam</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <div class="dropdown">
+          <button type="button" id="apps-dropdown-btn" class="nav-item" aria-expanded="false" aria-controls="apps-dropdown-menu">
+            <span>Apps</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
+            </svg>
+          </button>
+          <div id="apps-dropdown-menu" class="dropdown-panel" aria-label="Applications menu">
+            <a href="#manipur-calculator" class="dropdown-link">
+              <img src="assets/manipur_cal_icon.webp" alt="" width="160" height="160">
+              <span class="dropdown-meta">
+                <span class="dropdown-title">Manipur Calculator</span>
+                <span class="dropdown-desc">Land, gold &amp; EMI utility</span>
+              </span>
             </a>
-
-            <!-- Desktop Navigation -->
-            <div class="hidden lg:flex items-center space-x-6 text-sm font-medium">
-                <!-- Apps Dropdown -->
-                <div class="relative group">
-                    <button id="apps-dropdown-btn" class="nav-link flex items-center gap-1.5 py-2 text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition" aria-expanded="false" aria-haspopup="true">
-                        <span>Apps</span>
-                        <svg class="w-4 h-4 transition-transform duration-200 group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                        </svg>
-                    </button>
-                    <!-- Dropdown Menu -->
-                    <div class="absolute left-0 mt-1 w-64 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 p-2 z-50">
-                        <a href="#manipur-calculator" class="flex items-center gap-3 p-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700/60 transition">
-                            <img src="assets/manipur_cal_icon.png" class="w-8 h-8 rounded-lg shadow-sm" alt="Manipur Calculator">
-                            <div>
-                                <div class="font-semibold text-slate-800 dark:text-slate-100 text-xs">Manipur Calculator</div>
-                                <div class="text-[11px] text-slate-500 dark:text-slate-400">Land, Gold & Finance</div>
-                            </div>
-                        </a>
-                        <a href="#yek-salai" class="flex items-center gap-3 p-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700/60 transition">
-                            <img src="assets/yeksalai_icon.png" class="w-8 h-8 rounded-lg shadow-sm" alt="Yek Salai">
-                            <div>
-                                <div class="font-semibold text-slate-800 dark:text-slate-100 text-xs">Yek Salai</div>
-                                <div class="text-[11px] text-slate-500 dark:text-slate-400">Meitei Clan Heritage</div>
-                            </div>
-                        </a>
-                        <a href="#manipuri-calendar" class="flex items-center gap-3 p-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700/60 transition">
-                            <img src="assets/manipur_calendar_icon.png" class="w-8 h-8 rounded-lg shadow-sm" alt="Manipuri Calendar">
-                            <div>
-                                <div class="font-semibold text-slate-800 dark:text-slate-100 text-xs">Manipuri Calendar</div>
-                                <div class="text-[11px] text-slate-500 dark:text-slate-400">Android App & PWA</div>
-                            </div>
-                        </a>
-                        <a href="#khutsuman" class="flex items-center gap-3 p-2.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700/60 transition">
-                            <img src="assets/khutsuman_icon.jpg" class="w-8 h-8 rounded-lg object-cover shadow-sm" alt="Khutsuman">
-                            <div>
-                                <div class="font-semibold text-slate-800 dark:text-slate-100 text-xs flex items-center gap-1.5">
-                                    Khutsuman
-                                    <span class="px-1.5 py-0.2 bg-blue-100 text-blue-700 dark:bg-blue-900/60 dark:text-blue-300 text-[9px] rounded font-medium">Beta</span>
-                                </div>
-                                <div class="text-[11px] text-slate-500 dark:text-slate-400">Daily Wage & Hisab</div>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-
-                <a href="#archived-experiments" class="nav-link text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition">Archived & Labs</a>
-                <a href="https://banishwor.github.io/Wall-of-Gratitude/" target="_blank" rel="noopener noreferrer" class="nav-link text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition font-medium">Wall of Gratitude</a>
-
-                <!-- Full Developer Profile Pill -->
-                <a href="https://banishwor.github.io/aboutme" target="_blank" rel="noopener noreferrer"
-                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-blue-600/30 dark:border-blue-400/30 bg-blue-50 dark:bg-blue-950/40 text-blue-600 dark:text-blue-400 hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 dark:hover:text-white transition shadow-sm font-medium text-xs">
-                    <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
-                    </svg>
-                    Full Developer Profile
-                </a>
-
-                <a href="/app-ads.txt" class="text-slate-400 dark:text-slate-500 hover:text-blue-600 dark:hover:text-blue-400 transition text-xs">app-ads.txt</a>
-
-                <!-- Theme Toggle Button -->
-                <button id="theme-toggle" aria-label="Toggle theme" class="p-2 rounded-lg text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-                    <!-- Sun Icon (dark mode active) -->
-                    <svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                        <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd"/>
-                    </svg>
-                    <!-- Moon Icon (light mode active) -->
-                    <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                        <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"/>
-                    </svg>
-                </button>
-            </div>
-
-            <!-- Mobile Controls (Theme Toggle + Menu Button) -->
-            <div class="flex items-center gap-2 lg:hidden">
-                <button id="theme-toggle-mobile" aria-label="Toggle theme" class="p-2 rounded-lg text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-                    <svg id="theme-toggle-light-icon-mobile" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                        <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd"/>
-                    </svg>
-                    <svg id="theme-toggle-dark-icon-mobile" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-                        <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"/>
-                    </svg>
-                </button>
-                <button id="menu-btn" class="p-2 text-slate-700 dark:text-slate-200 focus:outline-none rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
-                    </svg>
-                </button>
-            </div>
-        </nav>
-        
-        <!-- Mobile Menu Drawer -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-white dark:bg-[#0b1120] border-t border-slate-200 dark:border-slate-800 transition-colors duration-200">
-            <div class="px-6 py-3 space-y-1">
-                <p class="text-[11px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider px-2 pt-2">Applications</p>
-                <a href="#manipur-calculator" class="block py-2 px-3 text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 rounded-lg">Manipur Calculator</a>
-                <a href="#yek-salai" class="block py-2 px-3 text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 rounded-lg">Yek Salai</a>
-                <a href="#manipuri-calendar" class="block py-2 px-3 text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 rounded-lg">Manipuri Calendar</a>
-                <a href="#khutsuman" class="block py-2 px-3 text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 rounded-lg flex items-center justify-between">
-                    <span>Khutsuman</span>
-                    <span class="px-1.5 py-0.5 bg-blue-100 dark:bg-blue-900/60 text-blue-700 dark:text-blue-300 text-[10px] rounded font-medium">Beta</span>
-                </a>
-                <p class="text-[11px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider px-2 pt-3">Labs & Links</p>
-                <a href="#archived-experiments" class="block py-2 px-3 text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 rounded-lg">Archived & Labs</a>
-                <a href="https://banishwor.github.io/Wall-of-Gratitude/" target="_blank" rel="noopener noreferrer" class="block py-2 px-3 text-sm text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 rounded-lg">Wall of Gratitude</a>
-                <a href="https://banishwor.github.io/aboutme" target="_blank" rel="noopener noreferrer" class="block py-2 px-3 text-sm font-medium text-blue-600 dark:text-blue-400 hover:bg-blue-50 dark:hover:bg-blue-950/40 rounded-lg">Full Developer Profile</a>
-                <a href="/app-ads.txt" class="block py-2 px-3 text-xs text-slate-400 dark:text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800/80 rounded-lg">app-ads.txt</a>
-            </div>
+            <a href="#manipuri-calendar" class="dropdown-link">
+              <img src="assets/manipur_calendar_icon.webp" alt="" width="160" height="160">
+              <span class="dropdown-meta">
+                <span class="dropdown-title">Manipuri Calendar 2027</span>
+                <span class="dropdown-desc">Dual lunar calendar &amp; PWA</span>
+              </span>
+            </a>
+            <a href="#yek-salai" class="dropdown-link">
+              <img src="assets/yeksalai_icon.webp" alt="" width="160" height="160">
+              <span class="dropdown-meta">
+                <span class="dropdown-title">Yek Salai</span>
+                <span class="dropdown-desc">Meitei clan lineage &amp; rules</span>
+              </span>
+            </a>
+            <a href="#khutsuman" class="dropdown-link">
+              <img src="assets/khutsuman_icon.webp" alt="" width="160" height="160">
+              <span class="dropdown-meta">
+                <span class="dropdown-title">Khutsuman (Beta)</span>
+                <span class="dropdown-desc">Daily wage &amp; hisab ledger</span>
+              </span>
+            </a>
+          </div>
         </div>
-    </header>
 
-    <!-- Main Content -->
-    <main class="container mx-auto px-6 py-12 md:py-20">
+        <a href="#open-source" class="nav-item">Open Source</a>
+        <a href="#archive" class="nav-item">Archive</a>
 
-        <!-- Hero Section -->
-        <section class="text-center mb-20 max-w-4xl mx-auto">
-            <!-- Developer Identity Pill -->
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200/80 dark:border-blue-800/80 text-blue-700 dark:text-blue-300 text-xs font-semibold mb-6 shadow-sm">
-                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                <span>Banishwor Athokpam — Mobile & Edge Systems Developer</span>
-            </div>
+        <span class="nav-divider" aria-hidden="true"></span>
 
-            <h1 class="text-4xl md:text-6xl font-bold mb-4 tracking-tight">Apps for Manipur</h1>
-            <p class="text-lg md:text-xl text-slate-600 dark:text-slate-300 max-w-2xl mx-auto leading-relaxed">
-                Crafting modern, user-friendly mobile applications that bridge cultural heritage, local economy, and everyday utility for the community.
-            </p>
+        <a href="https://banishwor.github.io/aboutme/" target="_blank" rel="noopener noreferrer" class="nav-profile">
+          <span>About</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+          </svg>
+        </a>
 
-            <!-- Tech Stack Chips -->
-            <div class="flex flex-wrap justify-center items-center gap-2 mt-6 mb-8">
-                <span class="px-3 py-1 text-xs font-medium rounded-lg bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 shadow-sm">Kotlin & Jetpack Compose</span>
-                <span class="px-3 py-1 text-xs font-medium rounded-lg bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 shadow-sm">Room (100% Offline-First)</span>
-                <span class="px-3 py-1 text-xs font-medium rounded-lg bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 shadow-sm">React Native</span>
-                <span class="px-3 py-1 text-xs font-medium rounded-lg bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 shadow-sm">React / PWA</span>
-                <span class="px-3 py-1 text-xs font-medium rounded-lg bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 shadow-sm">On-Device Edge AI</span>
-            </div>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" />
+          </svg>
+        </button>
+      </nav>
 
-            <!-- Impact & Stat Metrics -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-slate-200/80 dark:border-slate-800/80 text-center">
-                <div class="p-3 rounded-xl bg-white/60 dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800">
-                    <div class="text-2xl md:text-3xl font-extrabold text-blue-600 dark:text-blue-400">4</div>
-                    <div class="text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5">Heritage & Utility Apps</div>
-                </div>
-                <div class="p-3 rounded-xl bg-white/60 dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800">
-                    <div class="text-2xl md:text-3xl font-extrabold text-emerald-600 dark:text-emerald-400">100%</div>
-                    <div class="text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5">Offline-First Engine</div>
-                </div>
-                <div class="p-3 rounded-xl bg-white/60 dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800">
-                    <div class="text-2xl md:text-3xl font-extrabold text-purple-600 dark:text-purple-400">0</div>
-                    <div class="text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5">Ads in Cultural Apps</div>
-                </div>
-                <div class="p-3 rounded-xl bg-white/60 dark:bg-slate-800/40 border border-slate-100 dark:border-slate-800">
-                    <div class="text-2xl md:text-3xl font-extrabold text-amber-600 dark:text-amber-400">100%</div>
-                    <div class="text-xs text-slate-500 dark:text-slate-400 font-medium mt-0.5">Community Driven</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Manipur Calculator Section -->
-        <section id="manipur-calculator" class="mb-24 scroll-mt-20">
-            <div class="flex flex-col lg:flex-row items-center gap-12">
-                <!-- App Info -->
-                <div class="lg:w-1/2 text-center lg:text-left">
-                    <div class="flex items-center justify-center lg:justify-start gap-4 mb-4">
-                        <img src="assets/manipur_cal_icon.png" alt="Manipur Calculator Icon"
-                            class="rounded-2xl shadow-md w-20 h-20">
-                        <h2 class="text-3xl md:text-4xl font-bold">Manipur Calculator</h2>
-                    </div>
-                    <p class="text-lg text-gray-600 mb-6">
-                        A comprehensive tool combining traditional Manipuri land and gold units with modern financial
-                        calculators, built for precision and ease of use.
-                    </p>
-                    <div class="flex gap-4 justify-center lg:justify-start">
-                        <a href="https://play.google.com/store/apps/details?id=com.manipurcalculator.app"
-                            target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                            <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
-                                <path
-                                    d="M17.523 2a2.478 2.478 0 0 1 2.477 2.477v15.046A2.478 2.478 0 0 1 17.523 22H6.477A2.478 2.478 0 0 1 4 19.523V4.477A2.478 2.478 0 0 1 6.477 2h11.046ZM12 20.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm-5-15h10V4H7v1.5Z" />
-                            </svg>
-                            Get it on Google Play
-                        </a>
-                    </div>
-                </div>
-                <!-- App Screenshot -->
-                <div class="lg:w-1/2 flex justify-center">
-                    <div class="card p-2.5 max-w-xs">
-                        <img src="assets/manipur_cal_screenshot.jpg" alt="Manipur Calculator Screenshot" loading="lazy" decoding="async"
-                            class="rounded-lg w-full">
-                    </div>
-                </div>
-            </div>
-            <!-- Features -->
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Land Unit Converter</h3>
-                    <p class="text-gray-600">Precisely convert between Pari, Lourak, Sangam, and other traditional
-                        Manipuri land units.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Gold Weight Converter</h3>
-                    <p class="text-gray-600">Easily convert Tola, San, Chaning, and more, based on standard Indian gold
-                        weights.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Financial Calculators</h3>
-                    <p class="text-gray-600">Calculate Loan EMIs (Gold/Car) and Simple/Compound Interest with flexible
-                        options.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Modern & Precise</h3>
-                    <p class="text-gray-600">Built with Kotlin & Jetpack Compose using BigDecimal for error-free
-                        calculations.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Fully Offline</h3>
-                    <p class="text-gray-600">All features work perfectly without any internet connection, ensuring
-                        reliability.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Persistent History</h3>
-                    <p class="text-gray-600">Saves your calculation history locally using a Room database for easy
-                        reference.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Yek Salai Section -->
-        <section id="yek-salai" class="mb-24 scroll-mt-20">
-            <div class="flex flex-col lg:flex-row-reverse items-center gap-12">
-                <!-- App Info -->
-                <div class="lg:w-1/2 text-center lg:text-left">
-                    <div class="flex items-center justify-center lg:justify-start gap-4 mb-4">
-                        <img src="assets/yeksalai_icon.png" alt="Yek Salai Icon"
-                            class="rounded-2xl shadow-md w-20 h-20">
-                        <h2 class="text-3xl md:text-4xl font-bold">Yek Salai</h2>
-                    </div>
-                    <p class="text-lg text-gray-600 mb-6">
-                        A digital guide to Meitei cultural heritage, preserving the traditional clan system and marriage
-                        customs for future generations.
-                    </p>
-                    <div class="flex gap-4 justify-center lg:justify-start">
-                        <a href="https://play.google.com/store/apps/details?id=com.yeksalaiapp" target="_blank"
-                            rel="noopener noreferrer" class="btn btn-primary">
-                            <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
-                                <path
-                                    d="M17.523 2a2.478 2.478 0 0 1 2.477 2.477v15.046A2.478 2.478 0 0 1 17.523 22H6.477A2.478 2.478 0 0 1 4 19.523V4.477A2.478 2.478 0 0 1 6.477 2h11.046ZM12 20.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm-5-15h10V4H7v1.5Z" />
-                            </svg>
-                            Get it on Google Play
-                        </a>
-                    </div>
-                </div>
-                <!-- App Screenshot -->
-                <div class="lg:w-1/2 flex justify-center">
-                    <div class="card p-2.5 max-w-xs">
-                        <img src="assets/yeksalai_screenshot.jpg" alt="Yek Salai Screenshot" class="rounded-lg w-full" loading="lazy" decoding="async">
-                    </div>
-                </div>
-            </div>
-            <!-- Features -->
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Clan Identification</h3>
-                    <p class="text-gray-600">Instantly find which of the 7 sacred clans a surname belongs to from a
-                        database of 860+.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Marriage Compatibility</h3>
-                    <p class="text-gray-600">Check traditional marriage rules like Yek Tinnaba and Shairuk Tinnaba
-                        instantly.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Cultural Education</h3>
-                    <p class="text-gray-600">An interactive FAQ section to learn about Meitei customs, history, and
-                        traditions.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Community Driven</h3>
-                    <p class="text-gray-600">Users can suggest corrections, ensuring the data remains accurate and
-                        up-to-date.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Cross-Platform</h3>
-                    <p class="text-gray-600">Built with React Native for a seamless experience on both Android and iOS
-                        devices.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Always Updated</h3>
-                    <p class="text-gray-600">Data is managed via a web panel and synced instantly using Firebase Remote
-                        Config.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Manipuri Calendar Section -->
-        <section id="manipuri-calendar" class="mb-24 scroll-mt-20">
-            <div class="flex flex-col lg:flex-row items-center gap-12">
-                <!-- App Info -->
-                <div class="lg:w-1/2 text-center lg:text-left">
-                    <div class="flex items-center justify-center lg:justify-start gap-4 mb-4">
-                        <img src="assets/manipur_calendar_icon.png" alt="Manipuri Calendar Icon"
-                            class="rounded-2xl shadow-md w-20 h-20">
-                        <h2 class="text-3xl md:text-4xl font-bold">Manipuri Calendar</h2>
-                    </div>
-                    <p class="text-lg text-gray-600 mb-6">
-                        Your complete Manipuri cultural companion. Available as both a native Android app and a
-                        Progressive Web App (PWA), this 100% free and ad-free experience helps you discover the rich
-                        heritage of Manipur.
-                    </p>
-                    <div class="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
-                        <!-- Play Store Button -->
-                        <a href="https://play.google.com/store/apps/details?id=com.manipurcalendar" target="_blank"
-                            rel="noopener noreferrer" class="btn btn-primary text-sm px-4 py-2.5">
-                            <svg class="w-5 h-5 mr-2 shrink-0" fill="currentColor" viewBox="0 0 24 24">
-                                <path
-                                    d="M17.523 2a2.478 2.478 0 0 1 2.477 2.477v15.046A2.478 2.478 0 0 1 17.523 22H6.477A2.478 2.478 0 0 1 4 19.523V4.477A2.478 2.478 0 0 1 6.477 2h11.046ZM12 20.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm-5-15h10V4H7v1.5Z" />
-                            </svg>
-                            Get Android App
-                        </a>
-                        <!-- Android PWA Button -->
-                        <a href="https://banishwor.github.io/manipuri-calendar-pwa/?install=auto" target="_blank"
-                            rel="noopener noreferrer" class="btn btn-secondary text-sm px-4 py-2.5">
-                            <svg class="w-5 h-5 mr-2 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5"
-                                viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round"
-                                    d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-                            </svg>
-                            PWA for Android
-                        </a>
-                        <!-- iOS PWA Button -->
-                        <button id="open-ios-pwa-btn" class="btn btn-secondary text-sm px-4 py-2.5 cursor-pointer">
-                            <svg class="w-5 h-5 mr-2 shrink-0" fill="currentColor" viewBox="0 0 24 24">
-                                <path
-                                    d="M17.05 20.28c-.98.95-2.05.88-3.08.4-1.09-.5-2.08-.48-3.24 0-1.44.62-2.2.44-3.06-.4C4.79 17.25 4.34 11.23 6.94 7.64c1.3-1.8 3.12-1.92 4.19-1.92 1.34 0 2.22.61 2.87.61.64 0 1.95-.77 3.53-.61 1.63.16 2.86.85 3.51 1.83-3.26 1.96-2.73 6.13-.01 7.23-1.02 2.5-2.27 4.19-3.93 5.5m-3.48-15c-.2-2.6 1.9-4.7 4.2-4.9.3 2.9-2.2 5.1-4.2 4.9" />
-                            </svg>
-                            PWA for iOS
-                        </button>
-                    </div>
-                </div>
-                <!-- App Screenshot -->
-                <div class="lg:w-1/2 flex justify-center">
-                    <div class="card p-2.5 max-w-xs">
-                        <img src="assets/manipur_calendar_screenshot.jpg" alt="Manipur Calendar Screenshot" loading="lazy" decoding="async"
-                            class="rounded-lg w-full">
-                    </div>
-                </div>
-            </div>
-            <!-- Features -->
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Dual Calendar System</h3>
-                    <p class="text-gray-600">Seamlessly switch between the traditional Meitei lunar calendar and the
-                        Gregorian calendar.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Interactive Search</h3>
-                    <p class="text-gray-600">Quickly search calendar days, traditional festivals, and community
-                        observances instantly.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Events & Observances</h3>
-                    <p class="text-gray-600">Explore complete schedules for public holidays, lunar festivals, and
-                        calendar-specific dates.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Android Home Screen Widgets</h3>
-                    <p class="text-gray-600">Customize your Android home screen with 2×2, 4×1, and 4×2 calendar widgets
-                        for quick access to today's Meitei and Gregorian dates, festivals, and important observances.
-                    </p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Android & PWA Support</h3>
-                    <p class="text-gray-600">Available as an Android app and a Progressive Web App (PWA), installable on
-                        Android, iPhone, iPad, Windows, macOS, and other modern devices.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Ad-Free & Free</h3>
-                    <p class="text-gray-600">Developed specifically for the community with authentic sources. Always
-                        free, and completely ad-free on both Android and PWA.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Khutsuman Section -->
-        <section id="khutsuman" class="mb-24 scroll-mt-20">
-            <div class="flex flex-col lg:flex-row-reverse items-center gap-12">
-                <!-- App Info -->
-                <div class="lg:w-1/2 text-center lg:text-left">
-                    <div class="flex items-center justify-center lg:justify-start gap-4 mb-4">
-                        <img src="assets/khutsuman_icon.jpg" alt="Khutsuman Icon"
-                            class="rounded-2xl shadow-md w-20 h-20 object-cover shrink-0">
-                        <div>
-                            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
-                                <h2 class="text-3xl md:text-4xl font-bold">Khutsuman <span class="text-2xl font-normal text-gray-500">(ꯈꯨꯠꯁꯨꯃꯟ)</span></h2>
-                                <span class="px-2.5 py-0.5 text-xs font-semibold rounded-full bg-blue-100 text-blue-800 border border-blue-200">Beta • Coming Soon</span>
-                            </div>
-                            <p class="text-sm text-gray-500 mt-1">Daily Wage, Attendance & Hisab Manager</p>
-                        </div>
-                    </div>
-                    <p class="text-lg text-gray-600 mb-6">
-                        A modern, dispute-free digital Hisab ledger designed specifically for site supervisors, petty contractors (<em>Mohoriks</em>), carpenters, and daily wage workers. Eliminates fragile paper notebooks (<em>Khata</em>) with transparent, 100% offline daily attendance and wage settlement tracking.
-                    </p>
-                    <div class="flex gap-4 justify-center lg:justify-start">
-                        <span class="btn btn-primary opacity-75 cursor-not-allowed">
-                            <svg class="w-5 h-5 mr-2 shrink-0" fill="currentColor" viewBox="0 0 24 24">
-                                <path
-                                    d="M17.523 2a2.478 2.478 0 0 1 2.477 2.477v15.046A2.478 2.478 0 0 1 17.523 22H6.477A2.478 2.478 0 0 1 4 19.523V4.477A2.478 2.478 0 0 1 6.477 2h11.046ZM12 20.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm-5-15h10V4H7v1.5Z" />
-                            </svg>
-                            Coming Soon to Google Play
-                        </span>
-                    </div>
-                </div>
-                <!-- App Screenshot -->
-                <div class="lg:w-1/2 flex justify-center">
-                    <div class="card p-2.5 max-w-xs shadow-md">
-                        <img src="assets/khutsuman_screenshot.png" alt="Khutsuman Screenshot" class="rounded-lg w-full" loading="lazy" decoding="async">
-                    </div>
-                </div>
-            </div>
-            <!-- Features -->
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">100% Offline & Private</h3>
-                    <p class="text-gray-600">Engineered for job sites with poor connectivity. All data is stored locally in an encrypted Room database on your phone.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Smart Daily Attendance</h3>
-                    <p class="text-gray-600">Quickly mark Present (1.0), Half-Day (0.5), Overtime, or Absent with duplicate prevention and auto-accountability.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Multi-Site Management</h3>
-                    <p class="text-gray-600">Organize multiple job sites, configure worker-specific daily rates, and track client advances and expenses for net profit.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">WhatsApp PDF Receipts</h3>
-                    <p class="text-gray-600">Generate clean, professional vector PDF statements formatted in ₹ (INR) to share with workers and clients via WhatsApp.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Editable Worker Statements</h3>
-                    <p class="text-gray-600">Review days worked, gross wages earned, advances paid, and balance due with instant recalculation on any past edits.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Modern Native Android</h3>
-                    <p class="text-gray-600">Crafted with Kotlin, Jetpack Compose, Material Design 3, and clean MVVM architecture for high responsiveness.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Archived & Experimental Projects Section Heading -->
-        <section id="archived-experiments" class="text-center my-20 pt-12 border-t border-gray-200 scroll-mt-20">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-700 text-xs font-semibold mb-4">
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
-                </svg>
-                Engineering Labs & Archive
-            </div>
-            <h2 class="text-4xl md:text-5xl font-bold mb-4">Prototypes & Archived Projects</h2>
-            <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
-                Explorations in civic technology, on-device machine learning, and creative tools — showcasing technical experiments, real-world constraints, and engineering lessons.
-            </p>
-        </section>
-
-        <!-- LeikaiFix Section -->
-        <section id="leikaifix" class="mb-24 scroll-mt-20">
-            <div class="flex flex-col lg:flex-row-reverse items-center gap-12">
-                <!-- App Info -->
-                <div class="lg:w-1/2 text-center lg:text-left">
-                    <div class="flex items-center justify-center lg:justify-start gap-4 mb-4">
-                        <div class="w-20 h-20 rounded-2xl bg-orange-50 border border-orange-200 flex items-center justify-center text-orange-600 shadow-md shrink-0">
-                            <svg class="w-10 h-10" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
-                            </svg>
-                        </div>
-                        <div>
-                            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
-                                <h2 class="text-3xl md:text-4xl font-bold">LeikaiFix</h2>
-                                <span class="px-2.5 py-0.5 text-xs font-semibold rounded-full bg-amber-100 text-amber-800 border border-amber-200">Prototype • Paused</span>
-                            </div>
-                            <p class="text-sm text-gray-500 mt-1">Civic Infrastructure & Public Accountability</p>
-                        </div>
-                    </div>
-                    <p class="text-lg text-gray-600 mb-6">
-                        A community-driven civic tech platform empowering citizens across Manipur to report local infrastructure issues (potholes, water supply, power grid failures) by uploading photos with automatic geotagging and mapping to the concerned MLA constituency.
-                    </p>
-                    
-                    <!-- Takeaway / Post-Mortem Alert -->
-                    <div class="bg-amber-50/90 border-l-4 border-amber-500 p-4 rounded-r-lg mb-6 text-left">
-                        <p class="text-xs font-bold text-amber-800 uppercase tracking-wide">Project Status & Takeaway</p>
-                        <p class="text-sm text-amber-900 mt-1">
-                            Included transparency analytics like the <em>"Most Neglected Constituencies"</em> and a public civic accountability leaderboard. While technically viable, active development was paused to safeguard against sensitive regulatory, administrative, and legal risks.
-                        </p>
-                    </div>
-
-                    <div class="flex gap-3 justify-center lg:justify-start">
-                        <span class="inline-flex items-center px-4 py-2 rounded-lg bg-gray-100 text-gray-700 text-sm font-medium border border-gray-200">
-                            <svg class="w-4 h-4 mr-2 text-amber-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                            </svg>
-                            Civic Tech Case Study
-                        </span>
-                    </div>
-                </div>
-                <!-- App Screenshot -->
-                <div class="lg:w-1/2 flex justify-center">
-                    <div class="card p-2.5 max-w-xs shadow-md">
-                        <img src="assets/leikaifix_screenshot.jpeg" alt="LeikaiFix Screenshot" loading="lazy" decoding="async"
-                            class="rounded-lg w-full object-cover">
-                    </div>
-                </div>
-            </div>
-            <!-- Features -->
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Public Issue Reporting</h3>
-                    <p class="text-gray-600">Citizens easily snap photos and describe road damage, water supply disruptions, or civic hazards with geolocation.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Automated MLA Tagging</h3>
-                    <p class="text-gray-600">Spatial mapping to correlate reported civic issues directly with the responsible legislative constituency and leader.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Neglected Constituencies</h3>
-                    <p class="text-gray-600">Data-driven ranking highlighting unresolved issues per constituency to encourage transparent governance and accountability.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- AI Keyboard Section -->
-        <section id="ai-keyboard" class="mb-24 scroll-mt-20">
-            <div class="flex flex-col lg:flex-row items-center gap-12">
-                <!-- App Info -->
-                <div class="lg:w-1/2 text-center lg:text-left">
-                    <div class="flex items-center justify-center lg:justify-start gap-4 mb-4">
-                        <div class="w-20 h-20 rounded-2xl bg-indigo-50 border border-indigo-200 flex items-center justify-center text-indigo-600 shadow-md shrink-0">
-                            <svg class="w-10 h-10" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
-                            </svg>
-                        </div>
-                        <div>
-                            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
-                                <h2 class="text-3xl md:text-4xl font-bold">On-Device AI Keyboard</h2>
-                                <span class="px-2.5 py-0.5 text-xs font-semibold rounded-full bg-slate-100 text-slate-800 border border-slate-200">R&D • Archived</span>
-                            </div>
-                            <p class="text-sm text-gray-500 mt-1">Edge NLP & Privacy-Preserving Android IME</p>
-                        </div>
-                    </div>
-                    <p class="text-lg text-gray-600 mb-6">
-                        An intelligent, privacy-first Android keyboard based on the open-source <strong>FlorisBoard</strong>. Integrated a lightweight offline open-source language model directly on the handset to paraphrase, correct grammar, and modify writing tone with zero cloud dependencies.
-                    </p>
-                    
-                    <!-- Takeaway / Post-Mortem Alert -->
-                    <div class="bg-indigo-50/90 border-l-4 border-indigo-500 p-4 rounded-r-lg mb-6 text-left">
-                        <p class="text-xs font-bold text-indigo-800 uppercase tracking-wide">Engineering Insight & Hardware Limits</p>
-                        <p class="text-sm text-indigo-900 mt-1">
-                            While the local model performed smoothly on high-tier flagship processors, token inference latency and RAM pressure hindered typing responsiveness on budget Android devices (the primary target audience). Archived pending lighter models and faster mobile NPUs.
-                        </p>
-                    </div>
-
-                    <div class="flex gap-3 justify-center lg:justify-start">
-                        <span class="inline-flex items-center px-4 py-2 rounded-lg bg-gray-100 text-gray-700 text-sm font-medium border border-gray-200">
-                            <svg class="w-4 h-4 mr-2 text-indigo-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                            </svg>
-                            FlorisBoard Fork / Edge AI Study
-                        </span>
-                    </div>
-                </div>
-                <!-- App Screenshot -->
-                <div class="lg:w-1/2 flex justify-center">
-                    <div class="card p-2.5 max-w-xs shadow-md">
-                        <img src="assets/florisboard_screenshot.png" alt="FlorisBoard AI Keyboard Screenshot" loading="lazy" decoding="async"
-                            class="rounded-lg w-full object-cover">
-                    </div>
-                </div>
-            </div>
-            <!-- Features -->
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">100% Offline & Private</h3>
-                    <p class="text-gray-600">Zero cloud API calls. No keystrokes or sensitive personal text snippets ever leave the physical handset.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">On-Device Paraphrasing</h3>
-                    <p class="text-gray-600">Rewrite thoughts into formal emails, casual notes, or concise sentences directly from the keyboard layout.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Real-Time Grammar Polish</h3>
-                    <p class="text-gray-600">Local semantic analysis repairing spelling, syntax, and punctuation without network latency or external tracking.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Viral Prompts Section -->
-        <section id="viral-prompts" class="scroll-mt-20">
-            <div class="flex flex-col lg:flex-row-reverse items-center gap-12">
-                <!-- App Info -->
-                <div class="lg:w-1/2 text-center lg:text-left">
-                    <div class="flex items-center justify-center lg:justify-start gap-4 mb-4">
-                        <img src="assets/viral_prompts_icon.png" alt="Viral Prompts Icon"
-                            class="rounded-2xl shadow-md w-20 h-20 shrink-0">
-                        <div>
-                            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
-                                <h2 class="text-3xl md:text-4xl font-bold">Viral Prompts</h2>
-                                <span class="px-2.5 py-0.5 text-xs font-semibold rounded-full bg-gray-100 text-gray-700 border border-gray-300">Archived • Sunset</span>
-                            </div>
-                            <p class="text-sm text-gray-500 mt-1">Creative AI Prompts & Idea Generation</p>
-                        </div>
-                    </div>
-                    <p class="text-lg text-gray-600 mb-6">
-                        An idea-generation platform designed to supply creators with viral-worthy prompts for AI art generators (Midjourney, DALL·E, Gemini), social content, and creative writing.
-                    </p>
-                    
-                    <!-- Takeaway / Post-Mortem Alert -->
-                    <div class="bg-gray-50 border-l-4 border-gray-400 p-4 rounded-r-lg mb-6 text-left">
-                        <p class="text-xs font-bold text-gray-600 uppercase tracking-wide">Project Status & Takeaway</p>
-                        <p class="text-sm text-gray-700 mt-1">
-                            Discontinued and archived. While the curated prompt library generated early traction, the high operational burden of continuous daily manual curation led to sunsetting active development.
-                        </p>
-                    </div>
-
-                    <div class="flex gap-3 justify-center lg:justify-start">
-                        <span class="inline-flex items-center px-4 py-2 rounded-lg bg-gray-100 text-gray-600 text-sm font-medium border border-gray-200">
-                            <svg class="w-4 h-4 mr-2 text-gray-400" fill="currentColor" viewBox="0 0 20 20">
-                                <path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd" />
-                            </svg>
-                            Archived / Discontinued
-                        </span>
-                    </div>
-                </div>
-                <!-- App Screenshot -->
-                <div class="lg:w-1/2 flex justify-center">
-                    <div class="card p-2.5 max-w-xs opacity-90 shadow-md">
-                        <img src="assets/viral_prompts_screenshot.jpg" alt="Viral Prompts Screenshot" loading="lazy" decoding="async"
-                            class="rounded-lg w-full">
-                    </div>
-                </div>
-            </div>
-            <!-- Features -->
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">AI Art Prompts</h3>
-                    <p class="text-gray-600">Curated prompts crafted for Midjourney, DALL·E, Gemini, and Stable Diffusion.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Content Ideas</h3>
-                    <p class="text-gray-600">Trending topics and unique angles for social media, blogs, and video scripts.</p>
-                </div>
-                <div class="card p-6 reveal">
-                    <h3 class="text-xl font-semibold mb-2 gradient-text">Creative Starters</h3>
-                    <p class="text-gray-600">Story hooks, character concepts, and plot seeds to overcome creative blocks.</p>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="border-t border-slate-200 dark:border-slate-800/80 mt-24 py-12 transition-colors duration-200">
-        <div class="container mx-auto px-6 text-center text-slate-500 dark:text-slate-400">
-            <div class="flex items-center justify-center gap-2 mb-3">
-                <span class="w-2 h-2 rounded-full bg-blue-600 dark:bg-blue-400"></span>
-                <span class="font-bold text-slate-700 dark:text-slate-300">Banishwor Athokpam</span>
-            </div>
-            <p class="text-sm">&copy; 2026 Banishwor Athokpam. All Rights Reserved.</p>
-            <p class="mt-1 text-xs text-slate-400 dark:text-slate-500">Dedicated to creating meaningful mobile applications for the community and beyond.</p>
-            
-            <!-- Social Profiles -->
-            <div class="mt-4 flex justify-center items-center gap-2">
-                <a href="https://github.com/banishwor" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="p-2 rounded-full text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-                </a>
-                <a href="https://www.linkedin.com/in/banishwor/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="p-2 rounded-full text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                </a>
-                <a href="https://www.facebook.com/banishwor" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="p-2 rounded-full text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-                </a>
-                <a href="https://www.instagram.com/banishwor_ath/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="p-2 rounded-full text-slate-500 dark:text-slate-400 hover:text-pink-600 dark:hover:text-pink-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                </a>
-                <a href="https://x.com/banishwor" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" class="p-2 rounded-full text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-                </a>
-            </div>
-            <div class="mt-6 flex flex-wrap justify-center items-center gap-4 text-xs text-slate-500 dark:text-slate-400">
-                <a href="https://banishwor.github.io/aboutme" target="_blank" rel="noopener noreferrer"
-                    class="text-blue-600 dark:text-blue-400 hover:underline inline-flex items-center gap-1 font-medium transition">
-                    <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
-                    </svg>
-                    BANI // OS Portfolio
-                </a>
-                <span class="text-slate-300 dark:text-slate-700">•</span>
-                <a href="https://banishwor.github.io/Wall-of-Gratitude/" target="_blank" rel="noopener noreferrer"
-                    class="hover:text-blue-600 dark:hover:text-blue-400 transition">
-                    Wall of Gratitude
-                </a>
-                <span class="text-slate-300 dark:text-slate-700">•</span>
-                <a href="/sitemap.xml" target="_blank" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Sitemap</a>
-                <span class="text-slate-300 dark:text-slate-700">•</span>
-                <a href="/llms.txt" target="_blank" class="hover:text-blue-600 dark:hover:text-blue-400 transition">llms.txt</a>
-                <span class="text-slate-300 dark:text-slate-700">•</span>
-                <a href="/humans.txt" target="_blank" class="hover:text-blue-600 dark:hover:text-blue-400 transition">humans.txt</a>
-                <span class="text-slate-300 dark:text-slate-700">•</span>
-                <a href="/.well-known/security.txt" target="_blank" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Security</a>
-                <span class="text-slate-300 dark:text-slate-700">•</span>
-                <a href="/app-ads.txt" target="_blank" class="hover:text-blue-600 dark:hover:text-blue-400 transition">app-ads.txt</a>
-            </div>
-        </div>
-    </footer>
-
-    <!-- iOS PWA Install Modal -->
-    <div id="ios-modal"
-        class="fixed inset-0 bg-black/60 dark:bg-black/80 backdrop-blur-sm z-[9999] hidden flex items-center justify-center p-4">
-        <div class="bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100 rounded-2xl p-6 max-w-sm w-full shadow-2xl relative border border-slate-200 dark:border-slate-700">
-            <button id="close-ios-modal"
-                class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 focus:outline-none cursor-pointer">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
-                </svg>
-            </button>
-            <div class="text-center">
-                <div class="flex justify-center mb-4">
-                    <img src="assets/manipur_calendar_icon.png" alt="Manipuri Calendar Icon"
-                        class="rounded-2xl shadow-md w-16 h-16">
-                </div>
-                <h3 class="text-xl font-bold text-slate-900 dark:text-slate-50 mb-2">Install on iOS / Safari</h3>
-                <p class="text-sm text-slate-600 dark:text-slate-300 mb-6">
-                    Apple iOS Safari requires manual installation to add this app to your Home Screen.
-                </p>
-                <div class="text-left space-y-4 mb-6">
-                    <div class="flex items-start gap-3">
-                        <div
-                            class="flex items-center justify-center w-6 h-6 rounded-full bg-blue-100 dark:bg-blue-900/60 text-blue-600 dark:text-blue-300 text-sm font-semibold shrink-0">
-                            1</div>
-                        <p class="text-sm text-slate-700 dark:text-slate-300">Open in <strong class="text-slate-900 dark:text-slate-100">Safari</strong> and tap
-                            the <strong class="text-slate-900 dark:text-slate-100">Share</strong> icon (square with up arrow) in the toolbar.
-                        </p>
-                    </div>
-                    <div class="flex items-start gap-3">
-                        <div
-                            class="flex items-center justify-center w-6 h-6 rounded-full bg-blue-100 dark:bg-blue-900/60 text-blue-600 dark:text-blue-300 text-sm font-semibold shrink-0">
-                            2</div>
-                        <p class="text-sm text-slate-700 dark:text-slate-300">Scroll down and select <strong class="text-slate-900 dark:text-slate-100">Add to
-                                Home Screen</strong> from the list.</p>
-                    </div>
-                    <div class="flex items-start gap-3">
-                        <div
-                            class="flex items-center justify-center w-6 h-6 rounded-full bg-blue-100 dark:bg-blue-900/60 text-blue-600 dark:text-blue-300 text-sm font-semibold shrink-0">
-                            3</div>
-                        <p class="text-sm text-slate-700 dark:text-slate-300">Tap <strong class="text-slate-900 dark:text-slate-100">Add</strong> in the top right
-                            corner to finish installing.</p>
-                    </div>
-                </div>
-                <a href="https://banishwor.github.io/manipuri-calendar-pwa/" target="_blank" rel="noopener noreferrer"
-                    id="go-to-ios-pwa" class="btn btn-primary w-full text-center py-3 justify-center">
-                    Proceed to Calendar PWA
-                </a>
-            </div>
-        </div>
+      <!-- Mobile Controls -->
+      <div class="mobile-actions">
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" />
+          </svg>
+        </button>
+        <button type="button" id="menu-btn" class="icon-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="menu-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg class="menu-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <script>
-        // Theme Toggle Logic
-        function updateThemeIcons() {
-            const isDark = document.documentElement.classList.contains('dark');
-            const darkIcons = [
-                document.getElementById('theme-toggle-dark-icon'),
-                document.getElementById('theme-toggle-dark-icon-mobile')
-            ];
-            const lightIcons = [
-                document.getElementById('theme-toggle-light-icon'),
-                document.getElementById('theme-toggle-light-icon-mobile')
-            ];
+  <!-- Mobile Drawer -->
+  <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" hidden>
+    <p class="mobile-group-label">Applications</p>
+    <a href="#manipur-calculator" class="mobile-link">Manipur Calculator</a>
+    <a href="#manipuri-calendar" class="mobile-link">Manipuri Calendar 2027</a>
+    <a href="#yek-salai" class="mobile-link">Yek Salai</a>
+    <a href="#khutsuman" class="mobile-link">Khutsuman (Beta)</a>
 
-            darkIcons.forEach(icon => {
-                if (icon) icon.classList.toggle('hidden', isDark);
-            });
-            lightIcons.forEach(icon => {
-                if (icon) icon.classList.toggle('hidden', !isDark);
-            });
-        }
+    <div class="mobile-sep"></div>
 
-        function toggleTheme() {
-            if (document.documentElement.classList.contains('dark')) {
-                document.documentElement.classList.remove('dark');
-                localStorage.setItem('theme', 'light');
-            } else {
-                document.documentElement.classList.add('dark');
-                localStorage.setItem('theme', 'dark');
-            }
-            updateThemeIcons();
-        }
+    <p class="mobile-group-label">Explore</p>
+    <a href="#open-source" class="mobile-link">Open-Source Projects</a>
+    <a href="#archive" class="mobile-link">Archived R&amp;D</a>
+    <a href="https://baniat.blogspot.com/" target="_blank" rel="noopener noreferrer" class="mobile-link">Heritage Blog</a>
+    <a href="https://banishwor.github.io/Wall-of-Gratitude/" target="_blank" rel="noopener noreferrer" class="mobile-link">Wall of Gratitude</a>
+    <a href="https://banishwor.github.io/aboutme/" target="_blank" rel="noopener noreferrer" class="mobile-link mobile-link--accent">
+      <span>Full Profile &amp; Books</span>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+      </svg>
+    </a>
+  </nav>
 
-        document.getElementById('theme-toggle')?.addEventListener('click', toggleTheme);
-        document.getElementById('theme-toggle-mobile')?.addEventListener('click', toggleTheme);
-        updateThemeIcons();
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow">Thoubal, Manipur &middot; Android &amp; Open Source</p>
+            <h1 id="hero-heading" class="hero-title">Practical apps built to <span class="hero-accent">work offline.</span></h1>
+            <p class="hero-lead">
+              Native Android utilities, cultural references, and open-source tools by Banishwor Athokpam: Manipuri land math, lunar calendars, clan lineage, retail ledgers, and media optimizers.
+            </p>
 
-        // Mobile menu toggle
-        const menuBtn = document.getElementById('menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        menuBtn?.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
+            <div class="hero-actions">
+              <a href="#apps" class="btn btn-primary">Explore Live Apps</a>
+              <a href="#open-source" class="btn btn-secondary">Browse Open Source</a>
+              <a href="https://banishwor.github.io/aboutme/" target="_blank" rel="noopener noreferrer" class="btn-text">
+                <span>About Me &amp; Books</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" />
+                </svg>
+              </a>
+            </div>
 
-        // Close mobile menu when a link is clicked
-        const mobileMenuLinks = mobileMenu?.getElementsByTagName('a') || [];
-        for (let link of mobileMenuLinks) {
-            link.addEventListener('click', () => {
-                mobileMenu?.classList.add('hidden');
-            });
-        }
+            <div class="hero-dock" aria-label="Quick jump to apps">
+              <span class="hero-dock-label">Jump to:</span>
+              <a href="#manipur-calculator" class="dock-item" title="Manipur Calculator" aria-label="Jump to Manipur Calculator">
+                <img src="assets/manipur_cal_icon.webp" alt="" width="160" height="160">
+              </a>
+              <a href="#manipuri-calendar" class="dock-item" title="Manipuri Calendar 2027" aria-label="Jump to Manipuri Calendar 2027">
+                <img src="assets/manipur_calendar_icon.webp" alt="" width="160" height="160">
+              </a>
+              <a href="#yek-salai" class="dock-item" title="Yek Salai" aria-label="Jump to Yek Salai">
+                <img src="assets/yeksalai_icon.webp" alt="" width="160" height="160">
+              </a>
+              <a href="#khutsuman" class="dock-item" title="Khutsuman (Beta)" aria-label="Jump to Khutsuman Beta">
+                <img src="assets/khutsuman_icon.webp" alt="" width="160" height="160">
+              </a>
+            </div>
+          </div>
 
-        // Scroll-reveal animation
-        const revealElements = document.querySelectorAll('.reveal');
-        const revealObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('is-visible');
-                }
-            });
-        }, {
-            threshold: 0.1
-        });
+          <div class="hero-visual" aria-label="Featured app previews">
+            <div class="phone-fan">
+              <a href="#manipur-calculator" class="hero-phone hero-phone--left" aria-label="Preview Manipur Calculator">
+                <div class="hero-phone-screen">
+                  <img src="assets/manipur_cal_screenshot.webp" alt="Manipur Calculator preview" width="720" height="1608" decoding="async">
+                </div>
+              </a>
+              <a href="#manipuri-calendar" class="hero-phone hero-phone--center" aria-label="Preview Manipuri Calendar 2027">
+                <div class="hero-phone-screen">
+                  <img src="assets/manipur_calendar_screenshot.webp" alt="Manipuri Calendar 2027 preview" width="720" height="1560" decoding="async">
+                </div>
+              </a>
+              <a href="#yek-salai" class="hero-phone hero-phone--right" aria-label="Preview Yek Salai">
+                <div class="hero-phone-screen">
+                  <img src="assets/yeksalai_screenshot.webp" alt="Yek Salai preview" width="720" height="1608" decoding="async">
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
 
-        revealElements.forEach(el => {
-            revealObserver.observe(el);
-        });
+        <dl class="hero-metrics">
+          <div class="metric">
+            <dt class="metric-label">Calendar Play Store Downloads</dt>
+            <dd class="metric-value">1K+</dd>
+          </div>
+          <div class="metric">
+            <dt class="metric-label">Live Play &amp; Beta Apps</dt>
+            <dd class="metric-value">3 + 1</dd>
+          </div>
+          <div class="metric">
+            <dt class="metric-label">Surnames in Yek Salai</dt>
+            <dd class="metric-value">1,221+</dd>
+          </div>
+          <div class="metric">
+            <dt class="metric-label">Festivals in Calendar</dt>
+            <dd class="metric-value">200+</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
 
-        // iOS PWA Install Modal logic
-        const iosModal = document.getElementById('ios-modal');
-        const openIosBtn = document.getElementById('open-ios-pwa-btn');
-        const closeIosBtn = document.getElementById('close-ios-modal');
-        const goToIosPwa = document.getElementById('go-to-ios-pwa');
+    <!-- Live Apps -->
+    <section id="apps" class="section section--alt" aria-labelledby="apps-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Live Apps</p>
+          <h2 id="apps-heading" class="section-title">Released Applications</h2>
+          <p class="section-desc">
+            Production Android and web utilities built for everyday use across Manipur, designed to keep working smoothly on budget phones and unstable connections.
+          </p>
+        </div>
 
-        openIosBtn?.addEventListener('click', (e) => {
-            e.preventDefault();
-            iosModal?.classList.remove('hidden');
-        });
+        <div class="app-stack">
+          <!-- Manipur Calculator -->
+          <article id="manipur-calculator" class="app-showcase">
+            <div class="app-content">
+              <div class="app-header">
+                <img src="assets/manipur_cal_icon.webp" alt="Manipur Calculator app icon" width="160" height="160" loading="lazy" decoding="async" class="app-icon">
+                <div class="app-title-wrap">
+                  <div class="app-title-row">
+                    <h3 class="app-title">Manipur Calculator</h3>
+                    <span class="pill pill--live">Live</span>
+                  </div>
+                  <p class="app-subtitle">Land, gold &amp; financial calculator for landowners and jewelers</p>
+                </div>
+              </div>
 
-        closeIosBtn?.addEventListener('click', () => {
-            iosModal?.classList.add('hidden');
-        });
+              <p class="app-summary">
+                Combines traditional Manipuri measurement systems with everyday financial math using exact <code class="mono">BigDecimal</code> arithmetic so land valuations and gold weights never suffer floating-point rounding drift.
+              </p>
 
-        goToIosPwa?.addEventListener('click', () => {
-            iosModal?.classList.add('hidden');
-        });
+              <ul class="feature-list">
+                <li><strong>Land unit converter:</strong> Pari, Lourak, Sangam, and standard modern units.</li>
+                <li><strong>Gold weight converter:</strong> Tola, San, Chaning, and grams aligned to Indian bullion standards.</li>
+                <li><strong>Loan &amp; interest math:</strong> Flexible EMI, simple, and compound interest calculators.</li>
+                <li><strong>Local history:</strong> Every calculation saves offline on-device via Room DB.</li>
+              </ul>
 
-        // Close modal when clicking outside of it or pressing Escape
-        iosModal?.addEventListener('click', (e) => {
-            if (e.target === iosModal) {
-                iosModal.classList.add('hidden');
-            }
-        });
+              <p class="app-disclosure"><strong>Pricing &amp; data:</strong> Free, contains ads and optional in-app purchases. Play Store v1.16.0 (100+ downloads).</p>
 
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && iosModal && !iosModal.classList.contains('hidden')) {
-                iosModal.classList.add('hidden');
-            }
-        });
-    </script>
+              <div class="spec-row" aria-label="Technical details">
+                <span class="spec-chip">Android</span>
+                <span class="spec-chip">Kotlin</span>
+                <span class="spec-chip">Compose</span>
+                <span class="spec-chip">Room DB</span>
+              </div>
 
+              <div class="app-actions">
+                <a href="https://play.google.com/store/apps/details?id=com.manipurcalculator.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M17.523 2a2.478 2.478 0 0 1 2.477 2.477v15.046A2.478 2.478 0 0 1 17.523 22H6.477A2.478 2.478 0 0 1 4 19.523V4.477A2.478 2.478 0 0 1 6.477 2h11.046ZM12 20.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm-5-15h10V4H7v1.5Z" />
+                  </svg>
+                  Get it on Google Play
+                </a>
+              </div>
+            </div>
+
+            <div class="app-media" data-stage="calc">
+              <button type="button" class="device-frame" data-lightbox-src="assets/manipur_cal_screenshot.webp" data-lightbox-alt="Manipur Calculator mobile screenshot" aria-label="Enlarge Manipur Calculator screenshot">
+                <div class="device-screen">
+                  <img src="assets/manipur_cal_screenshot.webp" alt="Manipur Calculator showing land and gold conversion UI" width="720" height="1608" loading="lazy" decoding="async">
+                </div>
+              </button>
+              <p class="media-caption">Click to inspect</p>
+            </div>
+          </article>
+
+        <!-- Manipuri Calendar -->
+        <article id="manipuri-calendar" class="app-showcase app-showcase--flip">
+          <div class="app-content">
+            <div class="app-header">
+              <img src="assets/manipur_calendar_icon.webp" alt="Manipuri Calendar 2027 app icon" width="160" height="160" loading="lazy" decoding="async" class="app-icon">
+              <div class="app-title-wrap">
+                <div class="app-title-row">
+                  <h3 class="app-title">Manipuri Calendar 2027</h3>
+                  <span class="pill pill--live">Live</span>
+                </div>
+                <p class="app-subtitle">Dual Meitei lunar &amp; Gregorian calendar on Android and Web</p>
+              </div>
+            </div>
+
+            <p class="app-summary">
+              A fast, free, and ad-free calendar bridging traditional Meitei chronology with Gregorian dates, powered by <code class="mono">meitei-calendar-engine</code> (NASA JPL lunar-solar models). Available natively on Android and as an installable Progressive Web App.
+            </p>
+
+            <ul class="feature-list">
+              <li><strong>Dual calendar &amp; festivals:</strong> 200+ observances, lunar months, holidays, and Meitei Mayek dates.</li>
+              <li><strong>Instant search:</strong> Find days, traditional festivals, and cultural events without scrolling.</li>
+              <li><strong>Home screen widgets:</strong> 2&times;2, 4&times;1, and 4&times;2 Android widgets for today's dual date.</li>
+              <li><strong>Cross-device PWA:</strong> Works offline on Android, iPhone, iPad, Windows, and macOS.</li>
+            </ul>
+
+            <p class="app-disclosure"><strong>Pricing &amp; data:</strong> Free and ad-free, no data collected. Play Store v4.4.0 (1K+ downloads).</p>
+
+            <div class="spec-row" aria-label="Technical details">
+              <span class="spec-chip">Android</span>
+              <span class="spec-chip">Web PWA</span>
+              <span class="spec-chip">Kotlin</span>
+              <span class="spec-chip">React 19</span>
+            </div>
+
+            <div class="app-actions">
+              <a href="https://play.google.com/store/apps/details?id=com.manipurcalendar" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.523 2a2.478 2.478 0 0 1 2.477 2.477v15.046A2.478 2.478 0 0 1 17.523 22H6.477A2.478 2.478 0 0 1 4 19.523V4.477A2.478 2.478 0 0 1 6.477 2h11.046ZM12 20.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm-5-15h10V4H7v1.5Z" />
+                </svg>
+                Google Play
+              </a>
+              <a href="https://banishwor.github.io/manipuri-calendar-pwa/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                Open Web App
+              </a>
+            </div>
+
+            <div class="app-secondary-links">
+              <button type="button" id="open-ios-pwa-btn" class="btn-text">
+                <span>iOS Install Guide</span>
+              </button>
+              <a href="https://github.com/banishwor/manipuri-calendar-pwa" target="_blank" rel="noopener noreferrer" class="btn-text">
+                <span>PWA Source</span>
+              </a>
+              <a href="https://github.com/banishwor/meitei-calendar-engine" target="_blank" rel="noopener noreferrer" class="btn-text">
+                <span>Astronomical Engine</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="app-media" data-stage="calendar">
+            <button type="button" class="device-frame" data-lightbox-src="assets/manipur_calendar_screenshot.webp" data-lightbox-alt="Manipuri Calendar 2027 mobile screenshot" aria-label="Enlarge Manipuri Calendar 2027 screenshot">
+              <div class="device-screen">
+                <img src="assets/manipur_calendar_screenshot.webp" alt="Manipuri Calendar 2027 showing dual Meitei lunar and Gregorian dates" width="720" height="1560" loading="lazy" decoding="async">
+              </div>
+            </button>
+            <p class="media-caption">Click to inspect</p>
+          </div>
+        </article>
+
+        <!-- Yek Salai -->
+        <article id="yek-salai" class="app-showcase">
+          <div class="app-content">
+            <div class="app-header">
+              <img src="assets/yeksalai_icon.webp" alt="Yek Salai app icon" width="160" height="160" loading="lazy" decoding="async" class="app-icon">
+              <div class="app-title-wrap">
+                <div class="app-title-row">
+                  <h3 class="app-title">Yek Salai</h3>
+                  <span class="pill pill--live">Live</span>
+                </div>
+                <p class="app-subtitle">Meitei clan lineage explorer &amp; marriage compatibility checker</p>
+              </div>
+            </div>
+
+            <p class="app-summary">
+              Helps families, youth, and researchers trace surname lineages across the 7 sacred Meitei clans (<em>Salais</em>) and verify customary marriage rules in seconds, synced cleanly via Firebase Remote Config.
+            </p>
+
+            <ul class="feature-list">
+              <li><strong>1,221+ surnames indexed:</strong> Map Meitei family surnames to their parent Salai.</li>
+              <li><strong>Compatibility rules:</strong> Verify <em>Yek Tinnaba</em> and <em>Shairuk Tinnaba</em> prohibitions.</li>
+              <li><strong>Cultural FAQ:</strong> Plain-language notes on customs, history, and traditional guidelines.</li>
+              <li><strong>Web companion:</strong> Shareable eligibility checker with PNG report card export.</li>
+            </ul>
+
+            <p class="app-disclosure"><strong>Pricing &amp; data:</strong> Free, contains ads. Play Store v1.13.0 (Data Safety disclosures on Play Store).</p>
+
+            <div class="spec-row" aria-label="Technical details">
+              <span class="spec-chip">Android</span>
+              <span class="spec-chip">Web</span>
+              <span class="spec-chip">React Native</span>
+              <span class="spec-chip">Firebase</span>
+            </div>
+
+            <div class="app-actions">
+              <a href="https://play.google.com/store/apps/details?id=com.yeksalaiapp" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.523 2a2.478 2.478 0 0 1 2.477 2.477v15.046A2.478 2.478 0 0 1 17.523 22H6.477A2.478 2.478 0 0 1 4 19.523V4.477A2.478 2.478 0 0 1 6.477 2h11.046ZM12 20.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm-5-15h10V4H7v1.5Z" />
+                </svg>
+                Google Play
+              </a>
+              <a href="https://banishwor.github.io/yek-salai-website/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                Open Web Checker
+              </a>
+            </div>
+
+            <div class="app-secondary-links">
+              <a href="https://github.com/banishwor/yek-salai-website" target="_blank" rel="noopener noreferrer" class="btn-text">
+                <span>Web Source</span>
+              </a>
+              <a href="mailto:banishwor@outlook.com?subject=Yek%20Salai%20Data%20Correction" class="btn-text">
+                <span>Suggest a Correction</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="app-media" data-stage="salai">
+            <button type="button" class="device-frame" data-lightbox-src="assets/yeksalai_screenshot.webp" data-lightbox-alt="Yek Salai mobile screenshot" aria-label="Enlarge Yek Salai screenshot">
+              <div class="device-screen">
+                <img src="assets/yeksalai_screenshot.webp" alt="Yek Salai app showing clan lookup and marriage compatibility check" width="720" height="1608" loading="lazy" decoding="async">
+              </div>
+            </button>
+            <p class="media-caption">Click to inspect</p>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- In Beta -->
+    <section id="beta" class="section" aria-labelledby="beta-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">In Beta</p>
+          <h2 id="beta-heading" class="section-title">Upcoming Release</h2>
+        </div>
+
+        <article id="khutsuman" class="app-showcase app-showcase--flip app-showcase--beta">
+          <div class="app-content">
+            <div class="app-header">
+              <img src="assets/khutsuman_icon.webp" alt="Khutsuman app icon" width="160" height="160" loading="lazy" decoding="async" class="app-icon">
+              <div class="app-title-wrap">
+                <div class="app-title-row">
+                  <h3 class="app-title">Khutsuman <span class="mni-sub" lang="mni-Mtei">(ꯈꯨꯠꯁꯨꯃꯟ)</span></h3>
+                  <span class="pill pill--beta">In Beta</span>
+                </div>
+                <p class="app-subtitle">Daily wage, attendance &amp; hisab ledger for contractors (<em>Mohoriks</em>)</p>
+              </div>
+            </div>
+
+            <p class="app-summary">
+              Replaces fragile paper notebooks (<em>Khata</em>) on construction sites with transparent, audit-ready daily attendance, worker advances, and itemized wage statements, stored offline in an encrypted local database.
+            </p>
+
+            <ul class="feature-list">
+              <li><strong>Daily attendance:</strong> Present (1.0), Half-Day (0.5), Overtime, and Absent with duplicate guards.</li>
+              <li><strong>Multi-site ledgers:</strong> Separate job sites, custom daily rates, client advances, and net profit.</li>
+              <li><strong>WhatsApp PDF receipts:</strong> Clean vector statements in &#8377; (INR) ready to share with workers or clients.</li>
+              <li><strong>Encrypted offline storage:</strong> Room DB keeps records intact during network shutdowns.</li>
+            </ul>
+
+            <p class="app-disclosure"><strong>Status:</strong> Pre-release testing, offline local storage (not yet on Google Play).</p>
+
+            <div class="spec-row" aria-label="Technical details">
+              <span class="spec-chip">Android</span>
+              <span class="spec-chip">Kotlin</span>
+              <span class="spec-chip">Compose M3</span>
+              <span class="spec-chip">Encrypted Room</span>
+            </div>
+
+            <div class="app-actions">
+              <a href="mailto:banishwor@outlook.com?subject=Khutsuman%20Beta%20Access" class="btn btn-primary">
+                Request Beta Access
+              </a>
+            </div>
+          </div>
+
+          <div class="app-media" data-stage="khutsuman">
+            <button type="button" class="device-frame--raw" data-lightbox-src="assets/khutsuman_screenshot.webp" data-lightbox-alt="Khutsuman mobile screenshot" aria-label="Enlarge Khutsuman screenshot">
+              <img src="assets/khutsuman_screenshot.webp" alt="Khutsuman showing construction site wage and attendance ledger" width="720" height="1364" loading="lazy" decoding="async">
+            </button>
+            <p class="media-caption">Click to inspect</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Open Source Projects -->
+    <section id="open-source" class="section section--alt" aria-labelledby="oss-heading">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="section-kicker">Open Source</p>
+            <h2 id="oss-heading" class="section-title">Active GitHub Projects</h2>
+            <p class="section-desc">
+              Public source code, tools, and engines currently in active development. Inspect, fork, or contribute on GitHub.
+            </p>
+          </div>
+          <a href="https://github.com/banishwor?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            All GitHub Repos
+          </a>
+        </div>
+
+        <div class="oss-grid">
+          <!-- claristatus -->
+          <article class="oss-card">
+            <div class="oss-top">
+              <div>
+                <span class="oss-owner">banishwor/</span>
+                <h3 class="oss-name"><a href="https://github.com/banishwor/claristatus" target="_blank" rel="noopener noreferrer">claristatus</a></h3>
+              </div>
+              <span class="pill pill--live">Active</span>
+            </div>
+            <p class="oss-desc">
+              Free, private Android WhatsApp Status HD optimizer that uploads crisp 1080p video (1152&times;1920) using on-phone <code class="mono">whatsapp-rust</code>, with an optional PC companion fallback and direct 720p mode.
+            </p>
+            <div class="oss-meta">
+              <span class="spec-chip">Rust</span>
+              <span class="spec-chip">Kotlin</span>
+              <span class="spec-chip">AGPL-3.0</span>
+              <span class="spec-chip">3 forks</span>
+              <span class="spec-chip">Pre-release</span>
+            </div>
+            <div class="oss-footer">
+              <a href="https://github.com/banishwor/claristatus" target="_blank" rel="noopener noreferrer" class="btn-text">View Repo</a>
+              <a href="https://github.com/banishwor/claristatus/releases" target="_blank" rel="noopener noreferrer" class="btn-text">Releases</a>
+            </div>
+          </article>
+
+          <!-- dukandar-by-bani -->
+          <article class="oss-card">
+            <div class="oss-top">
+              <div>
+                <span class="oss-owner">banishwor/</span>
+                <h3 class="oss-name"><a href="https://github.com/banishwor/dukandar-by-bani" target="_blank" rel="noopener noreferrer">dukandar-by-bani</a></h3>
+              </div>
+              <span class="pill pill--live">Live PWA</span>
+            </div>
+            <p class="oss-desc">
+              Offline-first point-of-sale, inventory, double-entry ledger, and customer khata accounting PWA for retailers and wholesalers, with 308 automated tests, Privacy PIN, and optional Drive backup.
+            </p>
+            <div class="oss-meta">
+              <span class="spec-chip">TypeScript</span>
+              <span class="spec-chip">React 19</span>
+              <span class="spec-chip">MIT</span>
+              <span class="spec-chip">Dexie</span>
+              <span class="spec-chip">1 fork</span>
+            </div>
+            <div class="oss-footer">
+              <a href="https://banishwor.github.io/dukandar-by-bani/" target="_blank" rel="noopener noreferrer" class="btn-text">Live App</a>
+              <a href="https://github.com/banishwor/dukandar-by-bani" target="_blank" rel="noopener noreferrer" class="btn-text">View Repo</a>
+            </div>
+          </article>
+
+          <!-- meitei-calendar-engine -->
+          <article class="oss-card">
+            <div class="oss-top">
+              <div>
+                <span class="oss-owner">banishwor/</span>
+                <h3 class="oss-name"><a href="https://github.com/banishwor/meitei-calendar-engine" target="_blank" rel="noopener noreferrer">meitei-calendar-engine</a></h3>
+              </div>
+              <span class="pill pill--live">Active</span>
+            </div>
+            <p class="oss-desc">
+              Computes the Meitei (Manipuri) lunisolar calendar straight from NASA DE421 astronomical ephemerides with zero hardcoded lookup tables. Includes precomputed data for 1950 to 2099 validated against 2002 to 2030.
+            </p>
+            <div class="oss-meta">
+              <span class="spec-chip">Python</span>
+              <span class="spec-chip">LGPL-3.0</span>
+              <span class="spec-chip">NASA DE421</span>
+            </div>
+            <div class="oss-footer">
+              <a href="https://github.com/banishwor/meitei-calendar-engine" target="_blank" rel="noopener noreferrer" class="btn-text">View Repo</a>
+            </div>
+          </article>
+
+          <!-- esei -->
+          <article class="oss-card">
+            <div class="oss-top">
+              <div>
+                <span class="oss-owner">banishwor/</span>
+                <h3 class="oss-name"><a href="https://github.com/banishwor/esei" target="_blank" rel="noopener noreferrer">esei</a></h3>
+              </div>
+              <span class="pill pill--beta">Maintained Fork</span>
+            </div>
+            <p class="oss-desc">
+              Customized Android YouTube Music client (fork of BitChord) featuring word-synced lyrics and encrypted offline downloads, actively maintained with regular APK releases.
+            </p>
+            <div class="oss-meta">
+              <span class="spec-chip">Kotlin</span>
+              <span class="spec-chip">GPL-3.0</span>
+              <span class="spec-chip">v1.10.1</span>
+            </div>
+            <div class="oss-footer">
+              <a href="https://github.com/banishwor/esei" target="_blank" rel="noopener noreferrer" class="btn-text">View Repo</a>
+              <a href="https://github.com/banishwor/esei/releases/tag/v1.10.1" target="_blank" rel="noopener noreferrer" class="btn-text">Latest Release</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Archive -->
+    <section id="archive" class="section" aria-labelledby="archive-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Archive</p>
+          <h2 id="archive-heading" class="section-title">Prototypes &amp; Sunset Experiments</h2>
+          <p class="section-desc">
+            Older R&amp;D builds kept here for what they taught: hardware constraints, regulatory boundaries, and maintenance trade-offs.
+          </p>
+        </div>
+
+        <div class="archive-grid">
+          <article id="leikaifix" class="archive-card">
+            <button type="button" class="archive-thumb" data-lightbox-src="assets/leikaifix_screenshot.webp" data-lightbox-alt="LeikaiFix civic reporting prototype screenshot" aria-label="Enlarge LeikaiFix screenshot">
+              <img src="assets/leikaifix_screenshot.webp" alt="LeikaiFix prototype showing geotagged civic issue reports" width="720" height="1600" loading="lazy" decoding="async">
+            </button>
+            <div class="archive-body">
+              <div class="archive-top">
+                <h3 class="archive-title">LeikaiFix</h3>
+                <span class="pill pill--beta">Paused</span>
+              </div>
+              <p class="archive-desc">
+                Geotagged civic issue reporting prototype mapping potholes, water leaks, and power faults to the responsible MLA constituency, including a neglected-constituencies leaderboard.
+              </p>
+              <p class="archive-lesson"><strong>Takeaway:</strong> Technically viable, but paused due to sensitive regulatory, administrative, and legal risks.</p>
+            </div>
+          </article>
+
+          <article id="ai-keyboard" class="archive-card">
+            <button type="button" class="archive-thumb archive-thumb--contain" data-lightbox-src="assets/florisboard_screenshot.webp" data-lightbox-alt="On-Device AI Keyboard (FlorisBoard fork) screenshot" aria-label="Enlarge On-Device AI Keyboard screenshot">
+              <img src="assets/florisboard_screenshot.webp" alt="On-Device AI Keyboard built on FlorisBoard running local rewriting" width="650" height="504" loading="lazy" decoding="async">
+            </button>
+            <div class="archive-body">
+              <div class="archive-top">
+                <h3 class="archive-title">On-Device AI Keyboard</h3>
+                <span class="pill pill--archive">Archived</span>
+              </div>
+              <p class="archive-desc">
+                FlorisBoard fork integrating a compact offline LLM directly on-device for zero-cloud paraphrasing, grammar fixes, and tone rewriting.
+              </p>
+              <p class="archive-lesson"><strong>Takeaway:</strong> Smooth on flagship chips, but inference latency and RAM load hurt typing speed on budget Android phones.</p>
+            </div>
+          </article>
+
+          <article id="viral-prompts" class="archive-card">
+            <button type="button" class="archive-thumb" data-lightbox-src="assets/viral_prompts_screenshot.webp" data-lightbox-alt="Viral Prompts archived app screenshot" aria-label="Enlarge Viral Prompts screenshot">
+              <img src="assets/viral_prompts_screenshot.webp" alt="Viral Prompts app showing curated generative AI prompt cards" width="573" height="1280" loading="lazy" decoding="async">
+            </button>
+            <div class="archive-body">
+              <div class="archive-top">
+                <h3 class="archive-title">Viral Prompts</h3>
+                <span class="pill pill--archive">Sunset</span>
+              </div>
+              <p class="archive-desc">
+                Curated prompt library and story-starter tool covering Midjourney, DALL&middot;E, Gemini, Stable Diffusion, and short-form writing hooks.
+              </p>
+              <p class="archive-lesson"><strong>Takeaway:</strong> Gained early traction, but ongoing daily manual curation made long-term maintenance unsustainable.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Callout -->
+    <section class="about-band" aria-labelledby="about-callout-heading">
+      <div class="container">
+        <div class="about-callout">
+          <div>
+            <h2 id="about-callout-heading">Looking for my background, r&eacute;sum&eacute;, or published books?</h2>
+            <p>
+              Full biography, academic credentials, teaching experience, books, and interactive <strong>BANI // OS</strong> exhibition live at <code class="mono">banishwor.github.io/aboutme/</code>. I also write about Meitei history and culture on <a href="https://baniat.blogspot.com/" target="_blank" rel="noopener noreferrer">Voices of Meitei Heritage</a>.
+            </p>
+          </div>
+          <div class="about-actions">
+            <a href="https://banishwor.github.io/aboutme/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Full Profile &amp; Books
+            </a>
+            <a href="mailto:banishwor@outlook.com" class="btn btn-secondary">Email Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-brand">Banishwor Athokpam &middot; Apps &amp; Open Source</p>
+          <p class="footer-note">Built in Thoubal, Manipur, India. Questions or bug reports: <a href="mailto:banishwor@outlook.com">banishwor@outlook.com</a></p>
+        </div>
+
+        <div class="social-row" aria-label="Social profiles">
+          <a href="https://github.com/banishwor" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/banishwor/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+          </a>
+          <a href="https://x.com/banishwor" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/banishwor" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z" />
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/banishwor_ath/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Banishwor Athokpam. Hosted on GitHub Pages.</p>
+        <div class="footer-links">
+          <a href="https://baniat.blogspot.com/" target="_blank" rel="noopener noreferrer">Heritage Blog</a>
+          <a href="https://banishwor.github.io/Wall-of-Gratitude/" target="_blank" rel="noopener noreferrer">Wall of Gratitude</a>
+          <a href="https://banishwor.github.io/aboutme/" target="_blank" rel="noopener noreferrer">Profile &amp; Books</a>
+        </div>
+      </div>
+
+      <details class="footer-tech">
+        <summary>Developer &amp; machine files</summary>
+        <div class="footer-tech-links">
+          <a href="/sitemap.xml">sitemap.xml</a>
+          <a href="/llms.txt">llms.txt</a>
+          <a href="/humans.txt">humans.txt</a>
+          <a href="/.well-known/security.txt">security.txt</a>
+          <a href="/app-ads.txt">app-ads.txt</a>
+        </div>
+      </details>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation Rail (hidden on >=768px) -->
+  <nav class="mobile-bottom-nav" aria-label="Quick section navigation">
+    <a href="#apps" class="bottom-nav-link" data-section-link="apps" aria-current="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+        <rect x="4" y="4" width="6.5" height="6.5" rx="1.5" />
+        <rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5" />
+        <rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5" />
+        <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5" />
+      </svg>
+      <span>Apps</span>
+    </a>
+    <a href="#beta" class="bottom-nav-link" data-section-link="beta">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 3h6m-5 0v6.2L5.2 17.4A2 2 0 007 20h10a2 2 0 001.8-2.6L14 9.2V3" />
+      </svg>
+      <span>Beta</span>
+    </a>
+    <a href="#open-source" class="bottom-nav-link" data-section-link="open-source">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M8 9l-4 3 4 3m8-6l4 3-4 3m-3-8l-2 10" />
+      </svg>
+      <span>Code</span>
+    </a>
+    <a href="#archive" class="bottom-nav-link" data-section-link="archive">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="4" rx="1" />
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4" />
+      </svg>
+      <span>Archive</span>
+    </a>
+  </nav>
+
+  <!-- iOS PWA Install Modal -->
+  <div id="ios-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="ios-modal-title" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-modal-close aria-label="Close installation guide">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+
+      <div class="modal-head">
+        <img src="assets/manipur_calendar_icon.webp" alt="Manipuri Calendar icon" width="160" height="160" loading="lazy" decoding="async">
+        <h2 id="ios-modal-title" class="modal-title">Install on iPhone or iPad</h2>
+        <p class="modal-sub">Add the Manipuri Calendar PWA to your home screen in Safari.</p>
+      </div>
+
+      <ol class="steps-list">
+        <li>
+          <span class="step-num" aria-hidden="true">1</span>
+          <span>Open the web app in <strong>Safari</strong> (third-party iOS browsers may not support home-screen install).</span>
+        </li>
+        <li>
+          <span class="step-num" aria-hidden="true">2</span>
+          <span>Tap the <strong>Share</strong> button at the bottom or top bar of Safari.</span>
+        </li>
+        <li>
+          <span class="step-num" aria-hidden="true">3</span>
+          <span>Choose <strong>Add to Home Screen</strong> and confirm <strong>Add</strong>.</span>
+        </li>
+      </ol>
+
+      <a href="https://banishwor.github.io/manipuri-calendar-pwa/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">
+        Open Manipuri Calendar PWA &#8599;
+      </a>
+    </div>
+  </div>
+
+  <!-- Screenshot Lightbox Modal -->
+  <div id="lightbox-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="modal-card modal-card--lightbox">
+      <button type="button" class="modal-close" data-modal-close aria-label="Close image preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+      <img id="lightbox-img" class="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="1" height="1" alt="">
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="assets/app.js" defer></script>
 </body>
 
 </html>

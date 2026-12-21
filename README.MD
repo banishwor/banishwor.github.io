@@ -1,112 +1,78 @@
-# Banishwor Athokpam's Mobile App Projects
+# Banishwor Athokpam — Apps & Open-Source Software
 
-Welcome! This repository serves as the official developer hub for my mobile applications. It hosts the crucial `app-ads.txt` file and provides information about my portfolio, which includes active applications like **Manipur Calculator**, **Yek Salai**, **Manipuri Calendar (Android & PWA)**, and **Khutsuman**, as well as experimental and archived projects like **LeikaiFix**, **On-Device AI Keyboard**, and **Viral Prompts**.
+This repository powers [banishwor.github.io](https://banishwor.github.io/), my focused hub for **mobile apps, progressive web apps, and active open-source projects**. It also hosts `app-ads.txt`, `llms.txt`, and `sitemap.xml`.
 
----
-
-## 📱 About The Apps
-
-This project supports my portfolio of mobile applications. My work is divided into two primary categories:  
-
-1. **Active Apps (Manipur Heritage & Utility)** – Tools designed to preserve and modernize Manipuri cultural heritage and daily utility.  
-2. **Archived & Experimental Projects** – Technical explorations in civic tech, on-device machine learning, and creative tools.  
+> Looking for my full biography, r&eacute;sum&eacute;, academic credentials, teaching experience, or published books? Visit **[Full Profile & Books (`/aboutme/`)](https://banishwor.github.io/aboutme/)**.
 
 ---
 
-### Manipur-Focused Apps
+## Live Applications
 
-These applications are built with a specific focus on providing modern utility while preserving the cultural heritage of the Meitei community in Manipur.  
+| App | Platform | Highlights | Links |
+|---|---|---|---|
+| **Manipur Calculator** | Android (Kotlin, Jetpack Compose, `BigDecimal`, Room) | Traditional Manipuri land units (*Pari, Lourak, Sangam*), Indian gold weights (*Tola, San, Chaning*), Loan EMI & interest math, 100% offline history. | [Google Play](https://play.google.com/store/apps/details?id=com.manipurcalculator.app) |
+| **Manipuri Calendar** | Android & PWA (Kotlin, React 19, TypeScript) | Dual Meitei lunar & Gregorian calendar, 200+ festivals, instant search, 2×2 / 4×1 / 4×2 widgets. **Free & ad-free.** | [Google Play](https://play.google.com/store/apps/details?id=com.manipurcalendar) · [Web PWA](https://banishwor.github.io/manipuri-calendar-pwa/) · [PWA Source](https://github.com/banishwor/manipuri-calendar-pwa) |
+| **Yek Salai** | Android & Web (React Native, Firebase Remote Config) | 860+ Meitei surnames across the 7 sacred clans, marriage compatibility (*Yek Tinnaba*, *Shairuk Tinnaba*), cultural FAQ. | [Google Play](https://play.google.com/store/apps/details?id=com.yeksalaiapp) · [Web Checker](https://banishwor.github.io/yek-salai-website/) · [Web Source](https://github.com/banishwor/yek-salai-website) |
 
-#### Manipur Calculator
-A comprehensive and specialized tool for the Manipur region, built to bridge the gap between traditional measurements and modern financial needs.
+### In Beta
 
-* **Core Functionality**: Combines a modern calculator with specialized converters for traditional Manipuri land units (Pari, Lourak, etc.) and Indian gold weight units (Tola, San, etc.).  
-* **Financial Tools**: Includes robust calculators for Loan EMIs and both simple and compound interest.  
-* **Target Audience**: An essential tool for real estate professionals, jewelers, and anyone in the region dealing with local measurement systems.  
-
-#### Yek Salai
-A digital guide and cultural preservation tool designed to make ancestral Meitei knowledge accessible to the new generation.
-
-* **Core Functionality**: Provides a complete database of Meitei surnames to help identify clan lineage and instantly check marriage compatibility based on sacred traditional rules.  
-* **Cultural Education**: Serves as a digital repository for customs, history, and traditions, helping to educate and preserve Meitei heritage.  
-* **Target Audience**: Invaluable for members of the Meitei community, cultural researchers, and younger generations seeking to connect with their roots.  
-
-#### Manipuri Calendar (Android & PWA)
-The most comprehensive and culturally authentic calendar app designed specifically for the Manipuri community. Available as a native Android application and a Progressive Web App (PWA).
-
-* **Acquisition Options**:
-  * **Android App**: Get it on [Google Play Store](https://play.google.com/store/apps/details?id=com.manipurcalendar).
-  * **PWA (Android)**: Run and install directly via the [Android Web PWA](https://banishwor.github.io/manipuri-calendar-pwa/?install=auto).
-  * **PWA (iOS/Safari)**: Access the [iOS Web PWA](https://banishwor.github.io/manipuri-calendar-pwa/) and follow Safari's 'Add to Home Screen' instructions.
-* **Core Functionality**: Features a dual calendar system (traditional Manipuri with Meitei Mayek and Gregorian), detailed information on 200+ festivals, moon phase indicators, and daily horoscopes based on Manipuri astrology.  
-* **Cultural Education**: Serves as a digital companion for planning traditional ceremonies, tracking festivals, and staying connected to Manipuri culture.  
-* **Target Audience**: Manipuri families, students learning about the culture, community leaders, and anyone interested in Manipuri heritage.  
-
-#### Khutsuman (ꯈꯨꯠꯁꯨꯃꯟ)
-A modern, dispute-free digital Hisab ledger designed specifically for site supervisors, petty contractors (*Mohoriks*), carpenters, and daily wage construction workers.
-
-* **Status**: Currently in Beta • Coming soon to Google Play.
-* **Core Functionality**: Replaces fragile physical notebooks (*Khata*) with transparent, 100% offline daily attendance tracking (Present, Half-Day, Overtime, Absent), duplicate prevention, multi-site job organization, and instant net profit tracking.
-* **Dispute-Free Settlements**: Itemized worker statements calculating gross earnings, advances, and balance due with instant recalculation, plus WhatsApp-ready vector PDF report exports.
-* **Target Audience**: Construction supervisors, small contractors, tradesmen, and daily wage workers across Manipur and India.
-* **Technical Stack**: Kotlin, Jetpack Compose, Material Design 3, MVVM Architecture, and 100% offline encrypted Room Database.
+- **Khutsuman (ꯈꯨꯠꯁꯨꯃꯟ)** — Offline-first digital Hisab ledger and daily attendance manager for construction supervisors and contractors (*Mohoriks*). Built with Kotlin, Jetpack Compose, Material Design 3, and encrypted Room DB. Includes multi-site tracking, worker advances, net profit, and WhatsApp-ready vector PDF receipts. Contact [banishwor@outlook.com](mailto:banishwor@outlook.com) for beta access.
 
 ---
 
-### Archived & Experimental Projects
- 
-These projects represent technical prototypes, open-source R&D, and discontinued utilities:
+## Active Open-Source Projects
 
-#### LeikaiFix (Civic Tech Prototype • Paused)
-A community-driven civic accountability tool designed to empower citizens in Manipur to report localized infrastructure breakdowns.
-
-* **Core Functionality**: Public photo upload and GPS geotagging for civic issues (potholes, water supply, electric line hazards), automatically mapped to the responsible MLA constituency.  
-* **Civic Transparency**: Included analytics on the *Most Neglected Constituencies* and a civic accountability leaderboard.  
-* **Status**: Prototype paused due to regulatory, administrative, and legal considerations.  
-
-#### On-Device AI Keyboard (Edge AI R&D • Archived)
-An intelligent, privacy-preserving Android software keyboard customized from the open-source **FlorisBoard**.
-
-* **Core Functionality**: Integrated a compact offline language model directly on the Android device for real-time paraphrasing, grammar correction, and tone adjustment without cloud servers.  
-* **Privacy-First**: 100% on-device local execution; zero keystrokes or text snippets ever leave the handset.  
-* **Status & Findings**: Operated smoothly on high-tier flagship processors, but high inference latency and memory requirements degraded typing response on budget target devices. Archived pending mobile NPU improvements.  
-
-#### Viral Prompts (Discontinued • Sunset)
-An idea-generation prompt curation tool for AI art (Midjourney, DALL·E, Gemini), social content, and creative writing.
-
-* **Core Functionality**: Delivered categorized prompts and creative inspiration starters.  
-* **Status**: Sunset and archived due to the operational overhead of daily manual curation.  
-
+| Repository | Stack | License | Description | Links |
+|---|---|---|---|---|
+| [`claristatus`](https://github.com/banishwor/claristatus) | Rust, Kotlin/Compose | AGPL-3.0 | Free, private Android WhatsApp Status HD optimizer (1080p via on-phone `whatsapp-rust` or PC companion fallback; 720p direct). | [Repo](https://github.com/banishwor/claristatus) · [Releases](https://github.com/banishwor/claristatus/releases) |
+| [`dukandar-by-bani`](https://github.com/banishwor/dukandar-by-bani) | TypeScript, React 19, Vite 6, Dexie | MIT | Offline-first POS, inventory, double-entry ledger, and customer khata accounting PWA (308 tests, optional Drive backup, Privacy PIN). | [Live PWA](https://banishwor.github.io/dukandar-by-bani/) · [Repo](https://github.com/banishwor/dukandar-by-bani) |
+| [`meitei-calendar-engine`](https://github.com/banishwor/meitei-calendar-engine) | Python | LGPL-3.0 | Astronomical Meitei lunisolar calendar generator computed from NASA DE421 ephemeris data (precomputed 1950–2099). | [Repo](https://github.com/banishwor/meitei-calendar-engine) |
+| [`esei`](https://github.com/banishwor/esei) | Kotlin | GPL-3.0 | Active Android YouTube Music client fork (of `BitChord`) with word-synced lyrics and encrypted offline downloads. | [Repo](https://github.com/banishwor/esei) · [v1.10.1](https://github.com/banishwor/esei/releases/tag/v1.10.1) |
 
 ---
 
-## 📄 `app-ads.txt` Information
+## Archived R&D & Sunset Projects
 
-This repository hosts the **Authorized Digital Sellers (`app-ads.txt`)** file for all my applications. This is a critical industry standard that helps prevent ad fraud and ensures that ad revenue is correctly attributed.  
+- **LeikaiFix** *(Paused)* — Geotagged civic issue reporting prototype mapped to MLA constituencies with a neglected-constituencies leaderboard. Paused due to regulatory, administrative, and legal risks.
+- **On-Device AI Keyboard** *(Archived)* — FlorisBoard fork running a compact offline LLM for paraphrasing, grammar fixes, and tone rewriting. Archived due to inference latency and RAM load on budget Android phones.
+- **Viral Prompts** *(Sunset)* — Curated prompt library for Midjourney, DALL·E, Gemini, Stable Diffusion, and writing hooks. Sunset due to ongoing daily manual curation overhead.
 
-### File Content
+---
+
+## `app-ads.txt`
+
+This repository hosts the authorized digital sellers file for my ad-supported apps:
 
 ```txt
 # app-ads.txt for all apps by Banishwor Athokpam
 # Covers: Manipur Calculator, Yek Salai, and any future apps.
-# Last Updated: 2025-08-20
+# Last Updated: 2026-12-21
 # Contact: banishwor@outlook.com
-
+# Google AdMob - Primary Ad Network
 google.com, pub-2126541360640458, DIRECT, f08c47fec0942fa0
 
 # Additional Networks (Uncomment and add your IDs when you expand)
 # facebook.com, XXXXXXXXXX, DIRECT, c3e20eee3f780d68
 # unity.com, XXXXXXXXXX, DIRECT, 96cabb5fbdde37a7
+```
 
 ---
 
-## 👨‍💻 Developer Profile
+## Site Architecture
 
-For my background, biography, and projects outside of app development, please visit my [Full Developer Profile](https://banishwor.github.io/aboutme).
+Plain static site hosted on GitHub Pages — zero build step, zero runtime CSS framework:
+
+- `index.html` — Semantic HTML5 + JSON-LD (`SoftwareApplication` & `SoftwareSourceCode`)
+- `assets/styles.css` — Vanilla CSS with `:root` / `[data-theme="dark"]` design tokens
+- `assets/app.js` — Theme toggle, accessible dropdown/mobile menu, iOS PWA modal, and screenshot lightbox
+- `assets/*.webp` — Optimized icons (`160×160`) and screenshots (`≤720px` wide)
+- `llms.txt` / `llms-full.txt` — Structured context for LLMs and AI agents
 
 ---
 
-## ❤️ Supporting the Projects
+## Links & Support
 
-If you have found these applications helpful, please check out the [Wall of Gratitude](https://banishwor.github.io/Wall-of-Gratitude/) listing the wonderful people who have supported my development work financially or by contributing cultural data!
-
+- **Full Profile & Books**: [banishwor.github.io/aboutme/](https://banishwor.github.io/aboutme/)
+- **Wall of Gratitude**: [banishwor.github.io/Wall-of-Gratitude/](https://banishwor.github.io/Wall-of-Gratitude/)
+- **AI Summary**: [llms.txt](https://banishwor.github.io/llms.txt) · [llms-full.txt](https://banishwor.github.io/llms-full.txt)
+- **Contact**: [banishwor@outlook.com](mailto:banishwor@outlook.com)
