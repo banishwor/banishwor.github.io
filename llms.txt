@@ -15,7 +15,7 @@
 - [Manipur Calculator (Google Play)](https://play.google.com/store/apps/details?id=com.manipurcalculator.app): Offline-first Android utility (Kotlin, Jetpack Compose, `BigDecimal`, Room) converting Manipuri land units (*Pari, Lourak, Sangam*), Indian gold weights (*Tola, San, Chaning*), and computing Loan EMIs and interest.
 - [Manipuri Calendar (Google Play)](https://play.google.com/store/apps/details?id=com.manipurcalendar): Free and ad-free dual Meitei lunar and Gregorian calendar with 200+ festivals, instant search, and 2×2 / 4×1 / 4×2 Android widgets.
 - [Manipuri Calendar PWA](https://banishwor.github.io/manipuri-calendar-pwa/): Installable cross-device web companion ([Source on GitHub](https://github.com/banishwor/manipuri-calendar-pwa)).
-- [Yek Salai (Google Play)](https://play.google.com/store/apps/details?id=com.yeksalaiapp): Meitei clan lineage explorer with 860+ surnames mapped across the 7 sacred clans and traditional marriage compatibility checks (*Yek Tinnaba*, *Shairuk Tinnaba*), synced via Firebase Remote Config.
+- [Yek Salai (Google Play)](https://play.google.com/store/apps/details?id=com.yeksalaiapp): Meitei clan lineage explorer with 1,221+ surnames mapped across the 7 sacred clans and traditional marriage compatibility checks (*Yek Tinnaba*, *Shairuk Tinnaba*), synced via Firebase Remote Config.
 - [Yek Salai Web Checker](https://banishwor.github.io/yek-salai-website/): Web companion with shareable compatibility report cards ([Source on GitHub](https://github.com/banishwor/yek-salai-website)).
 
 ## In Beta

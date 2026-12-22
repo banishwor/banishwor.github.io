@@ -12,7 +12,7 @@ This repository powers [banishwor.github.io](https://banishwor.github.io/), my f
 |---|---|---|---|
 | **Manipur Calculator** | Android (Kotlin, Jetpack Compose, `BigDecimal`, Room) | Traditional Manipuri land units (*Pari, Lourak, Sangam*), Indian gold weights (*Tola, San, Chaning*), Loan EMI & interest math, 100% offline history. | [Google Play](https://play.google.com/store/apps/details?id=com.manipurcalculator.app) |
 | **Manipuri Calendar** | Android & PWA (Kotlin, React 19, TypeScript) | Dual Meitei lunar & Gregorian calendar, 200+ festivals, instant search, 2×2 / 4×1 / 4×2 widgets. **Free & ad-free.** | [Google Play](https://play.google.com/store/apps/details?id=com.manipurcalendar) · [Web PWA](https://banishwor.github.io/manipuri-calendar-pwa/) · [PWA Source](https://github.com/banishwor/manipuri-calendar-pwa) |
-| **Yek Salai** | Android & Web (React Native, Firebase Remote Config) | 860+ Meitei surnames across the 7 sacred clans, marriage compatibility (*Yek Tinnaba*, *Shairuk Tinnaba*), cultural FAQ. | [Google Play](https://play.google.com/store/apps/details?id=com.yeksalaiapp) · [Web Checker](https://banishwor.github.io/yek-salai-website/) · [Web Source](https://github.com/banishwor/yek-salai-website) |
+| **Yek Salai** | Android & Web (React Native, Firebase Remote Config) | 1,221+ Meitei surnames across the 7 sacred clans, marriage compatibility (*Yek Tinnaba*, *Shairuk Tinnaba*), cultural FAQ. | [Google Play](https://play.google.com/store/apps/details?id=com.yeksalaiapp) · [Web Checker](https://banishwor.github.io/yek-salai-website/) · [Web Source](https://github.com/banishwor/yek-salai-website) |
 
 ### In Beta
 
