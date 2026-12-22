@@ -35,7 +35,6 @@
     const label = theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme';
     document.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
       btn.setAttribute('aria-label', label);
-      btn.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
     });
   }
 
@@ -131,7 +130,12 @@
   }
 
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'Escape') {
+      closeLightbox();
+    } else if (e.key === 'Tab' && lightbox && !lightbox.hidden) {
+      e.preventDefault();
+      if (lightboxClose) lightboxClose.focus();
+    }
   });
 
   // Live GitHub release resolver
