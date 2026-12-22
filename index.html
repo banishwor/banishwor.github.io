@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Banishwor Athokpam — Apps &amp; Open-Source Software</title>
   <meta name="description" content="Offline-first Android apps, progressive web apps, and open-source software by Banishwor Athokpam: Manipur Calculator, Manipuri Calendar, Yek Salai, Khutsuman, ClariStatus, Dukandar, Meitei Calendar Engine, and Esei.">
   <meta name="keywords" content="Banishwor Athokpam, Manipur Apps, Manipur Calculator, Manipuri Calendar PWA, Yek Salai, Khutsuman, ClariStatus, Dukandar, Meitei Calendar Engine, Esei, Android Developer, Open Source, Manipur">
@@ -43,9 +43,11 @@
   <meta name="twitter:image" content="https://banishwor.github.io/assets/og_preview.png">
   <meta name="twitter:image:alt" content="Banishwor Athokpam — Apps and Open-Source Software Showcase">
 
-  <!-- Icons & Discovery -->
+  <!-- Icons, Preload & Discovery -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="preload" as="image" href="assets/manipur_calendar_screenshot.webp" fetchpriority="high">
   <link rel="manifest" href="site.webmanifest">
   <link rel="author" href="humans.txt">
   <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
@@ -75,10 +77,15 @@
     })();
   </script>
 
-  <!-- Fonts -->
+  <!-- Fonts (non-blocking; Meetei Mayek subsetted to used glyph word) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Meetei+Mayek:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Meetei+Mayek:wght@600&text=%EA%AF%81%EA%AF%A8%EA%AF%95%EA%AF%9D%EA%AF%A8%EA%AF%83%EA%AF%9F&display=swap" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Meetei+Mayek:wght@600&display=swap">
+  </noscript>
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="assets/styles.css">
@@ -137,7 +144,7 @@
       {
         "@type": "SoftwareApplication",
         "@id": "https://banishwor.github.io/#manipuri-calendar",
-        "name": "Manipuri Calendar 2027",
+        "name": "Manipuri Calendar",
         "softwareVersion": "4.4.0",
         "operatingSystem": "Android, Web (PWA)",
         "applicationCategory": "UtilitiesApplication",
@@ -257,7 +264,7 @@
             <a href="#manipuri-calendar" class="dropdown-link">
               <img src="assets/manipur_calendar_icon.webp" alt="" width="160" height="160">
               <span class="dropdown-meta">
-                <span class="dropdown-title">Manipuri Calendar 2027</span>
+                <span class="dropdown-title">Manipuri Calendar</span>
                 <span class="dropdown-desc">Dual lunar calendar &amp; PWA</span>
               </span>
             </a>
@@ -324,11 +331,14 @@
     </div>
   </header>
 
+  <!-- Mobile Drawer Backdrop Scrim -->
+  <div id="drawer-backdrop" class="mobile-drawer-backdrop" hidden></div>
+
   <!-- Mobile Drawer -->
   <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" hidden>
     <p class="mobile-group-label">Applications</p>
     <a href="#manipur-calculator" class="mobile-link">Manipur Calculator</a>
-    <a href="#manipuri-calendar" class="mobile-link">Manipuri Calendar 2027</a>
+    <a href="#manipuri-calendar" class="mobile-link">Manipuri Calendar</a>
     <a href="#yek-salai" class="mobile-link">Yek Salai</a>
     <a href="#khutsuman" class="mobile-link">Khutsuman (Beta)</a>
 
@@ -370,21 +380,6 @@
               </a>
             </div>
 
-            <div class="hero-dock" aria-label="Quick jump to apps">
-              <span class="hero-dock-label">Jump to:</span>
-              <a href="#manipur-calculator" class="dock-item" title="Manipur Calculator" aria-label="Jump to Manipur Calculator">
-                <img src="assets/manipur_cal_icon.webp" alt="" width="160" height="160">
-              </a>
-              <a href="#manipuri-calendar" class="dock-item" title="Manipuri Calendar 2027" aria-label="Jump to Manipuri Calendar 2027">
-                <img src="assets/manipur_calendar_icon.webp" alt="" width="160" height="160">
-              </a>
-              <a href="#yek-salai" class="dock-item" title="Yek Salai" aria-label="Jump to Yek Salai">
-                <img src="assets/yeksalai_icon.webp" alt="" width="160" height="160">
-              </a>
-              <a href="#khutsuman" class="dock-item" title="Khutsuman (Beta)" aria-label="Jump to Khutsuman Beta">
-                <img src="assets/khutsuman_icon.webp" alt="" width="160" height="160">
-              </a>
-            </div>
           </div>
 
           <div class="hero-visual" aria-label="Featured app previews">
@@ -394,9 +389,9 @@
                   <img src="assets/manipur_cal_screenshot.webp" alt="Manipur Calculator preview" width="720" height="1608" decoding="async">
                 </div>
               </a>
-              <a href="#manipuri-calendar" class="hero-phone hero-phone--center" aria-label="Preview Manipuri Calendar 2027">
+              <a href="#manipuri-calendar" class="hero-phone hero-phone--center" aria-label="Preview Manipuri Calendar">
                 <div class="hero-phone-screen">
-                  <img src="assets/manipur_calendar_screenshot.webp" alt="Manipuri Calendar 2027 preview" width="720" height="1560" decoding="async">
+                  <img src="assets/manipur_calendar_screenshot.webp" alt="Manipuri Calendar preview" width="720" height="1560" fetchpriority="high" decoding="async">
                 </div>
               </a>
               <a href="#yek-salai" class="hero-phone hero-phone--right" aria-label="Preview Yek Salai">
@@ -415,7 +410,7 @@
           </div>
           <div class="metric">
             <dt class="metric-label">Live Play &amp; Beta Apps</dt>
-            <dd class="metric-value">3 + 1</dd>
+            <dd class="metric-value">3 Live, 1 Beta</dd>
           </div>
           <div class="metric">
             <dt class="metric-label">Surnames in Yek Salai</dt>
@@ -426,6 +421,7 @@
             <dd class="metric-value">200+</dd>
           </div>
         </dl>
+        <p class="metrics-footnote">Play Store counts and catalog versions verified as of Dec 2026.</p>
       </div>
     </section>
 
@@ -468,7 +464,7 @@
 
               <p class="app-disclosure"><strong>Pricing &amp; data:</strong> Free, contains ads and optional in-app purchases. Play Store v1.16.0 (100+ downloads).</p>
 
-              <div class="spec-row" aria-label="Technical details">
+              <div class="spec-row" tabindex="0" role="region" aria-label="Technical details">
                 <span class="spec-chip">Android</span>
                 <span class="spec-chip">Kotlin</span>
                 <span class="spec-chip">Compose</span>
@@ -491,7 +487,7 @@
                   <img src="assets/manipur_cal_screenshot.webp" alt="Manipur Calculator showing land and gold conversion UI" width="720" height="1608" loading="lazy" decoding="async">
                 </div>
               </button>
-              <p class="media-caption">Click to inspect</p>
+              <p class="media-caption-plain">Tap to enlarge</p>
             </div>
           </article>
 
@@ -499,10 +495,10 @@
         <article id="manipuri-calendar" class="app-showcase app-showcase--flip">
           <div class="app-content">
             <div class="app-header">
-              <img src="assets/manipur_calendar_icon.webp" alt="Manipuri Calendar 2027 app icon" width="160" height="160" loading="lazy" decoding="async" class="app-icon">
+              <img src="assets/manipur_calendar_icon.webp" alt="Manipuri Calendar app icon" width="160" height="160" loading="lazy" decoding="async" class="app-icon">
               <div class="app-title-wrap">
                 <div class="app-title-row">
-                  <h3 class="app-title">Manipuri Calendar 2027</h3>
+                  <h3 class="app-title">Manipuri Calendar</h3>
                   <span class="pill pill--live">Live</span>
                 </div>
                 <p class="app-subtitle">Dual Meitei lunar &amp; Gregorian calendar on Android and Web</p>
@@ -522,7 +518,7 @@
 
             <p class="app-disclosure"><strong>Pricing &amp; data:</strong> Free and ad-free, no data collected. Play Store v4.4.0 (1K+ downloads).</p>
 
-            <div class="spec-row" aria-label="Technical details">
+            <div class="spec-row" tabindex="0" role="region" aria-label="Technical details">
               <span class="spec-chip">Android</span>
               <span class="spec-chip">Web PWA</span>
               <span class="spec-chip">Kotlin</span>
@@ -555,12 +551,12 @@
           </div>
 
           <div class="app-media" data-stage="calendar">
-            <button type="button" class="device-frame" data-lightbox-src="assets/manipur_calendar_screenshot.webp" data-lightbox-alt="Manipuri Calendar 2027 mobile screenshot" aria-label="Enlarge Manipuri Calendar 2027 screenshot">
+            <button type="button" class="device-frame" data-lightbox-src="assets/manipur_calendar_screenshot.webp" data-lightbox-alt="Manipuri Calendar mobile screenshot" aria-label="Enlarge Manipuri Calendar screenshot">
               <div class="device-screen">
-                <img src="assets/manipur_calendar_screenshot.webp" alt="Manipuri Calendar 2027 showing dual Meitei lunar and Gregorian dates" width="720" height="1560" loading="lazy" decoding="async">
+                <img src="assets/manipur_calendar_screenshot.webp" alt="Manipuri Calendar showing dual Meitei lunar and Gregorian dates" width="720" height="1560" loading="lazy" decoding="async">
               </div>
             </button>
-            <p class="media-caption">Click to inspect</p>
+            <p class="media-caption-plain">Tap to enlarge</p>
           </div>
         </article>
 
@@ -591,7 +587,7 @@
 
             <p class="app-disclosure"><strong>Pricing &amp; data:</strong> Free, contains ads. Play Store v1.13.0 (Data Safety disclosures on Play Store).</p>
 
-            <div class="spec-row" aria-label="Technical details">
+            <div class="spec-row" tabindex="0" role="region" aria-label="Technical details">
               <span class="spec-chip">Android</span>
               <span class="spec-chip">Web</span>
               <span class="spec-chip">React Native</span>
@@ -626,7 +622,7 @@
                 <img src="assets/yeksalai_screenshot.webp" alt="Yek Salai app showing clan lookup and marriage compatibility check" width="720" height="1608" loading="lazy" decoding="async">
               </div>
             </button>
-            <p class="media-caption">Click to inspect</p>
+            <p class="media-caption-plain">Tap to enlarge</p>
           </div>
         </article>
         </div>
@@ -667,7 +663,7 @@
 
             <p class="app-disclosure"><strong>Status:</strong> Pre-release testing, offline local storage (not yet on Google Play).</p>
 
-            <div class="spec-row" aria-label="Technical details">
+            <div class="spec-row" tabindex="0" role="region" aria-label="Khutsuman technical details">
               <span class="spec-chip">Android</span>
               <span class="spec-chip">Kotlin</span>
               <span class="spec-chip">Compose M3</span>
@@ -679,13 +675,16 @@
                 Request Beta Access
               </a>
             </div>
+            <p class="beta-helper">Opens a pre-filled email draft. Share your Android version to get a closed-testing invite or APK link within 48 hours.</p>
           </div>
 
           <div class="app-media" data-stage="khutsuman">
-            <button type="button" class="device-frame--raw" data-lightbox-src="assets/khutsuman_screenshot.webp" data-lightbox-alt="Khutsuman mobile screenshot" aria-label="Enlarge Khutsuman screenshot">
-              <img src="assets/khutsuman_screenshot.webp" alt="Khutsuman showing construction site wage and attendance ledger" width="720" height="1364" loading="lazy" decoding="async">
+            <button type="button" class="device-frame" data-lightbox-src="assets/khutsuman_screenshot.webp" data-lightbox-alt="Khutsuman mobile screenshot" aria-label="Enlarge Khutsuman screenshot">
+              <div class="device-screen">
+                <img src="assets/khutsuman_screenshot.webp" alt="Khutsuman showing construction site wage and attendance ledger" width="541" height="1170" loading="lazy" decoding="async">
+              </div>
             </button>
-            <p class="media-caption">Click to inspect</p>
+            <p class="media-caption-plain">Tap to enlarge</p>
           </div>
         </article>
       </div>
@@ -707,7 +706,11 @@
           </a>
         </div>
 
-        <div class="oss-grid">
+        <div class="carousel-cue" aria-hidden="true">
+          <span>Swipe projects</span>
+          <span>1 of 4</span>
+        </div>
+        <div class="oss-grid" data-carousel="oss" role="region" aria-label="Active GitHub projects">
           <!-- claristatus -->
           <article class="oss-card">
             <div class="oss-top">
@@ -721,11 +724,8 @@
               Free, private Android WhatsApp Status HD optimizer that uploads crisp 1080p video (1152&times;1920) using on-phone <code class="mono">whatsapp-rust</code>, with an optional PC companion fallback and direct 720p mode.
             </p>
             <div class="oss-meta">
-              <span class="spec-chip">Rust</span>
-              <span class="spec-chip">Kotlin</span>
-              <span class="spec-chip">AGPL-3.0</span>
-              <span class="spec-chip">3 forks</span>
-              <span class="spec-chip">Pre-release</span>
+              <span class="spec-chip">Rust / Kotlin</span>
+              <span class="oss-meta-line">AGPL-3.0, 3 forks, pre-release</span>
             </div>
             <div class="oss-footer">
               <a href="https://github.com/banishwor/claristatus" target="_blank" rel="noopener noreferrer" class="btn-text">View Repo</a>
@@ -747,10 +747,7 @@
             </p>
             <div class="oss-meta">
               <span class="spec-chip">TypeScript</span>
-              <span class="spec-chip">React 19</span>
-              <span class="spec-chip">MIT</span>
-              <span class="spec-chip">Dexie</span>
-              <span class="spec-chip">1 fork</span>
+              <span class="oss-meta-line">MIT, React 19, Dexie, 1 fork</span>
             </div>
             <div class="oss-footer">
               <a href="https://banishwor.github.io/dukandar-by-bani/" target="_blank" rel="noopener noreferrer" class="btn-text">Live App</a>
@@ -772,8 +769,7 @@
             </p>
             <div class="oss-meta">
               <span class="spec-chip">Python</span>
-              <span class="spec-chip">LGPL-3.0</span>
-              <span class="spec-chip">NASA DE421</span>
+              <span class="oss-meta-line">LGPL-3.0, NASA DE421</span>
             </div>
             <div class="oss-footer">
               <a href="https://github.com/banishwor/meitei-calendar-engine" target="_blank" rel="noopener noreferrer" class="btn-text">View Repo</a>
@@ -790,18 +786,23 @@
               <span class="pill pill--beta">Maintained Fork</span>
             </div>
             <p class="oss-desc">
-              Customized Android YouTube Music client (fork of BitChord) featuring word-synced lyrics and encrypted offline downloads, actively maintained with regular APK releases.
+              Customized Android YouTube Music client (fork of <a href="https://github.com/kushagrasinghx/BitChord" target="_blank" rel="noopener noreferrer">BitChord</a>) featuring word-synced lyrics and encrypted offline downloads, actively maintained with regular APK releases.
             </p>
             <div class="oss-meta">
               <span class="spec-chip">Kotlin</span>
-              <span class="spec-chip">GPL-3.0</span>
-              <span class="spec-chip">v1.10.1</span>
+              <span class="oss-meta-line">GPL-3.0, v1.10.1</span>
             </div>
             <div class="oss-footer">
               <a href="https://github.com/banishwor/esei" target="_blank" rel="noopener noreferrer" class="btn-text">View Repo</a>
               <a href="https://github.com/banishwor/esei/releases/tag/v1.10.1" target="_blank" rel="noopener noreferrer" class="btn-text">Latest Release</a>
             </div>
           </article>
+        </div>
+        <div class="carousel-dots" data-dots-for="oss" aria-hidden="true">
+          <span class="carousel-dot is-active"></span>
+          <span class="carousel-dot"></span>
+          <span class="carousel-dot"></span>
+          <span class="carousel-dot"></span>
         </div>
       </div>
     </section>
@@ -817,7 +818,11 @@
           </p>
         </div>
 
-        <div class="archive-grid">
+        <div class="carousel-cue" aria-hidden="true">
+          <span>Swipe archive</span>
+          <span>1 of 3</span>
+        </div>
+        <div class="archive-grid" data-carousel="archive" role="region" aria-label="Archived prototypes and experiments">
           <article id="leikaifix" class="archive-card">
             <button type="button" class="archive-thumb" data-lightbox-src="assets/leikaifix_screenshot.webp" data-lightbox-alt="LeikaiFix civic reporting prototype screenshot" aria-label="Enlarge LeikaiFix screenshot">
               <img src="assets/leikaifix_screenshot.webp" alt="LeikaiFix prototype showing geotagged civic issue reports" width="720" height="1600" loading="lazy" decoding="async">
@@ -835,7 +840,7 @@
           </article>
 
           <article id="ai-keyboard" class="archive-card">
-            <button type="button" class="archive-thumb archive-thumb--contain" data-lightbox-src="assets/florisboard_screenshot.webp" data-lightbox-alt="On-Device AI Keyboard (FlorisBoard fork) screenshot" aria-label="Enlarge On-Device AI Keyboard screenshot">
+            <button type="button" class="archive-thumb" data-lightbox-src="assets/florisboard_screenshot.webp" data-lightbox-alt="On-Device AI Keyboard (FlorisBoard fork) screenshot" aria-label="Enlarge On-Device AI Keyboard screenshot">
               <img src="assets/florisboard_screenshot.webp" alt="On-Device AI Keyboard built on FlorisBoard running local rewriting" width="650" height="504" loading="lazy" decoding="async">
             </button>
             <div class="archive-body">
@@ -866,6 +871,11 @@
             </div>
           </article>
         </div>
+        <div class="carousel-dots" data-dots-for="archive" aria-hidden="true">
+          <span class="carousel-dot is-active"></span>
+          <span class="carousel-dot"></span>
+          <span class="carousel-dot"></span>
+        </div>
       </div>
     </section>
 
@@ -876,7 +886,7 @@
           <div>
             <h2 id="about-callout-heading">Looking for my background, r&eacute;sum&eacute;, or published books?</h2>
             <p>
-              Full biography, academic credentials, teaching experience, books, and interactive <strong>BANI // OS</strong> exhibition live at <code class="mono">banishwor.github.io/aboutme/</code>. I also write about Meitei history and culture on <a href="https://baniat.blogspot.com/" target="_blank" rel="noopener noreferrer">Voices of Meitei Heritage</a>.
+              Full biography, academic credentials, teaching experience, books, and interactive portfolio live at <code class="mono">banishwor.github.io/aboutme/</code>. I also write about Meitei history and culture on my <a href="https://baniat.blogspot.com/" target="_blank" rel="noopener noreferrer">Heritage Blog</a>.
             </p>
           </div>
           <div class="about-actions">
@@ -884,6 +894,13 @@
               Full Profile &amp; Books
             </a>
             <a href="mailto:banishwor@outlook.com" class="btn btn-secondary">Email Me</a>
+            <button type="button" class="copy-email-btn" data-copy-email="banishwor@outlook.com" aria-label="Copy email address banishwor@outlook.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
+              </svg>
+              <span>Copy Email</span>
+            </button>
           </div>
         </div>
       </div>
@@ -952,7 +969,7 @@
 
   <!-- Mobile Bottom Navigation Rail (hidden on >=768px) -->
   <nav class="mobile-bottom-nav" aria-label="Quick section navigation">
-    <a href="#apps" class="bottom-nav-link" data-section-link="apps" aria-current="true">
+    <a href="#apps" class="bottom-nav-link" data-section-link="apps">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
         <rect x="4" y="4" width="6.5" height="6.5" rx="1.5" />
         <rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5" />

@@ -1,13 +1,15 @@
 {
+  "id": "/",
   "name": "Banishwor Athokpam — Apps & Open-Source Software",
   "short_name": "Banishwor Apps",
   "description": "Offline-first Android apps, progressive web apps, and open-source software by Banishwor Athokpam from Thoubal, Manipur.",
+  "lang": "en",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#09090b",
-  "theme_color": "#09090b",
+  "background_color": "#f6f7f9",
+  "theme_color": "#f6f7f9",
   "categories": ["utilities", "developer", "productivity"],
   "icons": [
     {
@@ -21,6 +23,12 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

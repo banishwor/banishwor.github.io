@@ -3,7 +3,7 @@
 > Site: https://banishwor.github.io/ (Apps & Open-Source Software Hub)
 > Personal Profile, Credentials & Books: https://banishwor.github.io/aboutme/ (BANI // OS)
 > Summary Index: https://banishwor.github.io/llms.txt
-> Last Updated: 2026-12-21
+> Last Updated: 2026-12-22
 
 ---
 
@@ -55,7 +55,7 @@ Verified public channels:
 - **Web Source**: https://github.com/banishwor/yek-salai-website
 - **Showcase Anchor**: https://banishwor.github.io/#yek-salai
 - **Capabilities**:
-  - Searchable database of 860+ Meitei surnames categorized across the 7 sacred clans (*Salais*).
+  - Searchable database of 1,221+ Meitei surnames categorized across the 7 sacred clans (*Salais*).
   - Customary marriage compatibility verification (*Yek Tinnaba*, *Shairuk Tinnaba*).
   - Cultural FAQ on customs, history, and traditions.
   - Dataset synced via Firebase Remote Config; web companion exports shareable PNG report cards.
@@ -134,7 +134,7 @@ Verified public channels:
 
 ### C. Yek-Salai Kinship Rules
 - Seven sacred clans (*Salais*): Ningthouja (Mangang), Luwang, Khuman, Angom, Moirang, Kha-Nganba, and Salai-Leishangthem.
-- Traditional exogamy rules verified across 860+ indexed surnames: *Yek Tinnaba* (same clan prohibition) and *Shairuk Tinnaba* (maternal lineage restriction).
+- Traditional exogamy rules verified across 1,221+ indexed surnames: *Yek Tinnaba* (same clan prohibition) and *Shairuk Tinnaba* (maternal lineage restriction).
 
 ---
 
