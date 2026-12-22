@@ -193,21 +193,20 @@
       },
       {
         "@type": "SoftwareSourceCode",
+        "name": "esei",
+        "codeRepository": "https://github.com/banishwor/esei",
+        "programmingLanguage": "Kotlin",
+        "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+        "description": "Android YouTube Music client fork with encrypted auto-saving offline downloads, 1-5 GB smart storage cap, Hi-Res lossless audio, gapless playback, and offline-first launch.",
+        "author": { "@id": "https://banishwor.github.io/#person" }
+      },
+      {
+        "@type": "SoftwareSourceCode",
         "name": "claristatus",
         "codeRepository": "https://github.com/banishwor/claristatus",
         "programmingLanguage": ["Rust", "Kotlin"],
         "license": "https://www.gnu.org/licenses/agpl-3.0.html",
         "description": "Free, private Android WhatsApp Status HD optimizer supporting 1080p uploads via on-phone whatsapp-rust or PC companion fallback.",
-        "author": { "@id": "https://banishwor.github.io/#person" }
-      },
-      {
-        "@type": "SoftwareSourceCode",
-        "name": "dukandar-by-bani",
-        "codeRepository": "https://github.com/banishwor/dukandar-by-bani",
-        "url": "https://banishwor.github.io/dukandar-by-bani/",
-        "programmingLanguage": "TypeScript",
-        "license": "https://opensource.org/licenses/MIT",
-        "description": "Offline-first POS, inventory, double-entry ledger, and khata accounting PWA for retailers and wholesalers.",
         "author": { "@id": "https://banishwor.github.io/#person" }
       },
       {
@@ -221,11 +220,12 @@
       },
       {
         "@type": "SoftwareSourceCode",
-        "name": "esei",
-        "codeRepository": "https://github.com/banishwor/esei",
-        "programmingLanguage": "Kotlin",
-        "license": "https://www.gnu.org/licenses/gpl-3.0.html",
-        "description": "Android YouTube Music client fork with encrypted auto-saving offline downloads, 1-5 GB smart storage cap, Hi-Res lossless audio, gapless playback, and offline-first launch.",
+        "name": "dukandar-by-bani",
+        "codeRepository": "https://github.com/banishwor/dukandar-by-bani",
+        "url": "https://banishwor.github.io/dukandar-by-bani/",
+        "programmingLanguage": "TypeScript",
+        "license": "https://opensource.org/licenses/MIT",
+        "description": "Offline-first POS, inventory, double-entry ledger, and khata accounting PWA for retailers and wholesalers.",
         "author": { "@id": "https://banishwor.github.io/#person" }
       }
     ]
@@ -711,6 +711,34 @@
           <span>1 of 4</span>
         </div>
         <div class="oss-grid" data-carousel="oss" role="region" aria-label="Active GitHub projects">
+          <!-- esei -->
+          <article class="oss-card">
+            <div class="oss-top">
+              <div>
+                <span class="oss-owner">banishwor/</span>
+                <h3 class="oss-name"><a href="https://github.com/banishwor/esei" target="_blank" rel="noopener noreferrer">esei</a></h3>
+              </div>
+              <span class="pill pill--beta">Maintained Fork</span>
+            </div>
+            <div class="oss-body-row">
+              <p class="oss-desc">
+                Android YouTube Music client (fork of <a href="https://github.com/kushagrasinghx/BitChord" target="_blank" rel="noopener noreferrer">BitChord</a>) with encrypted auto-saving offline downloads, a smart 1 to 5 GB storage cap (liked and recent tracks protected), Hi-Res lossless audio, gapless crossfade, and offline-first launch.
+              </p>
+              <button type="button" class="oss-preview" data-lightbox-src="assets/esei_screenshot.webp" data-lightbox-alt="Esei Android music player showing Thawai-Wo, Pt. II with synced Manipuri lyrics" aria-label="Enlarge Esei screenshot">
+                <img src="assets/esei_screenshot.webp" alt="Esei Now Playing screen showing Thawai-Wo, Pt. II by Pradeep Nongthombam with synced Manipuri lyrics" width="473" height="1024" loading="lazy" decoding="async">
+              </button>
+            </div>
+            <div class="oss-meta">
+              <span class="spec-chip">Kotlin</span>
+              <span class="oss-meta-line">GPL-3.0, v1.11.2</span>
+            </div>
+            <div class="oss-footer">
+              <a href="/esei/" class="btn-text">Download Page</a>
+              <a href="https://github.com/banishwor/esei" target="_blank" rel="noopener noreferrer" class="btn-text">View Repo</a>
+              <a href="https://github.com/banishwor/esei/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-text">Releases</a>
+            </div>
+          </article>
+
           <!-- claristatus -->
           <article class="oss-card">
             <div class="oss-top">
@@ -738,6 +766,27 @@
             </div>
           </article>
 
+          <!-- meitei-calendar-engine -->
+          <article class="oss-card">
+            <div class="oss-top">
+              <div>
+                <span class="oss-owner">banishwor/</span>
+                <h3 class="oss-name"><a href="https://github.com/banishwor/meitei-calendar-engine" target="_blank" rel="noopener noreferrer">meitei-calendar-engine</a></h3>
+              </div>
+              <span class="pill pill--live">Active</span>
+            </div>
+            <p class="oss-desc">
+              Computes the Meitei (Manipuri) lunisolar calendar straight from NASA DE421 astronomical ephemerides with zero hardcoded lookup tables. Includes precomputed data for 1950 to 2099 validated against 2002 to 2030.
+            </p>
+            <div class="oss-meta">
+              <span class="spec-chip">Python</span>
+              <span class="oss-meta-line">LGPL-3.0, NASA DE421</span>
+            </div>
+            <div class="oss-footer">
+              <a href="https://github.com/banishwor/meitei-calendar-engine" target="_blank" rel="noopener noreferrer" class="btn-text">View Repo</a>
+            </div>
+          </article>
+
           <!-- dukandar-by-bani -->
           <article class="oss-card">
             <div class="oss-top">
@@ -762,55 +811,6 @@
             <div class="oss-footer">
               <a href="https://banishwor.github.io/dukandar-by-bani/" target="_blank" rel="noopener noreferrer" class="btn-text">Live App</a>
               <a href="https://github.com/banishwor/dukandar-by-bani" target="_blank" rel="noopener noreferrer" class="btn-text">View Repo</a>
-            </div>
-          </article>
-
-          <!-- meitei-calendar-engine -->
-          <article class="oss-card">
-            <div class="oss-top">
-              <div>
-                <span class="oss-owner">banishwor/</span>
-                <h3 class="oss-name"><a href="https://github.com/banishwor/meitei-calendar-engine" target="_blank" rel="noopener noreferrer">meitei-calendar-engine</a></h3>
-              </div>
-              <span class="pill pill--live">Active</span>
-            </div>
-            <p class="oss-desc">
-              Computes the Meitei (Manipuri) lunisolar calendar straight from NASA DE421 astronomical ephemerides with zero hardcoded lookup tables. Includes precomputed data for 1950 to 2099 validated against 2002 to 2030.
-            </p>
-            <div class="oss-meta">
-              <span class="spec-chip">Python</span>
-              <span class="oss-meta-line">LGPL-3.0, NASA DE421</span>
-            </div>
-            <div class="oss-footer">
-              <a href="https://github.com/banishwor/meitei-calendar-engine" target="_blank" rel="noopener noreferrer" class="btn-text">View Repo</a>
-            </div>
-          </article>
-
-          <!-- esei -->
-          <article class="oss-card">
-            <div class="oss-top">
-              <div>
-                <span class="oss-owner">banishwor/</span>
-                <h3 class="oss-name"><a href="https://github.com/banishwor/esei" target="_blank" rel="noopener noreferrer">esei</a></h3>
-              </div>
-              <span class="pill pill--beta">Maintained Fork</span>
-            </div>
-            <div class="oss-body-row">
-              <p class="oss-desc">
-                Android YouTube Music client (fork of <a href="https://github.com/kushagrasinghx/BitChord" target="_blank" rel="noopener noreferrer">BitChord</a>) with encrypted auto-saving offline downloads, a smart 1 to 5 GB storage cap (liked and recent tracks protected), Hi-Res lossless audio, gapless crossfade, and offline-first launch.
-              </p>
-              <button type="button" class="oss-preview" data-lightbox-src="assets/esei_screenshot.webp" data-lightbox-alt="Esei Android music player showing Thawai-Wo, Pt. II with synced Manipuri lyrics" aria-label="Enlarge Esei screenshot">
-                <img src="assets/esei_screenshot.webp" alt="Esei Now Playing screen showing Thawai-Wo, Pt. II by Pradeep Nongthombam with synced Manipuri lyrics" width="473" height="1024" loading="lazy" decoding="async">
-              </button>
-            </div>
-            <div class="oss-meta">
-              <span class="spec-chip">Kotlin</span>
-              <span class="oss-meta-line">GPL-3.0, v1.11.2</span>
-            </div>
-            <div class="oss-footer">
-              <a href="/esei/" class="btn-text">Download Page</a>
-              <a href="https://github.com/banishwor/esei" target="_blank" rel="noopener noreferrer" class="btn-text">View Repo</a>
-              <a href="https://github.com/banishwor/esei/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-text">Releases</a>
             </div>
           </article>
         </div>
