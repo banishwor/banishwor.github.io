@@ -1,0 +1,305 @@
+/* Standalone styles for /esei/ landing & auto-download page.
+ * Reuses semantic light/dark tokens and base components from ../assets/styles.css.
+ */
+
+.esei-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.15s var(--ease);
+}
+
+.esei-back:hover {
+  color: var(--text);
+}
+
+.esei-back svg {
+  width: 16px;
+  height: 16px;
+}
+
+.esei-main {
+  padding: 36px 0 64px;
+}
+
+.esei-hero-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.esei-hero-content {
+  padding: 28px 24px;
+}
+
+.esei-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.esei-logo {
+  width: 68px;
+  height: 68px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.esei-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+  color: var(--text);
+}
+
+.esei-subtitle {
+  margin: 6px 0 0;
+  font-size: 0.95rem;
+  color: var(--text-subtle);
+}
+
+.esei-subtitle a {
+  color: var(--accent-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.esei-lead {
+  margin: 0 0 22px;
+  max-width: 56ch;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.esei-auto-banner {
+  margin: 0 0 18px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.esei-auto-banner[hidden] {
+  display: none;
+}
+
+.esei-release-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin-bottom: 22px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.esei-release-version {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.esei-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.esei-secondary-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 18px;
+  margin-top: 12px;
+}
+
+.esei-hint {
+  margin: 12px 0 0;
+  font-size: 0.82rem;
+  color: var(--text-subtle);
+}
+
+.esei-media {
+  order: -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(145deg, #f3f0ec 0%, #eae4de 55%, #e4dfd9 100%);
+}
+
+[data-theme="dark"] .esei-media {
+  background: linear-gradient(145deg, #1b1917 0%, #151414 55%, #1d1816 100%);
+}
+
+.esei-media .device-frame {
+  width: min(100%, 190px);
+  padding: 6px;
+  cursor: default;
+}
+
+.esei-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.esei-panel {
+  padding: 26px 24px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.esei-panel h2 {
+  margin: 0 0 16px;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.esei-features {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.esei-features li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 0.94rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.esei-features li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.56em;
+  width: 6px;
+  height: 6px;
+  border-radius: 2px;
+  background: var(--accent);
+}
+
+.esei-features strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.esei-notes {
+  margin-top: 24px;
+  padding: 18px 24px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.esei-notes summary {
+  cursor: pointer;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.esei-notes-body {
+  margin: 12px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.esei-disclaimer {
+  margin-top: 20px;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--text-subtle);
+}
+
+.esei-disclaimer a {
+  color: var(--accent-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (min-width: 768px) {
+  .esei-main {
+    padding: 52px 0 72px;
+  }
+
+  .esei-hero-content {
+    padding: 36px 40px;
+  }
+
+  .esei-grid {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  }
+}
+
+@media (min-width: 960px) {
+  .esei-hero-card {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  }
+
+  .esei-media {
+    order: 0;
+    border-bottom: 0;
+    border-left: 1px solid var(--border);
+    padding: 36px 28px;
+  }
+
+  .esei-media .device-frame {
+    width: min(100%, 248px);
+    padding: 7px;
+  }
+}
+
+@media (max-width: 480px) {
+  .esei-actions .btn,
+  .esei-actions .copy-email-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

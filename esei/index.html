@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Download Esei — Android YouTube Music Client</title>
+  <meta name="description" content="Download the latest APK release of Esei, an open-source Android YouTube Music client (fork of BitChord) with encrypted auto-saving offline downloads, a smart 1–5 GB storage cap, and Hi-Res lossless audio.">
+  <meta name="author" content="Banishwor Athokpam">
+  <link rel="canonical" href="https://banishwor.github.io/esei/">
+
+  <!-- Open Graph (for WhatsApp / social sharing) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://banishwor.github.io/esei/">
+  <meta property="og:title" content="Download Esei — Latest Android APK">
+  <meta property="og:description" content="Encrypted auto-saving offline downloads, smart 1–5 GB storage cap, Hi-Res lossless audio, gapless crossfade, and offline-first launch. Always fetches the latest GitHub release.">
+  <meta property="og:image" content="https://banishwor.github.io/assets/esei_screenshot.webp">
+  <meta property="og:site_name" content="Banishwor Athokpam Apps">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Download Esei — Latest Android APK">
+  <meta name="twitter:description" content="Open-source Android YouTube Music client with encrypted offline downloads, smart storage cap, and Hi-Res lossless audio.">
+  <meta name="twitter:image" content="https://banishwor.github.io/assets/esei_screenshot.webp">
+
+  <!-- Icons -->
+  <link rel="icon" type="image/webp" href="../assets/esei_icon.webp">
+  <link rel="apple-touch-icon" href="../assets/esei_icon.webp">
+  <meta name="theme-color" content="#f6f7f9" id="theme-color-meta">
+
+  <script>
+    (function () {
+      var theme = 'light';
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'dark' || saved === 'light') {
+          theme = saved;
+        } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      } catch (e) {
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+      var meta = document.getElementById('theme-color-meta');
+      if (meta) meta.setAttribute('content', theme === 'dark' ? '#09090b' : '#f6f7f9');
+    })();
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+  </noscript>
+
+  <link rel="stylesheet" href="../assets/styles.css">
+  <link rel="stylesheet" href="esei.css">
+</head>
+
+<body id="top">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="esei-back" aria-label="Back to Banishwor Apps">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6" />
+        </svg>
+        <span>Banishwor Apps</span>
+      </a>
+
+      <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" class="esei-main">
+    <div class="container">
+      <section class="esei-hero-card" aria-labelledby="esei-heading">
+        <div class="esei-hero-content">
+          <div class="esei-brand-row">
+            <img src="../assets/esei_icon.webp" alt="Esei app icon" width="160" height="160" class="esei-logo">
+            <div>
+              <h1 id="esei-heading" class="esei-title">Esei</h1>
+              <p class="esei-subtitle">Android YouTube Music client, fork of <a href="https://github.com/kushagrasinghx/BitChord" target="_blank" rel="noopener noreferrer">BitChord</a></p>
+            </div>
+          </div>
+
+          <p class="esei-lead">
+            Aesthetic, open-source music client built for real listening: songs you play past halfway save themselves offline in encrypted storage, under a smart size cap you choose.
+          </p>
+
+          <p id="auto-download-banner" class="esei-auto-banner" role="status" aria-live="polite" hidden></p>
+
+          <div class="esei-release-strip" aria-label="Latest release details">
+            <span id="release-version" class="esei-release-version">v1.11.2</span>
+            <span id="release-size">100.5 MB</span>
+            <span id="release-date">Dec 22, 2026</span>
+            <span id="release-asset">Esei-1.11.2-arm64-v8a.apk</span>
+          </div>
+
+          <div class="esei-actions">
+            <a id="download-apk-btn" href="https://github.com/banishwor/esei/releases/download/v1.11.2/Esei-1.11.2-arm64-v8a.apk" download="Esei-1.11.2-arm64-v8a.apk" rel="noopener noreferrer" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l4-4m-4 4l-4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
+              </svg>
+              <span id="download-btn-label">Download Esei v1.11.2</span>
+            </a>
+
+            <button type="button" class="copy-email-btn" data-copy-url="https://banishwor.github.io/esei/" aria-label="Copy share link for Esei download page">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
+              </svg>
+              <span>Copy Share Link</span>
+            </button>
+          </div>
+
+          <div class="esei-secondary-actions">
+            <a href="https://github.com/banishwor/esei/releases" target="_blank" rel="noopener noreferrer" class="btn-text">All Releases</a>
+            <a href="https://github.com/banishwor/esei" target="_blank" rel="noopener noreferrer" class="btn-text">Source on GitHub</a>
+            <a href="?download=auto" class="btn-text">Auto-download link</a>
+          </div>
+
+          <p id="download-status" class="esei-hint">Direct APK download fetched automatically from the latest GitHub release (arm64-v8a).</p>
+        </div>
+
+        <div class="esei-media">
+          <div class="device-frame">
+            <div class="device-screen">
+              <img src="../assets/esei_screenshot.webp" alt="Esei Now Playing screen showing Thawai-Wo, Pt. II by Pradeep Nongthombam" width="473" height="1024" fetchpriority="high" decoding="async">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="esei-grid">
+        <section class="esei-panel" aria-labelledby="features-heading">
+          <h2 id="features-heading">Main Features</h2>
+          <ul class="esei-features">
+            <li><strong>Encrypted offline downloads:</strong> Save tracks manually or let songs save automatically after listening past halfway. Playable only inside Esei.</li>
+            <li><strong>Smart 1–5 GB storage cap:</strong> Choose your limit in Settings. Least-listened tracks clear first while liked, recent, and currently playing songs stay protected.</li>
+            <li><strong>Hi-Res lossless audio:</strong> FLAC/ALAC playback from configured sources, with bit-perfect USB DAC exclusive output.</li>
+            <li><strong>Gapless playback &amp; crossfade:</strong> Smooth transitions with adjustable 0–12s crossfade and skip silence.</li>
+            <li><strong>Offline-first launch:</strong> Open Esei with no internet and jump straight into your downloaded library.</li>
+            <li><strong>Accounts &amp; integrations:</strong> Google sign-in, Spotify playlists, Discord Rich Presence, Last.fm/ListenBrainz scrobbling, and dynamic artwork theming.</li>
+          </ul>
+        </section>
+
+        <section class="esei-panel" aria-labelledby="install-heading">
+          <h2 id="install-heading">How to Install</h2>
+          <ol class="steps-list">
+            <li>
+              <span class="step-num" aria-hidden="true">1</span>
+              <span>Tap <strong>Download Esei</strong> above to save the latest <strong>arm64-v8a APK</strong>.</span>
+            </li>
+            <li>
+              <span class="step-num" aria-hidden="true">2</span>
+              <span>Open the file from your browser notifications or <strong>Downloads</strong> folder.</span>
+            </li>
+            <li>
+              <span class="step-num" aria-hidden="true">3</span>
+              <span>When prompted, enable <strong>Install unknown apps</strong> for your browser and tap <strong>Install</strong>.</span>
+            </li>
+          </ol>
+          <p class="esei-hint">Esei checks GitHub Releases automatically for future updates. GPL-3.0 licensed.</p>
+        </section>
+      </div>
+
+      <details id="release-notes" class="esei-notes" hidden>
+        <summary>Latest release notes</summary>
+        <pre id="release-notes-body" class="esei-notes-body"></pre>
+      </details>
+
+      <p class="esei-disclaimer">
+        Esei is maintained by <a href="/">Banishwor Athokpam</a> as a fork of <a href="https://github.com/kushagrasinghx/BitChord" target="_blank" rel="noopener noreferrer">BitChord</a> under the GPL-3.0 license. All credit for the original app goes to its author and contributors. Esei is not affiliated with, endorsed by, or connected to YouTube or Google.
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <p>&copy; 2026 Banishwor Athokpam. Hosted on GitHub Pages.</p>
+        <div class="footer-links">
+          <a href="/">All Apps</a>
+          <a href="https://github.com/banishwor/esei" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+          <a href="https://github.com/banishwor/esei/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+          <a href="mailto:banishwor@outlook.com">banishwor@outlook.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="esei.js" defer></script>
+</body>
+
+</html>
