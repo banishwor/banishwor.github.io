@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Esei — Music, without the noise.</title>
+  <meta name="description" content="Download the latest APK of Esei, an open-source, offline-first Android music player with encrypted auto-saving downloads, on-device Replay, Hi-Res lossless audio, USB DAC bit-perfect output, and a 7-band equalizer.">
+  <meta name="author" content="Banishwor Athokpam">
+  <link rel="canonical" href="https://banishwor.github.io/esei/">
+
+  <!-- Open Graph (WhatsApp / social sharing) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://banishwor.github.io/esei/">
+  <meta property="og:title" content="Esei — Music, without the noise.">
+  <meta property="og:description" content="Open-source, offline-first Android music player. Encrypted auto-saving downloads, private on-device Replay, Hi-Res lossless & USB DAC audio, and 7-band EQ.">
+  <meta property="og:image" content="https://banishwor.github.io/esei/media/og-banner.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Esei Android music player preview showing Home and on-device Replay screens">
+  <meta property="og:site_name" content="Esei">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Esei — Music, without the noise.">
+  <meta name="twitter:description" content="Open-source, offline-first Android music player with encrypted downloads, private Replay, USB DAC audio, and 7-band EQ.">
+  <meta name="twitter:image" content="https://banishwor.github.io/esei/media/og-banner.png">
+
+  <!-- Icons -->
+  <link rel="icon" type="image/webp" href="media/icon.webp">
+  <link rel="apple-touch-icon" sizes="180x180" href="media/apple-touch-icon.png">
+  <meta name="theme-color" content="#000000" id="theme-color-meta">
+
+  <script>
+    (function () {
+      var theme = 'dark';
+      try {
+        var saved = localStorage.getItem('esei-theme');
+        if (saved === 'light' || saved === 'dark') {
+          theme = saved;
+        }
+      } catch (e) {}
+      document.documentElement.setAttribute('data-theme', theme);
+      var meta = document.getElementById('theme-color-meta');
+      if (meta) meta.setAttribute('content', theme === 'light' ? '#ffffff' : '#000000');
+    })();
+  </script>
+
+  <link rel="stylesheet" href="esei.css">
+</head>
+
+<body id="top">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand" aria-label="Esei home">
+        <img src="media/icon.webp" alt="" width="24" height="24">
+        <span>Esei</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#features">Features</a>
+        <a href="#replay">Replay</a>
+        <a href="#audio">Audio</a>
+        <a href="#install">Install</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-btn" data-theme-toggle aria-label="Switch to light theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" />
+          </svg>
+        </button>
+
+        <a href="https://github.com/banishwor/esei/releases/download/v1.11.2/Esei-1.11.2-arm64-v8a.apk" download="Esei-1.11.2-arm64-v8a.apk" rel="noopener noreferrer" class="nav-cta" data-download-link>Download</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-head">
+          <img src="media/icon.webp" alt="Esei app icon" width="76" height="76" class="hero-icon">
+          <h1 id="hero-heading" class="hero-title">Music, without the noise.</h1>
+          <p class="hero-subtitle">An open-source, offline-first Android music player built for quiet listening and clean audio.</p>
+
+          <p id="auto-download-banner" class="auto-banner" role="status" aria-live="polite" hidden></p>
+
+          <div class="hero-actions">
+            <a id="download-apk-btn" href="https://github.com/banishwor/esei/releases/download/v1.11.2/Esei-1.11.2-arm64-v8a.apk" download="Esei-1.11.2-arm64-v8a.apk" rel="noopener noreferrer" class="btn-primary" data-download-link>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l4-4m-4 4l-4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
+              </svg>
+              <span id="download-btn-label">Download for Android</span>
+            </a>
+
+            <a href="#install" class="link-arrow">
+              <span>How to install</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 6l6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+
+          <p class="hero-meta" aria-label="Latest release metadata">
+            <span id="release-version">v1.11.2</span>
+            <span class="dot" aria-hidden="true">·</span>
+            <span id="release-size">100.5 MB</span>
+            <span class="dot" aria-hidden="true">·</span>
+            <span id="release-date">Dec 22, 2026</span>
+            <span class="dot" aria-hidden="true">·</span>
+            <span>arm64-v8a</span>
+            <span class="dot" aria-hidden="true">·</span>
+            <span>GPL-3.0</span>
+          </p>
+
+          <p id="download-status" class="hero-status">Direct APK fetched automatically from the latest GitHub release.</p>
+        </div>
+
+        <div class="showcase" aria-label="Esei app previews">
+          <button type="button" class="phone-btn phone-btn--side" data-lightbox-src="media/now-playing.webp" data-lightbox-caption="Now Playing — minimalist artwork-driven player interface" aria-label="Enlarge Now Playing screenshot">
+            <div class="phone-frame">
+              <img src="media/now-playing.webp" alt="Esei Now Playing screen" width="473" height="1024" decoding="async">
+            </div>
+          </button>
+
+          <button type="button" class="phone-btn phone-btn--center" data-lightbox-src="media/home.webp" data-lightbox-caption="Home — mood filters, Top Picks for You, Recents, and frosted pill navigation" aria-label="Enlarge Home screenshot">
+            <div class="phone-frame">
+              <img src="media/home.webp" alt="Esei Home screen with Top Picks for You and Recents" width="473" height="1024" fetchpriority="high" decoding="async">
+            </div>
+          </button>
+
+          <button type="button" class="phone-btn phone-btn--side" data-lightbox-src="media/playback.webp" data-lightbox-caption="Playback — USB DAC exclusive mode, bit-perfect output, and Automix" aria-label="Enlarge Playback settings screenshot">
+            <div class="phone-frame">
+              <img src="media/playback.webp" alt="Esei Playback settings screen" width="473" height="1024" decoding="async">
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 1: Offline -->
+    <section id="features" class="band band--alt" aria-labelledby="offline-heading">
+      <div class="container band-grid">
+        <div class="band-visual">
+          <button type="button" class="phone-btn" data-lightbox-src="media/home.webp" data-lightbox-caption="Home — quick access to your picks, mood pills, and recent tracks" aria-label="Enlarge Home screen">
+            <div class="phone-frame">
+              <img src="media/home.webp" alt="Esei Home screen showing REPLAY '26, mood filters, Top Picks for You, and Recents" width="473" height="1024" loading="lazy" decoding="async">
+            </div>
+          </button>
+        </div>
+
+        <div class="band-copy">
+          <p class="band-eyebrow">Offline-first</p>
+          <h2 id="offline-heading" class="band-title">Offline, automatically.</h2>
+          <p class="band-text">Play a song past halfway and Esei quietly saves it in encrypted storage. Lose signal on the road and the app opens straight into your library.</p>
+          <ul class="band-points">
+            <li><strong>Smart 1–5 GB storage cap.</strong> Least-played tracks clear first while liked, recent, and active songs stay protected.</li>
+            <li><strong>Instant offline launch.</strong> Zero blank loading screens when you have no internet connection.</li>
+            <li><strong>Encrypted local library.</strong> Downloads stay self-contained inside Esei.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 2: Replay -->
+    <section id="replay" class="band" aria-labelledby="replay-heading">
+      <div class="container band-grid band-grid--reverse">
+        <div class="band-visual band-visual--card">
+          <button type="button" class="phone-btn" data-lightbox-src="media/replay.webp" data-lightbox-caption="Replay · All time — listening minutes, top songs, artists, and albums counted locally" aria-label="Enlarge Replay summary">
+            <div class="phone-frame">
+              <img src="media/replay.webp" alt="Esei Replay All time card displaying 1,788 minutes listened, top songs, top artists, and top albums" width="576" height="1024" loading="lazy" decoding="async">
+            </div>
+          </button>
+        </div>
+
+        <div class="band-copy">
+          <p class="band-eyebrow">Private stats</p>
+          <h2 id="replay-heading" class="band-title">Your Replay, kept on your phone.</h2>
+          <p class="band-text">See how many minutes you listened, your top songs, favorite artists, and most-played albums — counted entirely on your device.</p>
+          <ul class="band-points">
+            <li><strong>No cloud profiling.</strong> Listening history stays on your phone, ready to view anytime.</li>
+            <li><strong>All-time breakdowns.</strong> Shareable Replay cards styled cleanly around your music.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 3: Audio -->
+    <section id="audio" class="band band--alt" aria-labelledby="audio-heading">
+      <div class="container band-grid">
+        <div class="band-visual">
+          <button type="button" class="phone-btn" data-lightbox-src="media/playback.webp" data-lightbox-caption="Playback settings — 16-bit PCM / 32-bit float, USB DAC, bit-perfect output, crossfade, and Automix" aria-label="Enlarge Playback settings">
+            <div class="phone-frame">
+              <img src="media/playback.webp" alt="Esei Playback settings showing bit-perfect USB DAC output, loudness normalization, crossfade, and Automix" width="473" height="1024" loading="lazy" decoding="async">
+            </div>
+          </button>
+        </div>
+
+        <div class="band-copy">
+          <p class="band-eyebrow">Hi-Res Audio</p>
+          <h2 id="audio-heading" class="band-title">Built for serious listening.</h2>
+          <p class="band-text">Whether you are on everyday earbuds or an external USB DAC, Esei gives you direct control over how your audio leaves the phone.</p>
+          <ul class="band-points">
+            <li><strong>16-bit PCM &amp; 32-bit float output</strong> with optional <strong>Prefer USB DAC</strong> and <strong>Bit-perfect mode</strong>.</li>
+            <li><strong>Gapless playback &amp; crossfade</strong> with adjustable transitions and <strong>Automix (Beta)</strong>.</li>
+            <li><strong>Smart loudness normalization</strong> that can automatically disable on phone speakers.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Band 4: Equalizer -->
+    <section class="band" aria-labelledby="eq-heading">
+      <div class="container band-grid band-grid--reverse">
+        <div class="band-visual">
+          <button type="button" class="phone-btn" data-lightbox-src="media/equalizer.webp" data-lightbox-caption="Equalizer — Dynamic or Manual 7-band EQ from 60 Hz to 14 kHz with presets" aria-label="Enlarge Equalizer screen">
+            <div class="phone-frame">
+              <img src="media/equalizer.webp" alt="Esei 7-band Equalizer screen with Dynamic and Manual modes and Flat preset" width="473" height="1024" loading="lazy" decoding="async">
+            </div>
+          </button>
+        </div>
+
+        <div class="band-copy">
+          <p class="band-eyebrow">Equalizer</p>
+          <h2 id="eq-heading" class="band-title">Shape the sound your way.</h2>
+          <p class="band-text">Switch between Dynamic and Manual tuning across seven precision bands from 60 Hz to 14 kHz — or leave it flat and let the mix breathe.</p>
+          <ul class="band-points">
+            <li><strong>7-band manual sliders</strong> for quick bass, vocal, and treble adjustments.</li>
+            <li><strong>Built-in presets</strong> to match headphones, speakers, or late-night listening.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Install -->
+    <section id="install" class="install" aria-labelledby="install-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="install-heading" class="section-title">Install in under a minute.</h2>
+          <p class="section-sub">Esei ships directly from GitHub Releases and checks for updates inside the app.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Download the APK</h3>
+            <p>Tap <strong>Download</strong> above to grab the latest <strong id="release-asset">Esei-1.11.2-arm64-v8a.apk</strong>.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Open from Downloads</h3>
+            <p>Tap the finished download notification or open the file from your phone’s <strong>Downloads</strong> folder.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Allow &amp; Install</h3>
+            <p>When Android asks, allow <strong>Install unknown apps</strong> for your browser, then tap <strong>Install</strong>.</p>
+          </li>
+        </ol>
+
+        <div class="share-bar">
+          <button type="button" class="btn-secondary" data-copy-url="https://banishwor.github.io/esei/" aria-label="Copy link to this page">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
+            </svg>
+            <span>Copy share link</span>
+          </button>
+
+          <div class="share-links">
+            <a href="?download=auto" class="quiet-link">Auto-download link</a>
+            <a href="https://github.com/banishwor/esei/releases" target="_blank" rel="noopener noreferrer" class="quiet-link">All releases</a>
+            <a href="https://github.com/banishwor/esei" target="_blank" rel="noopener noreferrer" class="quiet-link">Source on GitHub</a>
+          </div>
+        </div>
+
+        <p class="integrations-line">Also supports Google sign-in, Spotify playlists, Discord Rich Presence, Last.fm &amp; ListenBrainz.</p>
+
+        <details id="release-notes" class="notes" hidden>
+          <summary>Latest release notes</summary>
+          <pre id="release-notes-body" class="notes-body"></pre>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-disclaimer">
+        Esei is an open-source Android project maintained by <a href="/">Banishwor Athokpam</a> as a fork of <a href="https://github.com/kushagrasinghx/BitChord" target="_blank" rel="noopener noreferrer">BitChord</a> under the GPL-3.0 license. Credit for the original app belongs to its author and contributors. Esei is not affiliated with, endorsed by, or connected to YouTube or Google.
+      </p>
+
+      <div class="footer-row">
+        <span>&copy; 2026 Esei</span>
+        <div class="footer-links">
+          <a href="https://github.com/banishwor/esei" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://github.com/banishwor/esei/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+          <a href="/">Portfolio</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview" hidden>
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close preview">&times;</button>
+    <img id="lightbox-img" alt="">
+    <p id="lightbox-caption" class="lightbox-caption"></p>
+  </div>
+
+  <script src="esei.js" defer></script>
+</body>
+
+</html>

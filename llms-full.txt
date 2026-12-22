@@ -98,7 +98,8 @@ Verified public channels:
 
 ### D. esei
 - **Repository**: https://github.com/banishwor/esei
-- **Latest Release**: https://github.com/banishwor/esei/releases/tag/v1.10.1
+- **Download Page**: https://banishwor.github.io/esei/
+- **Latest Release**: https://github.com/banishwor/esei/releases/latest
 - **Stack / License**: Kotlin, `GPL-3.0` (actively maintained fork of `kushagrasinghx/BitChord`)
 - **Summary**: Android YouTube Music client featuring encrypted auto-saving offline downloads (tracks played past halfway save automatically), a configurable 1–5 GB smart storage cap protecting liked/recent songs, Hi-Res lossless audio (FLAC/ALAC), bit-perfect USB DAC output, gapless crossfade playback, and offline-first launch.
 

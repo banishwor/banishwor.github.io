@@ -81,6 +81,14 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- Esei Standalone Download Page -->
+  <url>
+    <loc>https://banishwor.github.io/esei/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- Dukandar PWA -->
   <url>
     <loc>https://banishwor.github.io/dukandar-by-bani/</loc>
