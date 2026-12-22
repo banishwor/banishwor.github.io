@@ -866,6 +866,126 @@ section[id] {
   color: #d1d1d6;
 }
 
+/* Footer button & Support dialog */
+.footer-link-btn {
+  padding: 4px 0;
+  font-size: inherit;
+  color: inherit;
+  transition: color 0.15s ease;
+}
+
+.footer-link-btn:hover {
+  color: var(--text);
+}
+
+.support-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 95;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.support-card {
+  position: relative;
+  width: min(100%, 400px);
+  padding: 28px 24px 24px;
+  border-radius: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  box-shadow: 0 32px 80px -20px rgba(0, 0, 0, 0.65);
+  text-align: center;
+}
+
+.support-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--text-muted);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.support-close:hover {
+  background: var(--surface-hover);
+  color: var(--text);
+}
+
+.support-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--text);
+}
+
+.support-text {
+  margin: 10px 0 0;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.support-upi-box {
+  margin-top: 20px;
+  padding: 8px 8px 8px 16px;
+  border-radius: 999px;
+  background: var(--bg);
+  border: 1px solid var(--border-strong);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.support-upi-id {
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.support-copy-btn {
+  flex-shrink: 0;
+  min-height: 36px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-size: 13px;
+  font-weight: 600;
+  transition: opacity 0.15s ease;
+}
+
+.support-copy-btn:hover {
+  opacity: 0.9;
+}
+
+.support-copy-btn.is-copied {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.support-note {
+  margin: 14px 0 0;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
 /* Tablet */
 @media (max-width: 900px) {
   .band-grid {

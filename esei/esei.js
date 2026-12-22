@@ -71,7 +71,8 @@
           document.body.removeChild(ta);
         }
         btn.classList.add('is-copied');
-        if (labelSpan) labelSpan.textContent = 'Link copied';
+        const copiedLabel = btn.getAttribute('data-copied-label') || 'Link copied';
+        if (labelSpan) labelSpan.textContent = copiedLabel;
         clearTimeout(timer);
         timer = setTimeout(() => {
           btn.classList.remove('is-copied');
@@ -129,12 +130,62 @@
     });
   }
 
+  // Support dialog
+  const supportDialog = document.getElementById('support-dialog');
+  const supportClose = document.getElementById('support-close');
+  let supportTrigger = null;
+
+  function openSupport(trigger) {
+    if (!supportDialog) return;
+    supportTrigger = trigger;
+    supportDialog.hidden = false;
+    document.body.style.overflow = 'hidden';
+    if (supportClose) supportClose.focus();
+  }
+
+  function closeSupport() {
+    if (!supportDialog || supportDialog.hidden) return;
+    supportDialog.hidden = true;
+    document.body.style.overflow = '';
+    if (supportTrigger && typeof supportTrigger.focus === 'function') {
+      supportTrigger.focus();
+    }
+    supportTrigger = null;
+  }
+
+  document.querySelectorAll('[data-support-open]').forEach((btn) => {
+    btn.addEventListener('click', () => openSupport(btn));
+  });
+
+  if (supportClose) {
+    supportClose.addEventListener('click', closeSupport);
+  }
+
+  if (supportDialog) {
+    supportDialog.addEventListener('click', (e) => {
+      if (e.target === supportDialog) closeSupport();
+    });
+  }
+
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       closeLightbox();
+      closeSupport();
     } else if (e.key === 'Tab' && lightbox && !lightbox.hidden) {
       e.preventDefault();
       if (lightboxClose) lightboxClose.focus();
+    } else if (e.key === 'Tab' && supportDialog && !supportDialog.hidden) {
+      const focusables = Array.from(supportDialog.querySelectorAll('button'));
+      if (!focusables.length) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
     }
   });
 

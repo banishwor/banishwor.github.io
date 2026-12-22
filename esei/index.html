@@ -303,6 +303,7 @@
         <div class="footer-links">
           <a href="https://github.com/banishwor/esei" target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href="https://github.com/banishwor/esei/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+          <button type="button" class="footer-link-btn" data-support-open>Support</button>
           <a href="/">Portfolio</a>
         </div>
       </div>
@@ -314,6 +315,22 @@
     <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close preview">&times;</button>
     <img id="lightbox-img" alt="">
     <p id="lightbox-caption" class="lightbox-caption"></p>
+  </div>
+
+  <!-- Support dialog -->
+  <div id="support-dialog" class="support-backdrop" role="dialog" aria-modal="true" aria-labelledby="support-heading" hidden>
+    <div class="support-card">
+      <button type="button" id="support-close" class="support-close" aria-label="Close support dialog">&times;</button>
+      <h2 id="support-heading" class="support-title">Support Esei</h2>
+      <p class="support-text">Esei is free and open source. Optional tips help cover ongoing maintenance.</p>
+      <div class="support-upi-box">
+        <span class="support-upi-id">banishworio@ybl</span>
+        <button type="button" class="support-copy-btn" data-copy-url="banishworio@ybl" data-copied-label="Copied" aria-label="Copy UPI ID banishworio@ybl">
+          <span>Copy UPI ID</span>
+        </button>
+      </div>
+      <p class="support-note">UPI (India only) · Voluntary support, not a purchase.</p>
+    </div>
   </div>
 
   <script src="esei.js" defer></script>
