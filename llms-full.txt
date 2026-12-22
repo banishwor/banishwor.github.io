@@ -82,8 +82,8 @@ Verified public channels:
 ### A. claristatus
 - **Repository**: https://github.com/banishwor/claristatus
 - **Releases**: https://github.com/banishwor/claristatus/releases
-- **Stack / License**: Rust + Kotlin/Jetpack Compose (with embedded CapCraft and Electron/Baileys PC companion), `AGPL-3.0`
-- **Summary**: Free, private Android WhatsApp Status HD optimizer supporting 1080p uploads (1152×1920) via on-phone `whatsapp-rust` as primary mode, optional PC companion fallback, and direct 720p mode.
+- **Stack / License**: Rust + Kotlin/Jetpack Compose (embedded CapCraft editor), `AGPL-3.0`
+- **Summary**: Free, private Android WhatsApp Status HD optimizer: Quick Post and CapCraft editor post 1080p (1152×1920, Classic or 4/8/12 Mbps) via on-phone `whatsapp-rust`, with music page and delivery review; direct 720p mode also supported.
 
 ### B. dukandar-by-bani
 - **Repository**: https://github.com/banishwor/dukandar-by-bani

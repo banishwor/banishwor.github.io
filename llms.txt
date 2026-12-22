@@ -24,7 +24,7 @@
 
 ## Active Open-Source Projects
 
-- [claristatus](https://github.com/banishwor/claristatus): Rust + Kotlin/Compose (`AGPL-3.0`) Android WhatsApp Status HD optimizer supporting 1080p uploads via on-phone `whatsapp-rust` or PC companion fallback, plus 720p direct mode.
+- [claristatus](https://github.com/banishwor/claristatus): Rust + Kotlin/Compose (`AGPL-3.0`) Android WhatsApp Status HD optimizer: Quick Post + CapCraft editor, 1080p uploads (Classic or 4/8/12 Mbps) via on-phone `whatsapp-rust`, music page, delivery review, plus 720p direct mode.
 - [dukandar-by-bani](https://github.com/banishwor/dukandar-by-bani): TypeScript / React 19 / Vite 6 / Dexie (`MIT`) offline-first POS, inventory, double-entry ledger, and khata accounting PWA ([Live PWA](https://banishwor.github.io/dukandar-by-bani/)).
 - [meitei-calendar-engine](https://github.com/banishwor/meitei-calendar-engine): Python (`LGPL-3.0`) Meitei lunisolar calendar engine computed from NASA DE421 astronomical ephemeris data (precomputed 1950–2099).
 - [esei](https://github.com/banishwor/esei): Kotlin (`GPL-3.0`) actively maintained Android YouTube Music client fork of `BitChord` with word-synced lyrics and encrypted offline downloads ([v1.10.1](https://github.com/banishwor/esei/releases/tag/v1.10.1)).
