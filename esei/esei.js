@@ -3,18 +3,17 @@
 
   const API_URL = 'https://api.github.com/repos/banishwor/esei/releases/latest';
   const FALLBACK_URL = 'https://github.com/banishwor/esei/releases/latest';
-  const THEME_KEY = 'theme';
-  const LIGHT_BG = '#f6f7f9';
-  const DARK_BG = '#09090b';
+  const THEME_KEY = 'esei-theme';
+  const LIGHT_BG = '#ffffff';
+  const DARK_BG = '#000000';
 
   const root = document.documentElement;
   const themeColorMeta = document.getElementById('theme-color-meta');
-  const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
 
   function readSavedTheme() {
     try {
       const value = localStorage.getItem(THEME_KEY);
-      return value === 'dark' || value === 'light' ? value : null;
+      return value === 'light' || value === 'dark' ? value : null;
     } catch {
       return null;
     }
@@ -31,7 +30,7 @@
   function applyTheme(theme) {
     root.setAttribute('data-theme', theme);
     if (themeColorMeta) {
-      themeColorMeta.setAttribute('content', theme === 'dark' ? DARK_BG : LIGHT_BG);
+      themeColorMeta.setAttribute('content', theme === 'light' ? LIGHT_BG : DARK_BG);
     }
     const label = theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme';
     document.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
@@ -40,7 +39,7 @@
     });
   }
 
-  applyTheme(readSavedTheme() || (systemDark.matches ? 'dark' : 'light'));
+  applyTheme(readSavedTheme() || 'dark');
 
   document.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -53,7 +52,7 @@
   // Copy share link button
   document.querySelectorAll('[data-copy-url]').forEach((btn) => {
     const labelSpan = btn.querySelector('span');
-    const original = labelSpan ? labelSpan.textContent : 'Copy Link';
+    const original = labelSpan ? labelSpan.textContent : 'Copy share link';
     let timer = null;
 
     btn.addEventListener('click', async () => {
@@ -73,7 +72,7 @@
           document.body.removeChild(ta);
         }
         btn.classList.add('is-copied');
-        if (labelSpan) labelSpan.textContent = 'Link Copied';
+        if (labelSpan) labelSpan.textContent = 'Link copied';
         clearTimeout(timer);
         timer = setTimeout(() => {
           btn.classList.remove('is-copied');
@@ -85,8 +84,58 @@
     });
   });
 
+  // Screenshot lightbox
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const lightboxCaption = document.getElementById('lightbox-caption');
+  const lightboxClose = document.getElementById('lightbox-close');
+  let lastTrigger = null;
+
+  function openLightbox(trigger) {
+    if (!lightbox || !lightboxImg) return;
+    const src = trigger.getAttribute('data-lightbox-src');
+    const caption = trigger.getAttribute('data-lightbox-caption') || '';
+    if (!src) return;
+    lastTrigger = trigger;
+    lightboxImg.src = src;
+    lightboxImg.alt = caption || 'Esei app screenshot';
+    if (lightboxCaption) lightboxCaption.textContent = caption;
+    lightbox.hidden = false;
+    document.body.style.overflow = 'hidden';
+    if (lightboxClose) lightboxClose.focus();
+  }
+
+  function closeLightbox() {
+    if (!lightbox || lightbox.hidden) return;
+    lightbox.hidden = true;
+    document.body.style.overflow = '';
+    if (lightboxImg) lightboxImg.removeAttribute('src');
+    if (lastTrigger && typeof lastTrigger.focus === 'function') {
+      lastTrigger.focus();
+    }
+    lastTrigger = null;
+  }
+
+  document.querySelectorAll('[data-lightbox-src]').forEach((btn) => {
+    btn.addEventListener('click', () => openLightbox(btn));
+  });
+
+  if (lightboxClose) {
+    lightboxClose.addEventListener('click', closeLightbox);
+  }
+
+  if (lightbox) {
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeLightbox();
+  });
+
   // Live GitHub release resolver
-  const downloadBtn = document.getElementById('download-apk-btn');
+  const downloadLinks = document.querySelectorAll('[data-download-link]');
   const downloadLabel = document.getElementById('download-btn-label');
   const versionEl = document.getElementById('release-version');
   const assetEl = document.getElementById('release-asset');
@@ -102,8 +151,7 @@
 
   function formatSize(bytes) {
     if (!bytes || !Number.isFinite(bytes)) return '';
-    const mb = bytes / (1024 * 1024);
-    return `${mb.toFixed(1)} MB`;
+    return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
   }
 
   function formatDate(iso) {
@@ -115,7 +163,9 @@
 
   function pickApk(assets) {
     if (!Array.isArray(assets)) return null;
-    const apks = assets.filter((a) => a && typeof a.name === 'string' && a.name.toLowerCase().endsWith('.apk') && a.browser_download_url);
+    const apks = assets.filter(
+      (a) => a && typeof a.name === 'string' && a.name.toLowerCase().endsWith('.apk') && a.browser_download_url
+    );
     return apks.find((a) => a.name.includes('arm64')) || apks[0] || null;
   }
 
@@ -129,12 +179,13 @@
     document.body.removeChild(a);
   }
 
-  let resolvedUrl = downloadBtn ? downloadBtn.getAttribute('href') : FALLBACK_URL;
+  const primaryBtn = document.getElementById('download-apk-btn');
+  let resolvedUrl = primaryBtn ? primaryBtn.getAttribute('href') : FALLBACK_URL;
 
   async function loadLatestRelease() {
     if (autoDownload && autoBanner) {
       autoBanner.hidden = false;
-      autoBanner.textContent = 'Checking for the latest Esei APK release...';
+      autoBanner.textContent = 'Checking for the latest Esei release…';
     }
 
     try {
@@ -150,10 +201,10 @@
 
       if (apk) {
         resolvedUrl = apk.browser_download_url;
-        if (downloadBtn) {
-          downloadBtn.setAttribute('href', resolvedUrl);
-          downloadBtn.setAttribute('download', apk.name);
-        }
+        downloadLinks.forEach((link) => {
+          link.setAttribute('href', resolvedUrl);
+          link.setAttribute('download', apk.name);
+        });
         if (downloadLabel) downloadLabel.textContent = `Download Esei ${tag}`;
         if (assetEl) assetEl.textContent = apk.name;
         if (sizeEl) sizeEl.textContent = formatSize(apk.size);
@@ -166,7 +217,7 @@
           triggerDownload(resolvedUrl);
         }
       } else if (autoDownload && autoBanner) {
-        autoBanner.textContent = `Could not find a direct APK asset for ${tag}. Tap the button below to open GitHub Releases.`;
+        autoBanner.textContent = `No direct APK asset found for ${tag}. Tap below to open GitHub Releases.`;
       }
 
       if (typeof data.body === 'string' && data.body.trim() && notesDetails && notesBody) {
@@ -174,12 +225,11 @@
         notesDetails.hidden = false;
       }
     } catch {
-      // Keep pre-seeded v1.11.2 fallback values silently
       if (statusHint) {
-        statusHint.textContent = 'Using direct link to the latest known release (GitHub API unavailable).';
+        statusHint.textContent = 'Direct link to the latest known release (GitHub API unavailable).';
       }
       if (autoDownload && autoBanner) {
-        autoBanner.textContent = 'Starting download from the latest known release link. If it does not begin, tap the button below.';
+        autoBanner.textContent = 'Starting download from the latest known release. If it does not begin, tap the button below.';
         triggerDownload(resolvedUrl || FALLBACK_URL);
       }
     }
