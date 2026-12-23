@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Terms of Service — Esei</title>
+  <meta name="description" content="Plain-language Terms of Service for Esei, an open-source GPL-3.0 Android music player.">
+  <link rel="canonical" href="https://banishwor.github.io/esei/terms/">
+  <link rel="icon" type="image/webp" href="../media/icon.webp">
+  <link rel="apple-touch-icon" sizes="180x180" href="../media/apple-touch-icon.png">
+  <meta name="theme-color" content="#000000" id="theme-color-meta">
+
+  <script>
+    (function () {
+      var theme = 'dark';
+      try {
+        var saved = localStorage.getItem('esei-theme');
+        if (saved === 'light' || saved === 'dark') theme = saved;
+      } catch (e) {}
+      document.documentElement.setAttribute('data-theme', theme);
+      var meta = document.getElementById('theme-color-meta');
+      if (meta) meta.setAttribute('content', theme === 'light' ? '#ffffff' : '#000000');
+    })();
+  </script>
+
+  <link rel="stylesheet" href="../esei.css">
+</head>
+
+<body id="top">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/esei/" class="nav-brand" aria-label="Back to Esei">
+        <img src="../media/icon.webp" alt="" width="24" height="24">
+        <span>Esei</span>
+      </a>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-btn" data-theme-toggle aria-label="Switch to light theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" />
+          </svg>
+        </button>
+
+        <a href="/esei/" class="nav-cta">Back to Esei</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="legal-main">
+    <div class="container legal-container">
+      <p class="legal-eyebrow">Legal</p>
+      <h1 class="legal-title">Terms of Service</h1>
+      <p class="legal-updated">Last updated: December 23, 2026</p>
+
+      <p class="legal-lead">
+        By downloading or using Esei, you agree to these simple terms. Esei is a free, open-source project provided at your own discretion.
+      </p>
+
+      <section class="legal-section">
+        <h2>1. Open-Source License (GPL-3.0)</h2>
+        <p>Esei is released under the <strong>GNU General Public License v3.0 (GPL-3.0)</strong>. You are free to inspect, use, modify, and redistribute the source code under the terms of the <a href="https://github.com/banishwor/esei/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE file on GitHub</a>.</p>
+        <p>Esei is maintained as a fork of <a href="https://github.com/kushagrasinghx/BitChord" target="_blank" rel="noopener noreferrer">BitChord</a>. Original authorship and license notices are preserved.</p>
+      </section>
+
+      <section class="legal-section">
+        <h2>2. No Affiliation</h2>
+        <p>Esei is an independent project and is <strong>not affiliated with, endorsed by, sponsored by, or connected to YouTube, Google, Spotify, Discord, Last.fm, or ListenBrainz</strong>. All trademarks and media content belong to their respective owners.</p>
+      </section>
+
+      <section class="legal-section">
+        <h2>3. Your Responsibility</h2>
+        <p>You are responsible for how you use Esei, including complying with applicable local laws, copyright rules, and the terms of any third-party service you access through the app.</p>
+      </section>
+
+      <section class="legal-section">
+        <h2>4. Voluntary Support</h2>
+        <p>Esei is completely free to download and use. Any optional tips sent via UPI are voluntary contributions to support maintenance — they are not purchases, subscriptions, or guarantees of future features, uptime, or support.</p>
+      </section>
+
+      <section class="legal-section">
+        <h2>5. Disclaimer of Warranties</h2>
+        <p>Consistent with GPL-3.0, Esei and this website are provided <strong>“as is”</strong> without warranty of any kind, express or implied. To the fullest extent permitted by law, the maintainer is not liable for any damages, data loss, account restrictions, or interruptions arising from your use of the app or third-party services.</p>
+      </section>
+
+      <section class="legal-section">
+        <h2>6. Changes &amp; Contact</h2>
+        <p>These terms may be updated as the project evolves, with the revision date shown above. Questions can be sent to <a href="mailto:banishwor@outlook.com">banishwor@outlook.com</a> or submitted on <a href="https://github.com/banishwor/esei/issues" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-row" style="margin-top:0;padding-top:0;border-top:0;">
+        <span>&copy; 2026 Esei</span>
+        <div class="footer-links">
+          <a href="/esei/">Home</a>
+          <a href="/esei/privacy/">Privacy Policy</a>
+          <a href="/esei/terms/">Terms of Service</a>
+          <a href="https://github.com/banishwor/esei/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">GPL-3.0</a>
+          <a href="/">Portfolio</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../esei.js" defer></script>
+</body>
+
+</html>

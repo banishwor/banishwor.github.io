@@ -290,5 +290,7 @@
     }
   }
 
-  loadLatestRelease();
+  if (downloadLinks.length > 0) {
+    loadLatestRelease();
+  }
 })();

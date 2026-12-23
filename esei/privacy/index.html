@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Privacy Policy — Esei</title>
+  <meta name="description" content="Plain-language Privacy Policy for Esei, an open-source, offline-first Android music player, and its download page at banishwor.github.io/esei/.">
+  <link rel="canonical" href="https://banishwor.github.io/esei/privacy/">
+  <link rel="icon" type="image/webp" href="../media/icon.webp">
+  <link rel="apple-touch-icon" sizes="180x180" href="../media/apple-touch-icon.png">
+  <meta name="theme-color" content="#000000" id="theme-color-meta">
+
+  <script>
+    (function () {
+      var theme = 'dark';
+      try {
+        var saved = localStorage.getItem('esei-theme');
+        if (saved === 'light' || saved === 'dark') theme = saved;
+      } catch (e) {}
+      document.documentElement.setAttribute('data-theme', theme);
+      var meta = document.getElementById('theme-color-meta');
+      if (meta) meta.setAttribute('content', theme === 'light' ? '#ffffff' : '#000000');
+    })();
+  </script>
+
+  <link rel="stylesheet" href="../esei.css">
+</head>
+
+<body id="top">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/esei/" class="nav-brand" aria-label="Back to Esei">
+        <img src="../media/icon.webp" alt="" width="24" height="24">
+        <span>Esei</span>
+      </a>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-btn" data-theme-toggle aria-label="Switch to light theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" />
+          </svg>
+        </button>
+
+        <a href="/esei/" class="nav-cta">Back to Esei</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="legal-main">
+    <div class="container legal-container">
+      <p class="legal-eyebrow">Legal</p>
+      <h1 class="legal-title">Privacy Policy</h1>
+      <p class="legal-updated">Last updated: December 23, 2026</p>
+
+      <p class="legal-lead">
+        Esei is designed to respect your privacy. We do not operate tracking servers, display ads, or collect personal analytics from either the Android app or this website.
+      </p>
+
+      <section class="legal-section">
+        <h2>1. Data Stored On Your Device</h2>
+        <p>Your music preferences, <strong>Replay</strong> listening statistics, equalizer presets, and <strong>encrypted offline downloads</strong> are stored locally on your Android device inside Esei’s app storage. We do not receive or upload this data.</p>
+      </section>
+
+      <section class="legal-section">
+        <h2>2. Optional Third-Party Services</h2>
+        <p>If you choose to stream audio, sign in, or enable integrations inside Esei, the app connects directly from your device to those services. Their own privacy policies govern the data you send them:</p>
+        <ul>
+          <li><strong>YouTube Music / Google</strong> (playback and optional Google sign-in)</li>
+          <li><strong>Spotify</strong> (optional playlist import/sync)</li>
+          <li><strong>Discord</strong> (optional Rich Presence status)</li>
+          <li><strong>Last.fm &amp; ListenBrainz</strong> (optional scrobbling)</li>
+          <li><strong>LRCLIB / lyrics sources</strong> (optional synced lyrics lookup)</li>
+          <li><strong>Google Cast / Android Auto</strong> (local playback routing)</li>
+        </ul>
+      </section>
+
+      <section class="legal-section">
+        <h2>3. This Website (banishwor.github.io/esei/)</h2>
+        <ul>
+          <li><strong>GitHub Releases API:</strong> The download page calls GitHub’s public API from your browser solely to find the latest APK release and display its version, size, and release notes.</li>
+          <li><strong>Theme preference:</strong> Your light/dark choice is saved locally in your browser via <code>localStorage</code> (<code>esei-theme</code>) and never leaves your device.</li>
+          <li><strong>GitHub Pages hosting:</strong> Standard server logs may be processed by GitHub under GitHub’s Privacy Statement.</li>
+        </ul>
+      </section>
+
+      <section class="legal-section">
+        <h2>4. Voluntary Support (UPI)</h2>
+        <p>If you voluntarily choose to send a tip via UPI (<code>banishworio@ybl</code>), the payment is handled directly by your UPI app and bank. We do not process, store, or request card details or payment credentials on this website.</p>
+      </section>
+
+      <section class="legal-section">
+        <h2>5. Contact</h2>
+        <p>Questions about privacy or the source code can be sent to <a href="mailto:banishwor@outlook.com">banishwor@outlook.com</a> or opened as an issue on <a href="https://github.com/banishwor/esei/issues" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-row" style="margin-top:0;padding-top:0;border-top:0;">
+        <span>&copy; 2026 Esei</span>
+        <div class="footer-links">
+          <a href="/esei/">Home</a>
+          <a href="/esei/privacy/">Privacy Policy</a>
+          <a href="/esei/terms/">Terms of Service</a>
+          <a href="https://github.com/banishwor/esei/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">GPL-3.0</a>
+          <a href="/">Portfolio</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../esei.js" defer></script>
+</body>
+
+</html>
