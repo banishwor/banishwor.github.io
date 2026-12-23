@@ -89,6 +89,14 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- Meitei Calendar Engine Showcase Page -->
+  <url>
+    <loc>https://banishwor.github.io/calendar-engine/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- Dukandar PWA -->
   <url>
     <loc>https://banishwor.github.io/dukandar-by-bani/</loc>

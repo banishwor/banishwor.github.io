@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#070a12"/>
+  <circle cx="32" cy="32" r="22" stroke="#d4af6a" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="47.5" cy="16.5" r="2.6" fill="#d4af6a"/>
+  <mask id="crescent">
+    <circle cx="32" cy="32" r="13" fill="#ffffff"/>
+    <circle cx="37.5" cy="30" r="11.5" fill="#000000"/>
+  </mask>
+  <circle cx="32" cy="32" r="13" fill="#f4f1ea" mask="url(#crescent)"/>
+</svg>
