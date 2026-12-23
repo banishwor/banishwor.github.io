@@ -686,13 +686,39 @@ section[id] {
   color: var(--text);
 }
 
-.integrations-line {
-  margin: 28px auto 0;
-  max-width: 640px;
+.integrations-strip {
+  margin: 40px auto 0;
+  max-width: 760px;
   text-align: center;
-  font-size: 13.5px;
-  line-height: 1.5;
+}
+
+.integrations-label {
+  margin: 0 0 12px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   color: var(--text-muted);
+}
+
+.integrations-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.integrations-list li {
+  padding: 6px 13px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--text-secondary);
 }
 
 /* Collapsible release notes */
