@@ -613,6 +613,12 @@ section[id] {
   white-space: pre;
 }
 
+.result-actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 8px;
+}
+
 .copy-mini {
   flex-shrink: 0;
   min-height: 32px;

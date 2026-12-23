@@ -304,6 +304,17 @@
     copyCreditBtn.addEventListener('click', () => copyText(creditSnippet.textContent.trim(), copyCreditBtn, 'Copy credit'));
   }
 
+  const copyDateLinkBtn = document.getElementById('copy-date-link-btn');
+  if (copyDateLinkBtn && datePicker) {
+    copyDateLinkBtn.addEventListener('click', () => {
+      const iso = datePicker.value;
+      const shareUrl = iso
+        ? `https://banishwor.github.io/calendar-engine/?date=${encodeURIComponent(iso)}`
+        : 'https://banishwor.github.io/calendar-engine/';
+      copyText(shareUrl, copyDateLinkBtn, 'Copy link');
+    });
+  }
+
   document.querySelectorAll('[data-preset]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const iso = btn.getAttribute('data-preset');
