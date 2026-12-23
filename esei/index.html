@@ -170,25 +170,53 @@
       </div>
     </section>
 
-    <!-- Band 2: Replay -->
-    <section id="replay" class="band" aria-labelledby="replay-heading">
-      <div class="container band-grid band-grid--reverse">
-        <div class="band-visual band-visual--card">
-          <button type="button" class="phone-btn" data-lightbox-src="media/replay.webp" data-lightbox-caption="Replay · All time — listening minutes, top songs, artists, and albums counted locally" aria-label="Enlarge Replay summary">
-            <div class="phone-frame">
-              <img src="media/replay.webp" alt="Esei Replay All time card displaying 1,788 minutes listened, top songs, top artists, and top albums" width="576" height="1024" loading="lazy" decoding="async">
-            </div>
+    <!-- Band 2: Replay card deck -->
+    <section id="replay" class="band band--replay" aria-labelledby="replay-heading">
+      <div class="container">
+        <div class="replay-head">
+          <p class="band-eyebrow">Private stats</p>
+          <h2 id="replay-heading" class="band-title">Your Replay, kept on your phone.</h2>
+          <p class="band-text">Counted locally on your device — every minute, song, artist, and album dealt out as cards you can keep and share.</p>
+        </div>
+
+        <div class="replay-track" id="replay-track" tabindex="0" role="region" aria-label="Esei Replay listening cards">
+          <button type="button" class="replay-card-btn" data-lightbox-src="media/replay-minutes.webp" data-lightbox-caption="Replay — 1,788 minutes listened, 352 plays all time" aria-label="Enlarge Minutes listened Replay card">
+            <img src="media/replay-minutes.webp" alt="Esei Replay card showing 1,788 minutes listened and 352 plays" width="345" height="216" loading="lazy" decoding="async">
+          </button>
+
+          <button type="button" class="replay-card-btn" data-lightbox-src="media/replay-song.webp" data-lightbox-caption="Replay — Top song: Crying Woman by Ranbir Thouna, Pinky, Rewben Mashangvah" aria-label="Enlarge Top song Replay card">
+            <img src="media/replay-song.webp" alt="Esei Replay card showing top song Crying Woman" width="345" height="216" loading="lazy" decoding="async">
+          </button>
+
+          <button type="button" class="replay-card-btn" data-lightbox-src="media/replay-artist.webp" data-lightbox-caption="Replay — Top artist: AJ Maisnam (4h 9m · 51 plays)" aria-label="Enlarge Top artist Replay card">
+            <img src="media/replay-artist.webp" alt="Esei Replay card showing top artist AJ Maisnam with 4 hours 9 minutes" width="345" height="215" loading="lazy" decoding="async">
+          </button>
+
+          <button type="button" class="replay-card-btn" data-lightbox-src="media/replay-album.webp" data-lightbox-caption="Replay — Top album: THAWAAI by Ranbir Thouna (46 min)" aria-label="Enlarge Top album Replay card">
+            <img src="media/replay-album.webp" alt="Esei Replay card showing top album THAWAAI" width="345" height="215" loading="lazy" decoding="async">
           </button>
         </div>
 
-        <div class="band-copy">
-          <p class="band-eyebrow">Private stats</p>
-          <h2 id="replay-heading" class="band-title">Your Replay, kept on your phone.</h2>
-          <p class="band-text">See how many minutes you listened, your top songs, favorite artists, and most-played albums — counted entirely on your device.</p>
-          <ul class="band-points">
-            <li><strong>No cloud profiling.</strong> Listening history stays on your phone, ready to view anytime.</li>
-            <li><strong>All-time breakdowns.</strong> Shareable Replay cards styled cleanly around your music.</li>
-          </ul>
+        <div class="replay-controls">
+          <button type="button" class="replay-arrow" id="replay-prev" aria-label="Previous Replay card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6" />
+            </svg>
+          </button>
+          <button type="button" class="replay-arrow" id="replay-next" aria-label="Next Replay card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 18l6-6-6-6" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="replay-more">
+          <button type="button" class="link-arrow" data-lightbox-src="media/replay.webp" data-lightbox-caption="Replay · All time — full summary counted locally on your device">
+            <span>View full Replay summary</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 6l6 6-6 6" />
+            </svg>
+          </button>
         </div>
       </div>
     </section>

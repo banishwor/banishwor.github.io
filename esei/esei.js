@@ -290,6 +290,31 @@
     }
   }
 
+  // Replay card carousel controls
+  const replayTrack = document.getElementById('replay-track');
+  const replayPrev = document.getElementById('replay-prev');
+  const replayNext = document.getElementById('replay-next');
+
+  if (replayTrack && replayPrev && replayNext) {
+    const updateReplayArrows = () => {
+      const maxScroll = replayTrack.scrollWidth - replayTrack.clientWidth;
+      replayPrev.disabled = replayTrack.scrollLeft <= 2;
+      replayNext.disabled = replayTrack.scrollLeft >= maxScroll - 2;
+    };
+
+    const scrollReplay = (dir) => {
+      const card = replayTrack.querySelector('.replay-card-btn');
+      const step = card ? card.getBoundingClientRect().width + 18 : 340;
+      replayTrack.scrollBy({ left: dir * step, behavior: 'smooth' });
+    };
+
+    replayPrev.addEventListener('click', () => scrollReplay(-1));
+    replayNext.addEventListener('click', () => scrollReplay(1));
+    replayTrack.addEventListener('scroll', updateReplayArrows, { passive: true });
+    window.addEventListener('resize', updateReplayArrows);
+    updateReplayArrows();
+  }
+
   if (downloadLinks.length > 0) {
     loadLatestRelease();
   }
