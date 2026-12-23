@@ -230,10 +230,11 @@
     resultBadges.appendChild(span);
   }
 
-  async function showDate(iso) {
+  async function showDate(iso, syncUrl = false) {
     if (!iso || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) return;
     const year = Number(iso.slice(0, 4));
     if (year < 1950 || year > 2099) return;
+    if (syncUrl) updateQueryDate(iso);
 
     document.querySelectorAll('[data-preset]').forEach((btn) => {
       btn.classList.toggle('is-active', btn.getAttribute('data-preset') === iso);
@@ -297,22 +298,50 @@
     copyJsonBtn.addEventListener('click', () => copyText(lastJsonText, copyJsonBtn, 'Copy JSON'));
   }
 
+  const copyCreditBtn = document.getElementById('copy-credit-btn');
+  const creditSnippet = document.getElementById('credit-snippet');
+  if (copyCreditBtn && creditSnippet) {
+    copyCreditBtn.addEventListener('click', () => copyText(creditSnippet.textContent.trim(), copyCreditBtn, 'Copy credit'));
+  }
+
   document.querySelectorAll('[data-preset]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const iso = btn.getAttribute('data-preset');
       if (datePicker) datePicker.value = iso;
-      showDate(iso);
+      showDate(iso, true);
     });
   });
 
+  function updateQueryDate(iso) {
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.set('date', iso);
+      window.history.replaceState({}, '', url);
+    } catch {
+      // Ignore history errors in restricted contexts (e.g. file:// or srcdoc)
+    }
+  }
+
   if (datePicker) {
-    datePicker.addEventListener('change', () => showDate(datePicker.value));
-    const today = new Date();
-    const clampYear = Math.min(2099, Math.max(1950, today.getFullYear()));
-    const mm = String(today.getMonth() + 1).padStart(2, '0');
-    const dd = String(today.getDate()).padStart(2, '0');
-    const initial = `${clampYear}-${mm}-${dd}`;
+    datePicker.addEventListener('change', () => showDate(datePicker.value, true));
+    let initial = null;
+    try {
+      const q = new URLSearchParams(window.location.search).get('date');
+      if (q && /^\d{4}-\d{2}-\d{2}$/.test(q)) {
+        const qy = Number(q.slice(0, 4));
+        if (qy >= 1950 && qy <= 2099) initial = q;
+      }
+    } catch {
+      // Ignore URL parsing errors
+    }
+    if (!initial) {
+      const today = new Date();
+      const clampYear = Math.min(2099, Math.max(1950, today.getFullYear()));
+      const mm = String(today.getMonth() + 1).padStart(2, '0');
+      const dd = String(today.getDate()).padStart(2, '0');
+      initial = `${clampYear}-${mm}-${dd}`;
+    }
     datePicker.value = initial;
-    showDate(initial);
+    showDate(initial, false);
   }
 })();

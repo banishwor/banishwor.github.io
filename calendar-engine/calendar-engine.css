@@ -858,6 +858,73 @@ section[id] {
   text-decoration-color: var(--accent);
 }
 
+/* Attribution & Known limitations */
+.meta-notes {
+  max-width: 780px;
+  margin: 34px auto 0;
+  display: grid;
+  gap: 16px;
+}
+
+.credit-card {
+  padding: 20px 22px;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  display: grid;
+  gap: 12px;
+}
+
+.credit-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+}
+
+.credit-title {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.credit-sub {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.credit-snippet {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.limits-note {
+  margin: 0;
+  padding: 0 4px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.limits-note strong {
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
 /* Footer (centered symmetric rhythm) */
 .footer {
   padding: 36px 0 max(44px, env(safe-area-inset-bottom));
